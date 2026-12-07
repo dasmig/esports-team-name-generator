@@ -1,0 +1,26 @@
+# Regions (design 3): each one's share of the standings' teams; local_rate, the share of word, local, club and joke names in a local language; and that language's shares (0.5 added)
+region	key	value
+europe	weight	0.5793
+europe	local_rate	0.1688
+europe	pt	0.131
+europe	es	0.1548
+europe	ja	0.1071
+europe	ru	0.25
+europe	pl	0.3214
+europe	zh	0.0357
+americas	weight	0.2782
+americas	local_rate	0.3521
+americas	pt	0.5943
+americas	es	0.2736
+americas	ja	0.1038
+americas	ru	0.0094
+americas	pl	0.0094
+americas	zh	0.0094
+asia	weight	0.1425
+asia	local_rate	0.1282
+asia	pt	0.0625
+asia	es	0.0625
+asia	ja	0.3125
+asia	ru	0.1875
+asia	pl	0.0625
+asia	zh	0.3125

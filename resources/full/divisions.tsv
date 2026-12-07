@@ -1,0 +1,19 @@
+# Curated: scripts/curated/divisions.tsv (see its first line for the sources)
+division	suffix	tag_mark	weight
+academy	Academy	A	21
+academy	Junior	J	1
+academy	NXT	N	1
+academy	Talent	T	1
+academy	Youngsters	Y	1
+academy	Prospects	P	1
+academy	Up Next	U	1
+academy	Young	Y	1
+academy	Gen	G	1
+academy	Reload	R	1
+academy	Force	F	1
+academy	{own}	A	12
+female	fe	fe	26
+female	W	W	3
+female	Impact	I	3
+female	{own}	F	4
+former	ex-	ex-	34

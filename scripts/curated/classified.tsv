@@ -1,0 +1,907 @@
+# The 905 team names of Valve's regional standings (2024 to 2026-11-02), classified by hand into shapes (design section 5.2) and the language of their words, Milestone 1 of the design (2026-12-06). shape '-' marks a division of another team (division, parent); 'national' a national selection; 'mix' a pick-up mix. One person's reading. Holds real names: used to count shapes and never shipped (design decision 11).
+name	regions	best_global	tier	shape	language	division	parent
+FURIA	americas	1	elite	local	pt	main	
+G2	europe	1	elite	alphanumeric	en	main	
+MOUZ	europe	1	elite	coined	en	main	
+Natus Vincere	europe	1	elite	latin	la	main	
+Spirit	europe	1	elite	word	en	main	
+The MongolZ	asia	1	elite	the_group	en	main	
+Vitality	europe	1	elite	word	en	main	
+Falcons	europe	2	elite	word	en	main	
+Legacy	americas	2	elite	word	en	main	
+FaZe	europe	3	elite	coined	en	main	
+PARIVISION	europe	3	elite	sponsor	ru	main	
+9z	americas	4	elite	alphanumeric	en	main	
+Aurora	europe	4	elite	word	en	main	
+FUT	europe	4	elite	acronym	en	main	
+Eternal Fire	europe	5	elite	compound	en	main	
+Astralis	europe	6	elite	coined	en	main	
+BETBOOM	europe	6	elite	sponsor	en	main	
+Liquid	americas,asia,europe	6	elite	word	en	main	
+3DMAX	europe	8	elite	alphanumeric	en	main	
+HEROIC	europe	8	elite	word	en	main	
+BetBoom	europe	9	elite	sponsor	en	main	
+Complexity	americas	9	elite	word	en	main	
+GamerLegion	europe	9	elite	compound	en	main	
+TYLOO	asia	9	elite	local	zh	main	
+B8	europe	10	elite	alphanumeric	en	main	
+Nemiga	europe	10	elite	local	be	main	
+Virtus.pro	europe	10	elite	latin	la	main	
+paiN	americas	11	elite	word	en	main	
+1win	europe	12	elite	sponsor	en	main	
+MIBR	americas	12	elite	acronym	en	main	
+SAW	europe	12	elite	acronym	en	main	
+Lynn Vision	asia	13	elite	compound	en	main	
+Ninjas in Pyjamas	europe	13	elite	joke	en	main	
+Inner Circle	europe	14	elite	compound	en	main	
+Sangal	europe	14	elite	coined	en	main	
+Gentle Mates	europe	15	elite	compound	en	main	
+Monte	europe	15	elite	word	it	main	
+Wildcard	americas,europe	15	elite	word	en	main	
+BIG	europe	16	elite	acronym	en	main	
+Luminosity	europe	16	elite	word	en	main	
+Alliance	europe	17	elite	word	en	main	
+FlyQuest	asia	17	elite	compound	en	main	
+NRG	americas	17	elite	acronym	en	main	
+magic	europe	18	elite	word	en	main	
+M80	americas,europe	19	elite	alphanumeric	en	main	
+fnatic	europe	20	elite	coined	en	main	
+Passion UA	americas,europe	21	elite	compound	en	main	
+Rare Atom	asia	21	elite	compound	en	main	
+BC.Game	asia,europe	22	elite	sponsor	en	main	
+ENCE	europe	22	elite	acronym	en	main	
+HOTU	europe	22	elite	acronym	en	main	
+SINNERS	europe	22	elite	word	en	main	
+100 Thieves	europe	23	elite	alphanumeric	en	main	
+FURIA fe	americas	23	elite	-		female	FURIA
+Imperial fe	europe	23	elite	-		female	Imperial
+Nexus	europe	23	elite	word	en	main	
+500	europe	24	elite	alphanumeric	en	main	
+ATOX	asia	24	elite	coined	en	main	
+9INE	europe	25	elite	alphanumeric	en	main	
+Fluxo	americas	25	elite	local	pt	main	
+Imperial	americas	25	elite	word	en	main	
+9 Pandas	europe	26	elite	alphanumeric	en	main	
+ECSTATIC	europe	26	elite	word	en	main	
+illwill	europe	26	elite	compound	en	main	
+NAVI Javelins	europe	27	elite	-		academy	Natus Vincere
+NAVI Junior	europe	27	elite	-		academy	Natus Vincere
+OG	europe	27	elite	acronym	en	main	
+Partizan	europe	27	elite	club	sr	main	
+DENDELE	americas	28	elite	coined	en	main	
+Johnny Speeds	europe	28	elite	joke	en	main	
+Nemesis	europe	28	elite	word	en	main	
+BESTIA	americas	29	elite	local	es	main	
+BLEED	europe	29	elite	word	en	main	
+BLUEJAYS	americas	29	elite	word	en	main	
+EYEBALLERS	europe	29	elite	word	en	main	
+Iberian Soul	europe	29	elite	heritage	en	main	
+TNL	europe	29	elite	acronym	en	main	
+Betclic	europe	30	elite	sponsor	en	main	
+JiJieHao	asia,europe	30	elite	local	zh	main	
+K27	europe	30	elite	alphanumeric	en	main	
+The Huns	asia	30	elite	the_group	en	main	
+Chinggis Warriors	asia	31	pro	heritage	en	main	
+Metizport	europe	31	pro	coined	en	main	
+RED Canids	americas	31	pro	compound	en	main	
+Serbia	europe	31	pro	national	en	main	
+Sharks	americas	31	pro	word	en	main	
+Cloud9	europe	32	pro	alphanumeric	en	main	
+ECLOT	europe	32	pro	coined	en	main	
+Nuclear TigeRES	europe	32	pro	compound	en	main	
+FOKUS	europe	33	pro	word	en	main	
+ODDIK	americas	33	pro	coined	en	main	
+Gaimin Gladiators	americas,europe	34	pro	sponsor	en	main	
+Spirit Academy	europe	34	pro	-		academy	Spirit
+GUN5	europe	35	pro	alphanumeric	en	main	
+INFINITE	europe	35	pro	word	en	main	
+Nouns	americas	35	pro	word	en	main	
+PEGADA	europe	35	pro	local	pt	main	
+UNPAID	europe	35	pro	word	en	main	
+Zero Tenacity	europe	35	pro	compound	en	main	
+AMKAL	europe	37	pro	club	ru	main	
+BBL	europe	37	pro	acronym	en	main	
+TDK	europe	37	pro	acronym	en	main	
+Sashi	asia,europe	38	pro	coined	en	main	
+ESC	europe	40	pro	acronym	en	main	
+Echo	europe	40	pro	word	en	main	
+SemperFi	asia	40	pro	latin	la	main	
+KOLESIE	europe	41	pro	local	pl	main	
+TSM	europe	41	pro	acronym	en	main	
+MOUZ NXT	europe	42	pro	-		academy	MOUZ
+Envy	europe	43	pro	word	en	main	
+Eruption	asia	43	pro	word	en	main	
+Friendly Campers	europe	43	pro	joke	en	main	
+GTZ	europe	43	pro	acronym	en	main	
+WHITEBIRD	europe	43	pro	compound	en	main	
+Walczaki	europe	43	pro	local	pl	main	
+Astrum	europe	44	pro	latin	la	main	
+Bulgaria	europe	44	pro	national	en	main	
+CYBERSHOKE	europe	44	pro	sponsor	en	main	
+Kazakhstan	europe	44	pro	national	en	main	
+Voca	americas	44	pro	coined	en	main	
+Imperial Valkyries	europe	45	pro	-		female	Imperial
+Acend	europe	46	pro	coined	en	main	
+Apogee	europe	46	pro	word	en	main	
+Oramond	europe	46	pro	coined	en	main	
+PRIVATE	europe	46	pro	word	en	main	
+Venom	europe	46	pro	word	en	main	
+Tricked	europe	48	pro	word	en	main	
+BET-M	europe	49	pro	sponsor	en	main	
+KOI	europe	49	pro	word	en	main	
+BOSS	americas	50	pro	word	en	main	
+THUNDER dOWNUNDER	asia	50	pro	compound	en	main	
+WW	europe	50	pro	acronym	en	main	
+Poland fe	europe	51	pro	national	en	female	Poland
+Solid	americas	51	pro	word	en	main	
+ex-Inner Circle	europe	51	pro	-		former	Inner Circle
+ex-RUBY	europe	51	pro	-		former	RUBY
+Getting Info	americas	52	pro	joke	en	main	
+Marsborne	americas	52	pro	compound	en	main	
+Into the Breach	europe	53	pro	phrase	en	main	
+1WIN	europe	54	pro	sponsor	en	main	
+Monte Gen	europe	55	pro	-		academy	Monte
+Omega	europe	55	pro	word	en	main	
+AM	europe	56	pro	acronym	en	main	
+ARCRED	europe	56	pro	coined	en	main	
+Jam	europe	56	pro	word	en	main	
+Novaq	europe	56	pro	coined	en	main	
+Rebels	europe	56	pro	word	en	main	
+Color	europe	57	pro	word	en	main	
+INOX Division	europe	57	pro	compound	en	main	
+Insilio	europe	57	pro	coined	en	main	
+ShindeN	americas	57	pro	local	ja	main	
+Aurora Young Blud	europe	58	pro	-		academy	Aurora
+Fire Flux	europe	58	pro	compound	en	main	
+Rhyno	europe	58	pro	coined	en	main	
+ex-TALON	asia	58	pro	-		former	TALON
+DEPO	asia	59	pro	coined	en	main	
+Endpoint	europe	59	pro	word	en	main	
+Party Astronauts	americas	59	pro	joke	en	main	
+UNiTY	europe	60	pro	word	en	main	
+WBT	europe	60	pro	acronym	en	main	
+timbermen	americas	60	pro	word	en	main	
+LP	americas	61	pro	acronym	en	main	
+Phantom	europe	61	pro	word	en	main	
+VP.Prodigy	europe	61	pro	-		academy	Virtus.pro
+Permitta	europe	62	pro	coined	en	main	
+SportsBetExpert	americas	62	pro	sponsor	en	main	
+FAVBET	europe	63	pro	sponsor	en	main	
+JANO	europe	63	pro	coined	en	main	
+ALTERNATE aTTaX	europe	64	pro	sponsor	en	main	
+CYBERSHOKE Prospects	europe	64	pro	-		academy	CYBERSHOKE
+SkinRave	americas	64	pro	sponsor	en	main	
+5star	asia	65	pro	alphanumeric	en	main	
+Betera	europe	65	pro	sponsor	en	main	
+GenOne	europe	65	pro	compound	en	main	
+Keyd Stars	americas	65	pro	compound	en	main	
+ex-1win	europe	65	pro	-		former	1win
+los kogutos	europe	65	pro	joke	pl	main	
+AaB	europe	66	pro	club	da	main	
+NOVAQ	europe	66	pro	coined	en	main	
+PURE	europe	66	pro	word	en	main	
+Reason	europe	66	pro	word	en	main	
+ALASKA	europe	67	pro	word	en	main	
+BRUTE	europe	67	pro	word	en	main	
+Flamengo	americas	67	pro	club	pt	main	
+France fe	europe	67	pro	national	en	female	France
+TPuDCATb TPu	europe	67	pro	joke	ru	main	
+UPGRADE	europe	67	pro	word	en	main	
+IHC	asia	68	pro	acronym	en	main	
+Moneyball	americas	68	pro	word	en	main	
+NomadS	asia	68	pro	word	en	main	
+STATE	europe	69	pro	word	en	main	
+Turma do Pagode	americas	69	pro	joke	pt	main	
+Butterfly	europe	70	pro	word	en	main	
+Delta	europe	70	pro	word	en	main	
+MIBR fe	americas	70	pro	-		female	MIBR
+NT	europe	70	pro	acronym	en	main	
+RUSH B	europe	70	pro	joke	en	main	
+Revenant	europe	70	pro	word	en	main	
+SPARTA	europe	70	pro	heritage	en	main	
+Chimera	europe	71	pro	word	en	main	
+NEXVOID	asia	71	pro	coined	en	main	
+Qiang	europe	71	pro	local	zh	main	
+RUBY	europe	71	pro	word	en	main	
+ex-PERA	europe	71	pro	-		former	PERA
+inSanitY	americas	71	pro	word	en	main	
+Kaleido	asia	72	pro	coined	en	main	
+Morningstar	asia	72	pro	word	en	main	
+Rooster	asia	72	pro	word	en	main	
+33	europe	73	pro	alphanumeric	en	main	
+ASTRAL	europe	73	pro	word	en	main	
+KRÜ	americas	73	pro	coined	en	main	
+Young Ninjas	europe	73	pro	compound	en	main	
+BIG EQUIPA	europe	74	pro	-		academy	BIG
+Gods Reign	asia	74	pro	compound	en	main	
+PERA	europe	74	pro	word	es	main	
+QUAZAR	europe	74	pro	coined	en	main	
+moneyF	europe	74	pro	joke	en	main	
+BARCA	americas	75	pro	club	es	main	
+BASEMENT BOYS	europe	75	pro	joke	en	main	
+Enterprise	europe	75	pro	word	en	main	
+Rune Eaters	europe	75	pro	compound	en	main	
+Black Phoenix	europe	76	pro	compound	en	main	
+CPH Wolves	europe	76	pro	compound	en	main	
+ex-Zero Tenacity	europe	76	pro	-		former	Zero Tenacity
+DMS	europe	77	pro	acronym	en	main	
+Oxuji	europe	77	pro	coined	en	main	
+Prototype Blaze	europe	77	pro	compound	en	main	
+Supernova Comets	americas	77	pro	compound	en	main	
+aimclub	europe	77	pro	joke	en	main	
+2GAME	americas	78	pro	alphanumeric	en	main	
+FLUFFY AIMERS	americas	78	pro	joke	en	main	
+Lavked	europe	78	pro	coined	en	main	
+Lazer Cats	europe	78	pro	joke	en	main	
+WildLotus	europe	78	pro	compound	en	main	
+Fake do Biru	americas	79	pro	joke	pt	main	
+FengDa	asia	79	pro	local	zh	main	
+Sampi	europe	79	pro	coined	en	main	
+kONO	europe	79	pro	coined	en	main	
+Apeks	europe	80	pro	coined	en	main	
+Galorys	americas	80	pro	coined	en	main	
+EAC	europe	81	pro	acronym	en	main	
+Elevate	americas	81	pro	word	en	main	
+HAVU	europe	82	pro	local	fi	main	
+Housebets	asia	82	pro	sponsor	en	main	
+NEVERMORE	europe	82	pro	word	en	main	
+ROSY	europe	82	pro	word	en	main	
+Ursa	europe	82	pro	latin	la	main	
+Bounty Hunters	americas	84	pro	compound	en	main	
+Case	americas	84	pro	word	en	main	
+Dusty Roots	americas	84	pro	compound	en	main	
+FORZE Reload	europe	84	pro	-		academy	FORZE
+NIP Impact	europe	84	pro	-		female	Ninjas in Pyjamas
+Leo	europe	85	pro	word	en	main	
+LFO 4	americas	86	pro	mix	en	main	
+PsychoFace	europe	86	pro	compound	en	main	
+RBLS	europe	86	pro	acronym	en	main	
+Chicken Coop	americas	87	pro	joke	en	main	
+DRILLAS	europe	87	pro	joke	en	main	
+DragonClaw	europe	87	pro	compound	en	main	
+FORZE	europe	87	pro	coined	en	main	
+LAG	americas,europe	87	pro	word	en	main	
+Mindfreak	asia	87	pro	compound	en	main	
+Bushido Wildcats	europe	88	pro	compound	en	main	
+Fisher College	europe	88	pro	club	en	main	
+Just Players	europe	88	pro	joke	en	main	
+Let Her Cook	europe	88	pro	joke	en	main	
+QWENTRY	europe	89	pro	coined	en	main	
+Verdant	europe	89	pro	word	en	main	
+Illuminar	europe	90	pro	coined	en	main	
+Wings Up	asia	90	pro	phrase	en	main	
+ex-INOX	europe	90	pro	-		former	INOX
+Eco Warriors	europe	91	pro	compound	en	main	
+NXT	europe	91	pro	acronym	en	main	
+Without a Roof	americas	91	pro	joke	en	main	
+ex-Enterprise	europe	91	pro	-		former	Enterprise
+Alter Ego	asia,europe	92	pro	latin	la	main	
+DESEMPREGO	europe	92	pro	joke	pt	main	
+HAWAII	europe	92	pro	word	en	main	
+Undone	americas	92	pro	word	en	main	
+ex-Fingers Crossed	europe	92	pro	-		former	Fingers Crossed
+ex-RUSTEC	europe	92	pro	-		former	RUSTEC
+9BOOMPRO	europe	93	pro	alphanumeric	en	main	
+ENCE Academy	europe	93	pro	-		academy	ENCE
+M1	europe	93	pro	alphanumeric	en	main	
+adalYamigos	americas	93	pro	joke	es	main	
+Arrow	europe	94	pro	word	en	main	
+DogEvil	asia	94	pro	compound	en	main	
+Hungary	europe	94	pro	national	en	main	
+Inner Circle Academy	europe	94	pro	-		academy	Inner Circle
+BAKS	europe	95	pro	coined	en	main	
+Spray Jutsu	europe	96	pro	joke	en	main	
+Rave	americas	97	pro	word	en	main	
+Swingers	americas	97	pro	joke	en	main	
+MINLATE	europe	98	pro	coined	en	main	
+-72c	europe	99	pro	alphanumeric	en	main	
+Leça	europe	99	pro	club	pt	main	
+The Suspect	europe	99	pro	the_group	en	main	
+Hype	americas	100	pro	word	en	main	
+Just Swing	asia	100	pro	phrase	en	main	
+ALGO	europe	101	challenger	word	en	main	
+Akimbo	americas,asia	101	challenger	word	en	main	
+The Last Resort	europe	101	challenger	the_group	en	main	
+mix52	europe	101	challenger	mix	en	main	
+L&G	europe	102	challenger	acronym	en	main	
+Latvia	europe	102	challenger	national	en	main	
+MIGHT	americas	102	challenger	word	en	main	
+E-Xolos LAZER	americas	103	challenger	club	es	main	
+Ground Zero	asia	103	challenger	compound	en	main	
+OlyBet	europe	103	challenger	sponsor	en	main	
+WBT Academy	europe	103	challenger	-		academy	WBT
+WOPA	europe	103	challenger	coined	en	main	
+ex-Guild Eagles	europe	103	challenger	-		former	Guild Eagles
+Fluxo Demons	americas	104	challenger	-		academy	Fluxo
+Kubix	europe	104	challenger	coined	en	main	
+Space	europe	105	challenger	word	en	main	
+lajtbitexe	europe	105	challenger	joke	pl	main	
+Bebop	europe	106	challenger	word	en	main	
+Marius	europe	106	challenger	word	en	main	
+megoshort	europe	106	challenger	joke	en	main	
+Adventurers	europe	107	challenger	word	en	main	
+Flshbck	asia	107	challenger	acronym	en	main	
+G2 Ares	europe	107	challenger	-		academy	G2
+TBO	asia	107	challenger	acronym	en	main	
+THE	asia,europe	107	challenger	joke	en	main	
+Zerance	europe	107	challenger	coined	en	main	
+panelinha	americas	107	challenger	local	pt	main	
+HEROIC Academy	europe	108	challenger	-		academy	HEROIC
+SELVA	americas	108	challenger	local	pt	main	
+Victores Sumus	asia	108	challenger	latin	la	main	
+GameHunters	americas	109	challenger	compound	en	main	
+KHAN	europe	109	challenger	heritage	en	main	
+undefined	americas	109	challenger	joke	en	main	
+6yuBoJlbl	europe	110	challenger	joke	ru	main	
+USA fe	americas	110	challenger	national	en	female	USA
+Vikings KR	americas	110	challenger	heritage	en	main	
+W7M	americas	110	challenger	alphanumeric	en	main	
+Yawara	americas	110	challenger	local	ja	main	
+Chill Guys	americas	111	challenger	joke	en	main	
+SIXSEVEN	europe	111	challenger	joke	en	main	
+TNC	europe	111	challenger	acronym	en	main	
+Atreides	europe	112	challenger	word	en	main	
+Isurus	americas	112	challenger	word	en	main	
+RUSTEC	europe	112	challenger	coined	en	main	
+SENZA	europe	112	challenger	local	it	main	
+Tropa do Taco	americas	112	challenger	joke	pt	main	
+brazylijski luz	europe	112	challenger	joke	pl	main	
+m1x	europe	112	challenger	mix	en	main	
+Atrix	americas	113	challenger	coined	en	main	
+BMZ	asia	113	challenger	acronym	en	main	
+Honvéd	europe	113	challenger	club	hu	main	
+Skinsauna	europe	113	challenger	sponsor	en	main	
+8Sins	europe	114	challenger	alphanumeric	en	main	
+ALLINNERS	europe	114	challenger	coined	en	main	
+HYPERSPIRIT	europe	114	challenger	compound	en	main	
+PCIFIC	europe	114	challenger	coined	en	main	
+UNO MILLE	americas	114	challenger	local	it	main	
+VRSoholics	europe	114	challenger	joke	en	main	
+Vagrants	americas	114	challenger	word	en	main	
+Lilmix	europe	115	challenger	mix	en	main	
+MANA	europe	115	challenger	word	en	main	
+Dashskins	americas	116	challenger	sponsor	en	main	
+MASONIC	europe	116	challenger	word	en	main	
+Only One Word	asia	116	challenger	joke	en	main	
+SABRE	europe	116	challenger	word	en	main	
+Washed	europe	116	challenger	joke	en	main	
+ex-SABRE	europe	116	challenger	-		former	SABRE
+ex-W7M	americas	116	challenger	-		former	W7M
+Famalicão	europe	117	challenger	club	pt	main	
+Nordic Partners	europe	117	challenger	compound	en	main	
+aAa	europe	117	challenger	acronym	en	main	
+Mousquetaires	europe	118	challenger	local	fr	main	
+FlyQuest RED	americas	119	challenger	-		academy	FlyQuest
+Max	europe	119	challenger	word	en	main	
+ex-Preasy	europe	119	challenger	-		former	Preasy
+Argentina	americas	120	challenger	national	en	main	
+Entropy	europe	120	challenger	word	en	main	
+Fuzos	europe	120	challenger	coined	en	main	
+GR	europe	120	challenger	acronym	en	main	
+Illyrians	europe	120	challenger	heritage	en	main	
+Intense	americas	121	challenger	word	en	main	
+Procyon	americas	121	challenger	word	en	main	
+FLuffy Gangsters	europe	122	challenger	joke	en	main	
+Lycus Empire	americas	122	challenger	compound	en	main	
+NinJa	asia	122	challenger	word	en	main	
+Players	americas	122	challenger	word	en	main	
+Revenge Nation	europe	122	challenger	compound	en	main	
+anything else	americas	122	challenger	joke	en	main	
+Anonymo	europe	123	challenger	coined	en	main	
+Azuolas	europe	123	challenger	local	lt	main	
+K27 fe	europe	123	challenger	-		female	K27
+Portuguese Family	europe	123	challenger	joke	en	main	
+devils.one	europe	123	challenger	compound	en	main	
+Limitless	americas	124	challenger	word	en	main	
+Patins da Ferrari	americas	124	challenger	joke	pt	main	
+Dziuseppe	europe	125	challenger	joke	pl	main	
+Enjoy	europe	125	challenger	word	en	main	
+dream catchers fe	europe	125	challenger	-		female	dream catchers
+mellren	europe	125	challenger	coined	en	main	
+Abyssal	asia	126	challenger	word	en	main	
+Bad News Capybaras	americas	126	challenger	joke	en	main	
+ReThink	europe	126	challenger	word	en	main	
+UR	asia	126	challenger	acronym	en	main	
+vagrants	americas	126	challenger	word	en	main	
+6666	europe	127	challenger	alphanumeric	en	main	
+Aetheris	europe	127	challenger	coined	en	main	
+Grannys Knockers	europe	127	challenger	joke	en	main	
+Last Bullet	asia	127	challenger	compound	en	main	
+Kappa Bar	europe	128	challenger	joke	en	main	
+Off Chops	asia	128	challenger	joke	en	main	
+InControl	americas	129	challenger	compound	en	main	
+regain	americas	129	challenger	word	en	main	
+Change The Game	asia	130	challenger	phrase	en	main	
+Denmark fe	europe	130	challenger	national	en	female	Denmark
+The QUBE	asia	130	challenger	the_group	en	main	
+WAZABI	europe	130	challenger	joke	en	main	
+ex-6666	europe	130	challenger	-		former	6666
+Bad News Chickens	americas	131	challenger	joke	en	main	
+Lumen fe	europe	131	challenger	-		female	Lumen
+NSN	asia	132	challenger	acronym	en	main	
+Bad News Kangaroos	asia	133	challenger	joke	en	main	
+KOMNATA	europe	133	challenger	local	ru	main	
+Misa	europe	134	challenger	word	en	main	
+Preasy	europe	134	challenger	coined	en	main	
+The Glecs	europe	134	challenger	the_group	en	main	
+ex-CYBERSHOKE	europe	134	challenger	-		former	CYBERSHOKE
+GameAgents	europe	135	challenger	compound	en	main	
+PERPLEXITY	europe	135	challenger	word	en	main	
+Vexar	europe	135	challenger	coined	en	main	
+FOLHA AMARELA	americas	136	challenger	local	pt	main	
+SINNERS Academy	europe	136	challenger	-		academy	SINNERS
+BERG	europe	137	challenger	word	en	main	
+Corinthians	americas	137	challenger	club	pt	main	
+Garden Garage	europe	137	challenger	joke	en	main	
+Meteor	europe	137	challenger	word	en	main	
+Saint Sinners	europe	137	challenger	compound	en	main	
+SovvyKiNG	europe	137	challenger	coined	en	main	
+Astralis Talent	europe	138	challenger	-		academy	Astralis
+BORING PLAYERS	asia	138	challenger	joke	en	main	
+Dark Cloud	europe	138	challenger	compound	en	main	
+Mythic	americas	138	challenger	word	en	main	
+modeame	europe	138	challenger	joke	es	main	
+Endless Journey	europe	139	challenger	compound	en	main	
+FACEITPLAYERS	europe	139	challenger	joke	en	main	
+Hashiras	europe	139	challenger	local	ja	main	
+ScarX	asia	139	challenger	coined	en	main	
+ex-GR	europe	140	challenger	-		former	GR
+Prestige	europe	141	challenger	word	en	main	
+Shimmer	americas	141	challenger	word	en	main	
+Tsunami	americas	141	challenger	word	en	main	
+Wanted Goons	americas	141	challenger	joke	en	main	
+LOBOARMY	americas	142	challenger	compound	es	main	
+PAQT	europe	142	challenger	coined	en	main	
+Take Flyte	americas	142	challenger	phrase	en	main	
+Tropa do KinGui	americas	142	challenger	joke	pt	main	
+Low Cortisol BR	americas	143	challenger	joke	en	main	
+The Art of War	asia	143	challenger	the_group	en	main	
+ex-Chicken Coop	americas	143	challenger	-		former	Chicken Coop
+EC BANGA	europe	144	challenger	club	pt	main	
+Falcons Force	europe	144	challenger	-		academy	Falcons
+Y5	europe	144	challenger	alphanumeric	en	main	
+ex-Keyd Stars	americas	144	challenger	-		former	Keyd Stars
+ex-Vikings	americas	144	challenger	-		former	Vikings
+Aether	americas	145	challenger	word	en	main	
+HSG fe	asia	145	challenger	-		female	HSG
+LPH	europe	145	challenger	acronym	en	main	
+Wildcard Academy	europe	145	challenger	-		academy	Wildcard
+ASPYRE	americas	146	challenger	coined	en	main	
+Carpe Diem	americas	146	challenger	latin	la	main	
+Desi Boyz	americas	146	challenger	joke	en	main	
+Marca Registrada	americas	146	challenger	local	pt	main	
+For Fun	americas	147	challenger	joke	en	main	
+QMISTRY	europe	147	challenger	coined	en	main	
+Drama	europe	148	challenger	word	en	main	
+O PLANO	americas	148	challenger	local	pt	main	
+SAW Youngsters	europe	148	challenger	-		academy	SAW
+Strael Bora	europe	148	challenger	coined	en	main	
+benched gods	europe	148	challenger	joke	en	main	
+América	americas	149	challenger	club	es	main	
+Bromo	asia	149	challenger	coined	en	main	
+GL Academy	europe	149	challenger	-		academy	GamerLegion
+NAOCOPULAS	americas	149	challenger	joke	pt	main	
+Sakura	americas	149	challenger	local	ja	main	
+MIBR Academy	americas	150	challenger	-		academy	MIBR
+Poland	europe	150	challenger	national	en	main	
+SUPER EVIL GANG	americas	150	challenger	joke	en	main	
+Impulse GW	europe	151	challenger	compound	en	main	
+LFO 10	europe	151	challenger	mix	en	main	
+Legion	asia	151	challenger	word	en	main	
+Noir Verse	europe	151	challenger	compound	en	main	
+TSM Impact	americas	151	challenger	-		female	TSM
+True Rippers	asia	151	challenger	compound	en	main	
+eLITenergy	europe	151	challenger	coined	en	main	
+Smoke	americas	152	challenger	word	en	main	
+ALKA	americas	153	challenger	coined	en	main	
+Arrival Seven	americas	153	challenger	compound	en	main	
+CSDIILIT	europe	153	challenger	joke	en	main	
+KZG	asia	153	challenger	acronym	en	main	
+Persona Grata	europe	153	challenger	latin	la	main	
+Alter Iron	americas	154	challenger	compound	en	main	
+HyperSpirit	europe	154	challenger	compound	en	main	
+MONEY CREW	asia	154	challenger	compound	en	main	
+Overtake Sector	americas	154	challenger	compound	en	main	
+SINQU	europe	154	challenger	coined	en	main	
+TSM Shimmer	americas	154	challenger	-		female	TSM
+Drip Too Hard	europe	155	challenger	joke	en	main	
+Phoenix	americas	155	challenger	word	en	main	
+TALON	asia	155	challenger	word	en	main	
+Washington	europe	155	challenger	word	en	main	
+BIG Academy	europe	156	challenger	-		academy	BIG
+MANTRA	asia	156	challenger	word	en	main	
+Shika	asia	156	challenger	local	ja	main	
+Zomblers	americas	156	challenger	coined	en	main	
+Fearless Cheetahs	europe	157	challenger	compound	en	main	
+Phantom Academy	europe	157	challenger	-		academy	Phantom
+Spirit fe	europe	157	challenger	-		female	Spirit
+Kosovo	europe	158	challenger	national	en	main	
+SENSEI	americas	158	challenger	local	ja	main	
+The Chosen Few	europe	158	challenger	the_group	en	main	
+DASH	europe	159	challenger	word	en	main	
+Heimo	europe	159	challenger	local	fi	main	
+JERSA	americas	159	challenger	coined	en	main	
+Daystar	europe	160	challenger	word	en	main	
+Pigeons	europe	160	challenger	joke	en	main	
+System5	europe	160	challenger	alphanumeric	en	main	
+ex-MANA	europe	160	challenger	-		former	MANA
+OverKnight	americas	161	challenger	coined	en	main	
+Young TigeRES	europe	161	challenger	compound	en	main	
+Arcade	asia	162	challenger	word	en	main	
+roamsfiest	europe	162	challenger	joke	en	main	
+NITRO	americas	163	challenger	word	en	main	
+Quintessence	europe	163	challenger	word	en	main	
+Haunted House	asia	164	challenger	compound	en	main	
+Banda Chuya	europe	165	challenger	local	ru	main	
+Big W	asia	165	challenger	-		female	Big
+HubaBuba	europe	165	challenger	joke	en	main	
+The Night Club	europe	165	challenger	the_group	en	main	
+Vasco	americas	165	challenger	club	pt	main	
+ex-Permitta	europe	165	challenger	-		former	Permitta
+Crescent fe	europe	166	challenger	-		female	Crescent
+Mai Tai	europe	166	challenger	joke	en	main	
+RAGE	europe	166	challenger	word	en	main	
+Crashers	americas	167	challenger	word	en	main	
+F5	americas	167	challenger	alphanumeric	en	main	
+Final Form	americas	167	challenger	compound	en	main	
+Julie&Cie	europe	167	challenger	joke	fr	main	
+ComeBack	europe	168	challenger	word	en	main	
+LEON	europe	168	challenger	word	en	main	
+Nouns fe	americas	168	challenger	-		female	Nouns
+ex-ODDIK	americas	168	challenger	-		former	ODDIK
+harizma	europe	168	challenger	local	ru	main	
+inSanitY fe	americas	168	challenger	-		female	inSanitY
+Homyno	americas	169	challenger	coined	en	main	
+LA MASIA	europe	169	challenger	club	es	main	
+Floripa Stars	americas	170	challenger	compound	pt	main	
+Iowa Stormboar	americas	170	challenger	compound	en	main	
+MAGICOS	americas	170	challenger	local	es	main	
+TNT	europe	170	challenger	acronym	en	main	
+Portugal	europe	171	challenger	national	en	main	
+ex-MIBR Academy	americas	171	challenger	-		former	MIBR Academy
+BORRACHEIROS	americas	172	challenger	joke	pt	main	
+DXA	asia	172	challenger	acronym	en	main	
+Astralis W	europe	173	challenger	-		female	Astralis
+DONSTU	europe	173	challenger	club	ru	main	
+LFO 2	europe	173	challenger	mix	en	main	
+NEW VISION	europe	173	challenger	compound	en	main	
+SPORT	americas	173	challenger	word	en	main	
+AKA HERO KAJO	europe	174	challenger	joke	en	main	
+Immigrants peek	europe	174	challenger	joke	en	main	
+INFURITY	europe	175	challenger	coined	en	main	
+RED Canids Academy	americas	175	challenger	-		academy	RED Canids
+Subtop De France	europe	175	challenger	joke	fr	main	
+2070	americas	176	challenger	alphanumeric	en	main	
+FURY	asia	176	challenger	word	en	main	
+Fuego	americas	176	challenger	local	es	main	
+Legacy Kingdom	americas	176	challenger	-		academy	Legacy
+Roler Coaster	europe	176	challenger	joke	en	main	
+UnderDogs	americas	176	challenger	word	en	main	
+Underground	asia	176	challenger	word	en	main	
+Universe	europe	176	challenger	word	en	main	
+Vantage	asia	176	challenger	word	en	main	
+ex-Flame Sharks	europe	176	challenger	-		former	Flame Sharks
+CatEvil	asia	177	challenger	compound	en	main	
+Flame Sharks fe	europe	177	challenger	-		female	Flame Sharks
+Hesta	europe	177	challenger	coined	en	main	
+Ryvex	europe	177	challenger	coined	en	main	
+Square Sausages	europe	177	challenger	joke	en	main	
+THE UNIT	asia	177	challenger	the_group	en	main	
+Peekaboo	europe	178	challenger	joke	en	main	
+777	europe	179	challenger	alphanumeric	en	main	
+FULL SEND	americas	179	challenger	joke	en	main	
+Fingers Crossed fe	europe	179	challenger	-		female	Fingers Crossed
+thekillaz fe	americas	179	challenger	-		female	thekillaz
+Fraud5	europe	180	challenger	alphanumeric	en	main	
+MAYBE	europe	180	challenger	joke	en	main	
+METANOIA Wolves	americas	180	challenger	-		academy	METANOIA
+Sashi Academy	europe	180	challenger	-		academy	Sashi
+ex-Heimo	europe	180	challenger	-		former	Heimo
+FarmVille	americas	181	challenger	joke	en	main	
+Project 91	europe	181	challenger	alphanumeric	en	main	
+Vitalem Aerem	asia	181	challenger	latin	la	main	
+Back to Back	americas	182	challenger	phrase	en	main	
+Quem Sao Elas	americas	182	challenger	joke	pt	main	
+Ghost	americas	183	challenger	word	en	main	
+Peladona	americas	183	challenger	joke	pt	main	
+Viperio	europe	183	challenger	coined	en	main	
+girl kissers	americas	183	challenger	joke	en	main	
+paiN Academy	americas	183	challenger	-		academy	paiN
+Lotus fe	americas	184	challenger	-		female	Lotus
+Black Mold	americas	186	challenger	joke	en	main	
+DETONATE	americas	186	challenger	word	en	main	
+Fortress	europe	186	challenger	word	en	main	
+NuTorious	americas	186	challenger	coined	en	main	
+Canada	americas	187	challenger	national	en	main	
+KUUSAMO	europe	187	challenger	local	fi	main	
+ENCE Athena	europe	188	challenger	-		female	ENCE
+Money Crew	asia	188	challenger	compound	en	main	
+NOM	asia	188	challenger	acronym	en	main	
+japczany	europe	188	challenger	joke	pl	main	
+yngods	europe	188	challenger	joke	en	main	
+KAMUI	europe	189	challenger	local	ja	main	
+PEAK fe	americas	189	challenger	-		female	PEAK
+TitanFlow	europe	189	challenger	compound	en	main	
+wwaves	europe	189	challenger	word	en	main	
+Bad Luck	americas	190	challenger	joke	en	main	
+Daaku	americas,europe	190	challenger	local	hi	main	
+ex-KRÜ	americas	190	challenger	-		former	KRÜ
+Gothic	europe	191	challenger	word	en	main	
+OLDBOYS PL	europe	191	challenger	joke	en	main	
+Villainous	americas	191	challenger	word	en	main	
+Czech Republic	europe	192	challenger	national	en	main	
+GATERON	asia	192	challenger	sponsor	en	main	
+Spirit Academy Green	europe	192	challenger	-		academy	Spirit
+Bounty Hunters fe	americas	193	challenger	-		female	Bounty Hunters
+DNK	europe	193	challenger	acronym	en	main	
+Entropiq	europe	193	challenger	coined	en	main	
+Four Magic	americas,europe	193	challenger	compound	en	main	
+st4rboys	asia	193	challenger	alphanumeric	en	main	
+CS2News Ladies	europe	194	challenger	-		female	CS2News
+LaChampionsLiga	americas	194	challenger	joke	es	main	
+MCS	americas	194	challenger	acronym	en	main	
+Mira	americas	194	challenger	word	en	main	
+VexX	asia	194	challenger	coined	en	main	
+hindsight	europe	194	challenger	word	en	main	
+V1dar	europe	195	challenger	alphanumeric	en	main	
+Nemesis Impact	europe	196	challenger	-		female	Nemesis
+Optibet	europe	196	challenger	sponsor	en	main	
+Outfit 49	americas,europe	196	challenger	alphanumeric	en	main	
+Penance	americas	196	challenger	word	en	main	
+Secret	europe	196	challenger	word	en	main	
+BESTIA Academy	americas	197	challenger	-		academy	BESTIA
+FURIA Academy	americas	197	challenger	-		academy	FURIA
+Permitta W	europe	197	challenger	-		female	Permitta
+Nocturnal	americas	198	challenger	word	en	main	
+Four Magic fe	americas	199	challenger	-		female	Four Magic
+NewBALLS	europe	199	challenger	joke	en	main	
+RKON	asia	199	challenger	acronym	en	main	
+Hawks	americas	201	challenger	word	en	main	
+JOGA DE TERNO	americas	201	challenger	joke	pt	main	
+VELOX	americas	201	challenger	latin	la	main	
+insane players	americas	201	challenger	joke	en	main	
+9z Academy	americas	202	challenger	-		academy	9z
+Imp Pact fe	americas	203	challenger	-		female	Imp Pact
+QUINTESSÊNCIA	americas	203	challenger	local	pt	main	
+FLUFFY MAFIA	europe	204	challenger	joke	en	main	
+Spray and Slay	europe	204	challenger	joke	en	main	
+ex-Sprout	europe	204	challenger	-		former	Sprout
+Akuma	europe	205	challenger	local	ja	main	
+Familia Maquininha	americas	205	challenger	joke	pt	main	
+Curralzinho	americas	206	challenger	joke	pt	main	
+MEGA JUNERS	americas	206	challenger	joke	en	main	
+Prasso	americas	206	challenger	coined	en	main	
+Privateer	europe	206	challenger	word	en	main	
+AURA	europe	207	challenger	word	en	main	
+struggletony	europe	207	challenger	joke	en	main	
+888aura	europe	208	challenger	alphanumeric	en	main	
+POWERmix	asia,europe	208	challenger	mix	en	main	
+R2	americas	208	challenger	alphanumeric	en	main	
+Dripmen	europe	209	challenger	joke	en	main	
+ADEPTS	europe	210	challenger	word	en	main	
+LITE	asia	210	challenger	word	en	main	
+Steel Helmet	asia	210	challenger	compound	en	main	
+eternal premium	europe	210	challenger	joke	en	main	
+EMPIRE	americas	211	challenger	word	en	main	
+USA	americas	211	challenger	national	en	main	
+ex-Sashi Academy	europe	212	challenger	-		former	Sashi Academy
+home	europe	212	challenger	joke	en	main	
+Norway	europe	213	challenger	national	en	main	
+SKYFURY	europe	214	challenger	compound	en	main	
+Toobisie	europe	214	challenger	joke	pl	main	
+Worms	europe	214	challenger	joke	en	main	
+train launcher	europe	214	challenger	joke	en	main	
+zajezdzacze	europe	214	challenger	joke	pl	main	
+Justice For Tomorrow	asia	215	challenger	phrase	en	main	
+The Golden Horde	europe	215	challenger	the_group	en	main	
+ex-Aether	americas	215	challenger	-		former	Aether
+Glitch	europe	216	challenger	word	en	main	
+NEXORA	europe	216	challenger	coined	en	main	
+NYX	americas	216	challenger	word	en	main	
+Skele	asia	216	challenger	joke	en	main	
+Turkey	europe	216	challenger	national	en	main	
+Exceritus	americas	217	challenger	coined	en	main	
+SkyFury	europe	217	challenger	compound	en	main	
+Messitas	americas	218	challenger	joke	es	main	
+TSG	americas	218	challenger	acronym	en	main	
+Younglings	europe	218	challenger	word	en	main	
+playersclub	europe	218	challenger	joke	en	main	
+Animus Victoria	asia	220	challenger	latin	la	main	
+Insomnia	europe	220	challenger	word	en	main	
+Reign Above	americas	220	challenger	phrase	en	main	
+Club 333	americas,asia	221	challenger	alphanumeric	en	main	
+Overpeek	europe	221	challenger	compound	en	main	
+ROUNDS	europe	221	challenger	word	en	main	
+nomercy fe	europe	221	challenger	-		female	nomercy
+CRIMSON	asia	222	challenger	word	en	main	
+MEIA NOITE	americas	222	challenger	local	pt	main	
+Nas	asia	222	challenger	coined	en	main	
+benched	europe	222	challenger	joke	en	main	
+Arise	asia	224	challenger	word	en	main	
+EHISTO BASE	americas	224	challenger	coined	en	main	
+Dusty Roses	americas	225	challenger	compound	en	main	
+cirahvi	europe	225	challenger	joke	en	main	
+rottweilers	europe	225	challenger	word	en	main	
+Dark Moon	europe	226	challenger	compound	en	main	
+bankaPEPSI	europe	226	challenger	joke	pl	main	
+Blue Otter Karma	americas	227	challenger	joke	en	main	
+Kiri	americas	227	challenger	local	ja	main	
+Mercenaires	europe	227	challenger	local	fr	main	
+Aware fe	americas	229	challenger	-		female	Aware
+Deep Cross	asia	230	challenger	compound	en	main	
+Grêmio	americas	230	challenger	club	pt	main	
+inputprayers	europe	230	challenger	joke	en	main	
+ABT	europe	231	challenger	acronym	en	main	
+WROTBERRY	europe	231	challenger	joke	en	main	
+StragaSonhoS	americas	232	challenger	joke	pt	main	
+True Thunder	asia	233	challenger	compound	en	main	
+Prison Breakers	americas	234	challenger	joke	en	main	
+Revenge	asia	236	challenger	word	en	main	
+Sensation	asia	236	challenger	word	en	main	
+LE-LUX	asia	237	challenger	coined	en	main	
+GLORE	europe	238	challenger	coined	en	main	
+GhoulsW	europe	239	challenger	word	en	main	
+Nordix	europe	240	challenger	coined	en	main	
+CALAOSCORNOS	europe	241	challenger	joke	es	main	
+DOG	asia	241	challenger	word	en	main	
+Fated Rise	asia	241	challenger	compound	en	main	
+Revise	europe	241	challenger	word	en	main	
+BadGuys	europe	242	challenger	joke	en	main	
+FUT Academy	europe	242	challenger	-		academy	FUT
+M1X KS	europe	242	challenger	mix	en	main	
+A Great Chaos	europe	243	challenger	phrase	en	main	
+Clutchain fe	europe	244	challenger	-		female	Clutchain
+LFO 3	europe	244	challenger	mix	en	main	
+5dads	asia	245	challenger	joke	en	main	
+CS2News	europe	245	challenger	sponsor	en	main	
+Reactor 9	americas	245	challenger	alphanumeric	en	main	
+Pulse	americas	246	challenger	word	en	main	
+Wave	europe	246	challenger	word	en	main	
+Nyx Empyre	americas	247	challenger	compound	en	main	
+SHISHKA	europe	247	challenger	joke	ru	main	
+Straight2Killin	americas	247	challenger	joke	en	main	
+ACROBATS	europe	248	challenger	word	en	main	
+ALTAY	europe	248	challenger	heritage	en	main	
+ZEVS	asia	248	challenger	word	ru	main	
+900FPSvsECO	americas	249	challenger	joke	en	main	
+Arch	europe	249	challenger	word	en	main	
+confidence	europe	250	challenger	word	en	main	
+JUMBO	europe	251	amateur	word	en	main	
+ex-HEROIC Academy	europe	251	amateur	-		former	HEROIC Academy
+BBBMBCBS	asia	252	amateur	joke	en	main	
+shinigami	europe	252	amateur	local	ja	main	
+Clutch	asia	253	amateur	word	en	main	
+FaZe Up Next	europe	253	amateur	-		academy	FaZe
+Haemus	europe	254	amateur	heritage	en	main	
+Little Bocks	americas	254	amateur	joke	en	main	
+CAPIVARAS	americas	255	amateur	local	pt	main	
+Al-Ittihad	asia	256	amateur	club	ar	main	
+B8 Academy	europe	256	amateur	-		academy	B8
+Back2TheGame	europe	256	amateur	alphanumeric	en	main	
+VEXA	americas	257	amateur	coined	en	main	
+overTIME	europe	259	amateur	word	en	main	
+MARKandLARRY	asia	260	amateur	joke	en	main	
+Invicta	europe	261	amateur	latin	la	main	
+Teletubisie	europe	262	amateur	joke	pl	main	
+Virtual Cottage	europe	263	amateur	joke	en	main	
+XDM	asia	264	amateur	acronym	en	main	
+XI	europe	264	amateur	acronym	en	main	
+Blitzkrieg	americas	265	amateur	word	de	main	
+Raccoons	europe	265	amateur	word	en	main	
+amateurs	europe	267	amateur	joke	en	main	
+Fingers Crossed	europe	268	amateur	phrase	en	main	
+GAMEHARMONY	europe	268	amateur	compound	en	main	
+Incognito	americas	268	amateur	word	en	main	
+your end	americas	268	amateur	joke	en	main	
+Chile	americas	269	amateur	national	en	main	
+PeeP	europe	269	amateur	joke	en	main	
+Time Waves	asia	269	amateur	compound	en	main	
+antidaun	europe	270	amateur	joke	ru	main	
+ZOTIX	europe	272	amateur	coined	en	main	
+jahsdnmasjdm	americas	272	amateur	joke	en	main	
+Festina Lente	americas	273	amateur	latin	la	main	
+Tunisia	asia	273	amateur	national	en	main	
+Banger Gang	europe	274	amateur	joke	en	main	
+Jordan	asia	274	amateur	national	en	main	
+MTX	europe	274	amateur	acronym	en	main	
+Wampirki	europe	274	amateur	joke	pl	main	
+GUARA	americas	277	amateur	local	pt	main	
+Galorys Academy	americas	277	amateur	-		academy	Galorys
+eSuba	europe	277	amateur	coined	en	main	
+Coalesce	europe	278	amateur	word	en	main	
+informmix	europe	278	amateur	mix	en	main	
+Banzai	asia	279	amateur	local	ja	main	
+LFO 8	asia	279	amateur	mix	en	main	
+The KnockoutX	asia	279	amateur	the_group	en	main	
+Timewaves	asia	279	amateur	compound	en	main	
+Lore	europe	280	amateur	word	en	main	
+Ding Cuts	asia	282	amateur	joke	en	main	
+Grindas	europe	284	amateur	joke	en	main	
+LFO 7	europe	285	amateur	mix	en	main	
+METANOIA	americas	285	amateur	word	en	main	
+Xcity	europe	285	amateur	compound	en	main	
+Basement Bobs	europe	286	amateur	joke	en	main	
+ex-FUT Academy	europe	286	amateur	-		former	FUT Academy
+Voracity	europe	287	amateur	word	en	main	
+Memeories	americas	290	amateur	joke	en	main	
+bond1e	europe	290	amateur	alphanumeric	en	main	
+ex-Arcade	asia	290	amateur	-		former	Arcade
+Clutchain	europe	291	amateur	coined	en	main	
+Tricksters	europe	291	amateur	word	en	main	
+Romania	europe	292	amateur	national	en	main	
+Surge	americas	296	amateur	word	en	main	
+LFO 9	asia	297	amateur	mix	en	main	
+Next Up	europe	297	amateur	phrase	en	main	
+Red Feet	americas	298	amateur	compound	en	main	
+EXSAD	europe	299	amateur	coined	en	main	
+Jumprava	europe	299	amateur	local	lv	main	
+Matrix	europe	300	amateur	word	en	main	
+ALZON	americas	301	amateur	coined	en	main	
+Beyond Limits	americas	301	amateur	phrase	en	main	
+Imperial Academy	europe	301	amateur	-		academy	Imperial
+mouse	americas	301	amateur	word	en	main	
+Olympus	americas,europe	302	amateur	heritage	en	main	
+QuantumX	asia	302	amateur	coined	en	main	
+Wingman	europe	302	amateur	word	en	main	
+FAFO	europe	304	amateur	joke	en	main	
+HereWeGoAgain	americas	304	amateur	joke	en	main	
+Y27	europe	304	amateur	alphanumeric	en	main	
+KODEX	americas	305	amateur	coined	en	main	
+LOS NINOS	americas	306	amateur	joke	es	main	
+Pugdesonesto	americas	306	amateur	joke	pt	main	
+Charrados	americas	308	amateur	joke	es	main	
+TrafficPills	europe	309	amateur	joke	en	main	
+ELITES	americas	310	amateur	word	en	main	
+MUERTA	europe	311	amateur	local	es	main	
+BA 2	europe	313	amateur	alphanumeric	en	main	
+GamersLab	europe	313	amateur	compound	en	main	
+Unitronics	asia	313	amateur	sponsor	en	main	
+BGNS Orange	asia	314	amateur	joke	en	main	
+LEGAM	asia	314	amateur	coined	en	main	
+IDoPieca	europe	316	amateur	joke	pl	main	
+atputies	europe	318	amateur	local	lv	main	
+madlikewizards	asia	318	amateur	joke	en	main	
+the ONE	asia	318	amateur	the_group	en	main	
+5Actors	europe	320	amateur	alphanumeric	en	main	
+CTRL	europe	321	amateur	word	en	main	
+Elusive	americas	321	amateur	word	en	main	
+HAVENs	europe	322	amateur	word	en	main	
+Trainwrecks	europe	323	amateur	joke	en	main	
+WATERMELON	europe	324	amateur	joke	en	main	
+DAMAJUANA	americas	326	amateur	local	es	main	
+Martians	americas	329	amateur	word	en	main	
+PATSANVISION	europe	330	amateur	joke	ru	main	
+SINQU REHTI	europe	332	amateur	-		academy	SINQU
+TTG	europe	333	amateur	acronym	en	main	
+REVENIX	europe	335	amateur	coined	en	main	
+FRZ	americas	336	amateur	acronym	en	main	
+New Legends	americas	337	amateur	compound	en	main	
+The Bardolphs	asia	337	amateur	the_group	en	main	
+WXM	asia	338	amateur	acronym	en	main	
+Z7	europe	338	amateur	alphanumeric	en	main	
+Aimhaus	europe	339	amateur	compound	en	main	
+Diamant	europe	339	amateur	word	en	main	
+LAGUNA	europe	341	amateur	local	es	main	
+Omen	americas	341	amateur	word	en	main	
+Sementes do Mal	americas	342	amateur	local	pt	main	
+Fruju	asia	343	amateur	coined	en	main	
+Hacha	americas	344	amateur	local	es	main	
+SNITKO	europe	345	amateur	coined	en	main	
+ex-VP.Prodigy	europe	345	amateur	-		former	VP.Prodigy
+low cortisol	asia	347	amateur	joke	en	main	
+Nigel Mirage	europe	350	amateur	joke	en	main	
+EAC EXTRA	europe	352	amateur	-		academy	EAC
+Zealous	americas	354	amateur	word	en	main	
+Chicanery	americas	355	amateur	word	en	main	
+raisedbypixels	americas	355	amateur	joke	en	main	
+bLight blue	asia	356	amateur	joke	en	main	
+Zetta	americas	357	amateur	coined	en	main	
+OKSUCC	europe	358	amateur	joke	en	main	
+Unreal Nightmare	americas	358	amateur	compound	en	main	
+EXODIA	americas	361	amateur	word	en	main	
+BOJONG	europe	363	amateur	local	id	main	
+Spirit HU	europe	363	amateur	-		academy	Spirit
+flacons	europe	364	amateur	joke	en	main	
+1337	asia	366	amateur	alphanumeric	en	main	
+Mansão Maromba	americas	367	amateur	joke	pt	main	
+wachoskys	americas	386	amateur	joke	es	main	

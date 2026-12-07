@@ -1,0 +1,11838 @@
+# Places for club names (design 5.3): city-generator's cities of 15,000 people or more with a name of up to 14 characters and two words, the largest 25 per country (lite) or 150 (full), weighted by the square root of the population
+country	place	weight
+AD	les Escaldes	126
+AE	Dubai	1947
+AE	Abu Dhabi	1344
+AE	Sharjah	1342
+AE	Ajman	700
+AE	Dayrah	632
+AE	Musaffah	493
+AE	Jebel Ali	458
+AE	Business Bay	437
+AE	Dubai Marina	346
+AE	Fujairah	345
+AE	Al Majaz	341
+AE	Warīsān	330
+AE	Ar Rumaylah	293
+AE	Al Karama	275
+AE	Zayed City	252
+AE	Mirdif	246
+AE	Al Warqaa	243
+AE	Al Sajaah	230
+AE	Lahbab	230
+AE	Nāyf	230
+AE	Ţarīf Kalbā	226
+AE	Al Muteena	221
+AE	Mankhūl	203
+AE	As Saţwah	202
+AE	Khawr Fakkān	202
+AE	Jumayrā	198
+AE	Ar Rāshidīyah	196
+AE	Kalbā	194
+AE	Al Ḩamīdīyah	164
+AE	Dibba Al-Hisn	162
+AE	Al Furjan	161
+AE	Ar Ruways	158
+AE	Al Wasl	149
+AE	Al Waheda	147
+AE	Adh Dhayd	142
+AE	Halwan	139
+AE	Al Bada'a	137
+AE	Bur Dubai	137
+AE	Abū Hayl	134
+AE	Al Jurf	134
+AE	Umm Suqaym	128
+AE	Al Safa	125
+AE	Ḩattā	124
+AE	Masdar City	122
+AF	Kabul	2106
+AF	Herāt	758
+AF	Kandahār	723
+AF	Mazār-e Sharīf	723
+AF	Jalālābād	521
+AF	Kunduz	402
+AF	Ghazni	375
+AF	Balkh	339
+AF	Baghlān	329
+AF	Gardez	322
+AF	Khōst	310
+AF	Maymana	275
+AF	Khanabad	267
+AF	Bāzārak	255
+AF	Khulm	255
+AF	Taloqan	253
+AF	Bāmyān	249
+AF	Pul-e Khumrī	237
+AF	Shibirghān	236
+AF	Charikar	232
+AF	Sar-e Pul	228
+AF	Zaranj	223
+AF	Paghmān	222
+AF	Asadābād	220
+AF	Aībak	219
+AF	Fayzabad	211
+AF	Lashkar Gāh	210
+AF	Gereshk	209
+AF	Farah	209
+AF	Istālif	204
+AF	Andkhōy	195
+AF	Bahārak	180
+AF	Nīlī	173
+AF	Ghormach	173
+AF	Shīnḏanḏ	171
+AF	Rustāq	160
+AF	Khān Neshīn	160
+AF	Qarāwul	157
+AF	Jurm	152
+AF	Nahrīn	150
+AF	Baraki Barak	149
+AF	Ārt Khwājah	136
+AF	Eslam Qaleh	134
+AF	Karukh	132
+AF	Mehtar Lām	132
+AF	Kushk	130
+AF	Shahrak	126
+AF	Āsmār	125
+AF	Sang-e Chārak	124
+AF	Khāsh	123
+AF	Qarqīn	123
+AF	Barakī	122
+AF	Fayrōz Kōh	122
+AL	Tirana	647
+AL	Durrës	443
+AL	Vlorë	340
+AL	Elbasan	318
+AL	Shkodër	309
+AL	Lushnjë	251
+AL	Berat	249
+AL	Fier-Çifçi	247
+AL	Korçë	241
+AL	Fier	237
+AL	Krujë	226
+AL	Pogradec	215
+AL	Kukës	190
+AL	Kuçovë	176
+AL	Kavajë	173
+AL	Bulqizë	164
+AL	Gjirokastër	153
+AL	Librazhd	153
+AL	Patos Fshat	151
+AL	Sarandë	150
+AL	Lezhë	137
+AL	Peqin	129
+AL	Patos	126
+AM	Yerevan	1070
+AM	Shengavit	375
+AM	Nor Nork	371
+AM	Kentron	365
+AM	Erebuni	360
+AM	Ajapnyak	350
+AM	Arabkir	345
+AM	Gyumri	339
+AM	Vanadzor	279
+AM	Kanaker-Zeytun	275
+AM	Avan	242
+AM	Davtashen	228
+AM	Abovyan	225
+AM	Hrazdan	222
+AM	Vagharshapat	219
+AM	Kapan	181
+AM	Armavir	172
+AM	Charentsavan	155
+AM	Masis	152
+AM	Artashat	151
+AM	Sevan	140
+AM	Ijevan	140
+AM	Gavar	137
+AM	Artik	135
+AM	Ashtarak	133
+AM	Ararat	133
+AM	Goris	133
+AM	Dilijan	128
+AO	Luanda	1666
+AO	Lubango	775
+AO	Huambo	772
+AO	Benguela	745
+AO	Cabinda	742
+AO	Talatona	707
+AO	Malanje	675
+AO	Cazenga	652
+AO	Saurimo	627
+AO	Ingombota	608
+AO	Lobito	598
+AO	Cuíto	596
+AO	Uíge	568
+AO	Maianga	565
+AO	Luena	523
+AO	Rangel	511
+AO	Mossamedes	505
+AO	Menongue	501
+AO	Chitato	497
+AO	Sambizanga	494
+AO	Sumbe	454
+AO	Soyo	448
+AO	Dundo	421
+AO	N'dalatando	402
+AO	Mbanza Kongo	385
+AO	Caála	361
+AO	Ondjiva	349
+AO	Gabela	342
+AO	Lucapa	332
+AO	Catumbela	308
+AO	Negage	305
+AO	Porto Amboim	303
+AO	Cubal	301
+AO	Cafunfo	300
+AO	Cela	300
+AO	Quissecula	300
+AO	Matala	279
+AO	Bailundo	265
+AO	Luquembo	263
+AO	Gama	257
+AO	Camucuio	257
+AO	Ganda	255
+AO	Dondo	254
+AO	Nzagi	245
+AO	Camacupa	243
+AO	Luau	235
+AO	Caxito	235
+AO	Cuango-Luzamba	235
+AO	Samba	232
+AO	Andulo	224
+AO	Ucu Seles	218
+AO	Tômbua	216
+AO	Baía Farta	212
+AO	Calulo	210
+AO	Virei	206
+AO	Cuímba	205
+AO	Buco Zau	202
+AO	Cacuso	198
+AO	Balombo	191
+AO	Humbe	190
+AO	Bocoio	187
+AO	Xangongo	187
+AO	Cazombo	184
+AO	Mussende	183
+AO	Songo	177
+AO	Caluquembe	176
+AO	Santa Clara	170
+AO	N'zeto	170
+AO	Catabola	170
+AO	Quibala	165
+AO	Catchiungo	164
+AO	Chinguar	164
+AO	Cuilo	163
+AO	Lubalo	162
+AO	Chitembo	158
+AO	Dombe Grande	158
+AO	Belize	156
+AO	Quipungo	152
+AO	Longonjo	152
+AO	Sanza Pombo	152
+AO	Ucuma	148
+AO	Camabatela	148
+AO	Mungo	147
+AO	Capunda	146
+AO	Conda	146
+AO	Tombôco	143
+AO	Cassanguidi	141
+AO	Cuemba	141
+AO	Golungo Alto	141
+AO	Lucala	139
+AO	Lumbala	138
+AO	Nharêa	134
+AO	Cambundi	131
+AO	Alto Hama	130
+AO	Londuimbali	130
+AO	Cangandala	127
+AO	Caconda	122
+AO	Cacongo	122
+AO	Calonamba	122
+AO	Calucinga	122
+AO	Cuchi	122
+AR	Buenos Aires	1700
+AR	Córdoba	1451
+AR	Rosario	974
+AR	Salta	722
+AR	Santa Fe	625
+AR	Corrientes	589
+AR	Posadas	553
+AR	Bahía Blanca	547
+AR	Resistencia	539
+AR	Merlo	519
+AR	Quilmes	512
+AR	Paraná	497
+AR	Neuquén	481
+AR	Formosa	471
+AR	La Plata	442
+AR	Berazategui	425
+AR	La Rioja	423
+AR	San Luis	412
+AR	San Miguel	411
+AR	Ituzaingó	410
+AR	Catamarca	399
+AR	Río Cuarto	396
+AR	Balvanera	390
+AR	Concordia	381
+AR	Belgrano	373
+AR	San Rafael	344
+AR	Tandil	340
+AR	Ezeiza	339
+AR	Mendoza	339
+AR	Villa Lugano	338
+AR	San Juan	330
+AR	Castelar	328
+AR	San Justo	324
+AR	Santa Rosa	321
+AR	Morón	315
+AR	Zárate	315
+AR	Trelew	313
+AR	Luján	312
+AR	Villa Mercedes	311
+AR	Río Gallegos	310
+AR	Villa María	304
+AR	Pergamino	302
+AR	Reconquista	300
+AR	Olavarría	300
+AR	Rafaela	298
+AR	Junín	296
+AR	Campana	295
+AR	San Martín	287
+AR	Pilar	285
+AR	Bella Vista	282
+AR	Gualeguaychú	280
+AR	Barracas	278
+AR	Cipolletti	274
+AR	Chimbas	272
+AR	Necochea	271
+AR	General Roca	271
+AR	Venado Tuerto	269
+AR	Don Torcuato	267
+AR	Goya	265
+AR	Puerto Madryn	254
+AR	Mercedes	252
+AR	Tartagal	247
+AR	Hurlingham	245
+AR	Santo Tomé	243
+AR	San Francisco	243
+AR	El Palomar	243
+AR	Colón	241
+AR	Punta Alta	239
+AR	General Pico	239
+AR	Colegiales	239
+AR	Ushuaia	238
+AR	Oberá	238
+AR	Chivilcoy	233
+AR	Azul	232
+AR	Río Tercero	231
+AR	Los Polvorines	231
+AR	Río Grande	230
+AR	Barranqueras	225
+AR	Yerba Buena	225
+AR	Viedma	221
+AR	Tafí Viejo	220
+AR	Boedo	220
+AR	Palpalá	220
+AR	San Lorenzo	218
+AR	Chascomús	218
+AR	San Pedro	218
+AR	Cutral-Có	218
+AR	Tres Arroyos	217
+AR	San Isidro	213
+AR	Pehuajó	212
+AR	Santa Lucía	209
+AR	Villa Ángela	209
+AR	Nogoyá	208
+AR	Chilecito	206
+AR	Lincoln	204
+AR	Tortuguitas	203
+AR	Pocito	202
+AR	Alta Gracia	201
+AR	Salto	200
+AR	Balcarce	197
+AR	Retiro	197
+AR	Alderetes	196
+AR	San Vicente	196
+AR	Haedo	194
+AR	Santos Lugares	193
+AR	Curuzú Cuatiá	191
+AR	Caleta Olivia	190
+AR	Esperanza	189
+AR	Saladillo	189
+AR	Bell Ville	187
+AR	Chacabuco	186
+AR	Caucete	183
+AR	Pontevedra	183
+AR	Gualeguay	182
+AR	Aguilares	180
+AR	Quitilipi	179
+AR	Puerto Iguazú	179
+AR	Villaguay	179
+AR	Casilda	179
+AR	Zapala	178
+AR	Villa Regina	177
+AR	Tigre	176
+AR	Famaillá	176
+AR	Chajarí	175
+AR	Centenario	170
+AR	Garupá	170
+AR	Esquel	169
+AR	Adrogué	168
+AR	Machagai	168
+AR	Villa Dolores	167
+AR	Charata	167
+AR	Coronel Suárez	164
+AR	Las Breñas	164
+AR	Muñiz	164
+AR	Jesús María	164
+AR	Fontana	164
+AR	Apóstoles	163
+AR	Arrecifes	162
+AR	Esquina	162
+AR	Rawson	162
+AR	Allen	162
+AR	Dolores	159
+AR	Plottier	159
+AR	Victoria	159
+AR	Jardín América	158
+AR	La Calera	157
+AR	Tres Isletas	157
+AR	La Paz	157
+AR	Monte Caseros	157
+AR	Pérez	156
+AT	Vienna	1301
+AT	Graz	551
+AT	Linz	453
+AT	Favoriten	449
+AT	Donaustadt	432
+AT	Floridsdorf	403
+AT	Salzburg	397
+AT	Innsbruck	364
+AT	Ottakring	323
+AT	Simmering	318
+AT	Landstraße	314
+AT	Penzing	313
+AT	Meidling	312
+AT	Brigittenau	295
+AT	Fünfhaus	276
+AT	Döbling	275
+AT	Villach	243
+AT	Hernals	240
+AT	Margareten	233
+AT	Hietzing	233
+AT	Währing	227
+AT	Aspern	225
+AT	Dornbirn	222
+AT	Alsergrund	204
+AT	Steyr	196
+AT	Hötting	187
+AT	Feldkirch	183
+AT	Jakomini	181
+AT	Pradl	181
+AT	Neubau	178
+AT	Mariahilf	177
+AT	Lend	176
+AT	Bregenz	173
+AT	Gries	171
+AT	Baden	162
+AT	Traun	159
+AT	Wolfsberg	158
+AT	Geidorf	157
+AT	Josefstadt	157
+AT	Lustenau	151
+AT	Sankt Pölten	148
+AT	Essling	146
+AT	Mödling	143
+AT	Eggenberg	143
+AT	Sankt Peter	143
+AT	Sankt Martin	141
+AT	Andritz	138
+AT	Wilten	135
+AT	Wels	130
+AT	Innere Stadt	128
+AT	Hohenems	128
+AT	Stockerau	128
+AT	Straßgang	128
+AT	Sankt Leonhard	126
+AT	Wetzelsdorf	125
+AT	Klosterneuburg	125
+AT	Amstetten	125
+AT	Telfs	123
+AT	Bludenz	123
+AT	Perchtoldsdorf	123
+AU	Sydney	2357
+AU	Melbourne	2313
+AU	Brisbane	1667
+AU	Perth	1520
+AU	Adelaide	1212
+AU	Gold Coast	800
+AU	Newcastle	713
+AU	Canberra	606
+AU	Central Coast	589
+AU	Sunshine Coast	589
+AU	Logan City	587
+AU	Geelong	532
+AU	Wollongong	529
+AU	Hobart	503
+AU	Townsville	449
+AU	Cairns	391
+AU	Toowoomba	377
+AU	Darwin	374
+AU	Mackay	349
+AU	Ballarat	335
+AU	Bendigo	321
+AU	Caloundra	310
+AU	Launceston	302
+AU	Mandurah	301
+AU	Maitland	299
+AU	Rockhampton	285
+AU	Coffs Harbour	281
+AU	Blue Mountains	280
+AU	Bunbury	276
+AU	Bundaberg	272
+AU	Adelaide Hills	269
+AU	Point Cook	258
+AU	Craigieburn	255
+AU	Pittwater	252
+AU	Tarneit	237
+AU	Pakenham	233
+AU	Hervey Bay	229
+AU	Port Macquarie	228
+AU	Reservoir	226
+AU	Berwick	224
+AU	Werribee	224
+AU	Blacktown	217
+AU	Gladstone	213
+AU	Tamworth	209
+AU	Dubbo	209
+AU	Glen Waverley	206
+AU	Orange	205
+AU	Castle Hill	198
+AU	Wodonga	197
+AU	Sunbury	197
+AU	Geraldton	196
+AU	Baldivis	194
+AU	St Albans	194
+AU	Frankston	193
+AU	Auburn	193
+AU	Baulkham Hills	192
+AU	Truganina	191
+AU	Bathurst	190
+AU	Mount Waverley	188
+AU	Saint Albans	187
+AU	Albany	187
+AU	Bankstown	187
+AU	Mildura	186
+AU	Canning Vale	186
+AU	Frankston East	186
+AU	Preston	184
+AU	Palmerston	184
+AU	Rowville	183
+AU	Epping	183
+AU	Southport	182
+AU	Warrnambool	181
+AU	Shepparton	179
+AU	Doncaster East	176
+AU	Noble Park	176
+AU	Kwinana	174
+AU	Maroubra	174
+AU	Bentleigh East	174
+AU	Dandenong	174
+AU	Keysborough	173
+AU	Wangaratta	173
+AU	Hurstville	172
+AU	Merrylands	172
+AU	Kalgoorlie	171
+AU	Randwick	170
+AU	Buderim	170
+AU	Mill Park	169
+AU	Richmond	169
+AU	Bundoora	168
+AU	Mosman	167
+AU	Narre Warren	166
+AU	Kellyville	166
+AU	Liverpool	166
+AU	Maryborough	166
+AU	Ferntree Gully	166
+AU	Doreen	165
+AU	Traralgon	164
+AU	Quakers Hill	164
+AU	Parramatta	164
+AU	Coburg	163
+AU	Croydon	163
+AU	Ryde	162
+AU	Caboolture	162
+AU	Devonport	162
+AU	Marrickville	162
+AU	Glen Iris	162
+AU	Hampton Park	161
+AU	Strathfield	161
+AU	Mornington	160
+AU	Mount Gambier	160
+AU	Northcote	159
+AU	South Yarra	159
+AU	Alice Springs	159
+AU	Chatswood	159
+AU	Doncaster	158
+AU	South Morang	158
+AU	Upper Coomera	158
+AU	Brunswick	158
+AU	Bacchus Marsh	157
+AU	Ellenbrook	157
+AU	Goulburn	157
+AU	Kew	157
+AU	Campsie	156
+AU	Wollert	156
+AU	Greenacre	156
+AU	Dianella	155
+AU	Carlingford	155
+AU	Roxburgh Park	155
+AU	Morphett Vale	155
+AU	Cheltenham	155
+AU	Glenroy	154
+AU	Ashfield	154
+AU	Thornlie	154
+AU	Boronia	154
+AU	Greystanes	153
+AU	Mernda	153
+AU	Brighton	152
+AU	Lalor	152
+AU	Cessnock	152
+AU	Robina	152
+AU	Mooroolbark	152
+AU	Glenmore Park	151
+AU	Southbank	150
+AU	Forest Lake	150
+AU	Morley	150
+AU	Hornsby	150
+AU	Gympie	150
+AU	Hawthorn	149
+AU	Malvern East	149
+AU	Springvale	149
+AU	Langwarrin	149
+AW	Oranjestad	173
+AW	Noord	156
+AW	Tanki Leendert	147
+AW	San Nicolas	123
+AZ	Baku	1533
+AZ	Sumqayıt	599
+AZ	Ganja	579
+AZ	Lankaran	490
+AZ	Tovuz	421
+AZ	Yevlakh	357
+AZ	Mingachevir	326
+AZ	Naxçıvan	312
+AZ	Qaraçuxur	296
+AZ	Lerik	295
+AZ	Saatlı	295
+AZ	Şirvan	265
+AZ	Sheki	262
+AZ	Bakıxanov	258
+AZ	Agdzhabedy	207
+AZ	Göyçay	206
+AZ	Bilajari	205
+AZ	Maştağa	200
+AZ	Ağdam	199
+AZ	Khirdalan	195
+AZ	Barda	193
+AZ	Xaçmaz	193
+AZ	Salyan	191
+AZ	Hövsan	191
+AZ	Jalilabad	190
+AZ	Shamkhor	188
+AZ	Imishli	185
+AZ	Zaqatala	179
+AZ	Lokbatan	175
+AZ	Sabirabad	175
+AZ	Shamakhi	171
+AZ	İsmayıllı	170
+AZ	Amirdzhan	168
+AZ	Fizuli	164
+AZ	Buzovna	157
+AZ	Biny Selo	157
+AZ	Ağdaş	153
+AZ	Divichibazar	152
+AZ	Hacıqabul	152
+AZ	Quba	150
+AZ	Zabrat	146
+AZ	Sabunçu	145
+AZ	Kyurdarmir	138
+AZ	Qazax	137
+AZ	Şuşa	137
+AZ	Neftçala	137
+AZ	Terter	135
+AZ	Pushkino	135
+AZ	Göygöl	133
+AZ	Əhmədbəyli	131
+AZ	Aghsu	131
+AZ	Yeni Suraxanı	127
+AZ	Qusar	127
+AZ	Ujar	125
+AZ	Beylagan	125
+AZ	Mardakan	124
+AZ	Astara	123
+BA	Sarajevo	835
+BA	Banja Luka	470
+BA	Zenica	405
+BA	Tuzla	377
+BA	Mostar	323
+BA	Bihać	275
+BA	Ilidža	267
+BA	Lukavac	211
+BA	Bugojno	203
+BA	Brčko	197
+BA	Bijeljina	194
+BA	Prijedor	191
+BA	Trebinje	182
+BA	Travnik	176
+BA	Doboj	165
+BA	Cazin	147
+BA	Velika Kladuša	139
+BA	Visoko	134
+BA	Goražde	133
+BA	Konjic	126
+BA	Gračanica	126
+BA	Gradačac	125
+BA	Bosanska Krupa	123
+BB	Bridgetown	314
+BD	Dhaka	3218
+BD	Chattogram	1980
+BD	Gazipur	1635
+BD	Khulna	1225
+BD	Rangpur	1016
+BD	Comilla	1015
+BD	Rajshahi	874
+BD	Pallabi	773
+BD	Mohammadpur	726
+BD	Hāthazāri	706
+BD	Bāndarban	704
+BD	Shibganj	615
+BD	Natore	608
+BD	Kafrul	583
+BD	Tungi	581
+BD	Bhatara	569
+BD	Savar	535
+BD	Narsingdi	530
+BD	Nagar Naluākot	522
+BD	Bagerhat	516
+BD	Brāhmanbāria	514
+BD	Jessore	494
+BD	Nāgarpur	488
+BD	Sylhet	487
+BD	Mymensingh	474
+BD	Narayanganj	473
+BD	Ashuganj City	459
+BD	Bogra	458
+BD	Dinajpur	454
+BD	Karnaphuli	451
+BD	Chāndpur	451
+BD	Motijheel	450
+BD	Barishal	450
+BD	Saidpur	447
+BD	Pār Naogaon	439
+BD	Pābna	432
+BD	Paltan	430
+BD	Tangail	424
+BD	Jamālpur	410
+BD	Puthia	399
+BD	Ramna Maidan	379
+BD	Nawābganj	377
+BD	Kushtia	368
+BD	Maijdi	364
+BD	Sonārgaon	361
+BD	Sātkhira	359
+BD	Sirajganj	357
+BD	Tungipara	338
+BD	Farīdpur	335
+BD	Sherpur	328
+BD	Rangamati	326
+BD	Bhairab Bāzār	325
+BD	Shāhzādpur	320
+BD	Bhola	315
+BD	Azimpur	311
+BD	Kishorganj	301
+BD	Bibir Hat	298
+BD	Habiganj	298
+BD	Madaripur	291
+BD	Feni	290
+BD	Lākshām	287
+BD	Ishwardi	286
+BD	Sarishābāri	285
+BD	Netrakona	281
+BD	Sunāmganj	273
+BD	Joypur Hāt	270
+BD	Mānikganj	268
+BD	Thākurgaon	267
+BD	Pālang	260
+BD	Lalmonirhat	255
+BD	Patuakhali	255
+BD	Rāipur	254
+BD	Lakshmīpur	248
+BD	Maulavi Bāzār	240
+BD	Rāmganj	235
+BD	Narail	235
+BD	Pirojpur	233
+BD	Dhanmondi	233
+BD	Sandwīp	228
+BD	Sātkania	228
+BD	Patiya	227
+BD	Gopālganj	227
+BD	Khagrachhari	224
+BD	Chilmāri	223
+BD	Nageswari	222
+BD	Panchagarh	220
+BD	Parbatipur	219
+BD	Paotana Hat	214
+BD	Burhānuddin	214
+BD	Kālīganj	214
+BD	Dohār	213
+BD	Hājīganj	211
+BD	Bhanga	208
+BD	Lālmohan	205
+BD	Jhingergācha	205
+BD	Mirzāpur	203
+BD	Sakhipur	202
+BD	Teknāf	201
+BD	Gaurnadi	201
+BD	Kālia	201
+BD	Dohazāri	200
+BD	Bera	199
+BD	Mehendiganj	199
+BD	Chhāgalnāiya	198
+BD	Chhātak	198
+BD	Nālchiti	197
+BD	Bherāmāra	195
+BD	Phultala	195
+BD	Dukuria	195
+BD	Baniachang	194
+BD	Sarankhola	191
+BD	Pīrgaaj	186
+BD	Bājitpur	186
+BD	Char Bhadrāsan	186
+BD	Mātuail	185
+BD	Gafargaon	185
+BD	Badarganj	181
+BD	Nabīnagar	178
+BD	Morrelgonj	178
+BD	Kesabpur	176
+BD	Bhāndāria	174
+BD	Mathba	173
+BD	Burirchar	172
+BD	Raojān	160
+BD	Manikchari	158
+BD	Muktāgācha	157
+BD	Srimangal	153
+BD	Ayla Patakata	141
+BD	Natona	140
+BD	Charāmaddi	135
+BE	Brussels	1009
+BE	Antwerpen	727
+BE	Gent	515
+BE	Charleroi	447
+BE	Liège	442
+BE	Anderlecht	401
+BE	Schaerbeek	364
+BE	Brugge	344
+BE	Namur	333
+BE	Leuven	318
+BE	Mons	309
+BE	Ixelles	294
+BE	Uccle	288
+BE	Deurne	281
+BE	Hasselt	279
+BE	Aalst	278
+BE	Mechelen	278
+BE	La Louvière	277
+BE	Kortrijk	272
+BE	Tournai	264
+BE	Ostend	263
+BE	Sint-Niklaas	263
+BE	Genk	252
+BE	Seraing	246
+BE	Forest	237
+BE	Roeselare	237
+BE	Verviers	230
+BE	Jette	229
+BE	Mouscron	228
+BE	Saint-Gilles	224
+BE	Etterbeek	220
+BE	Borgerhout	215
+BE	Dendermonde	214
+BE	Beveren	213
+BE	Merksem	211
+BE	Turnhout	210
+BE	Berchem	209
+BE	Evere	204
+BE	Lokeren	204
+BE	Wilrijk	203
+BE	Beringen	202
+BE	Dilbeek	199
+BE	Sint-Truiden	195
+BE	Brasschaat	192
+BE	Grimbergen	192
+BE	Vilvoorde	192
+BE	Herstal	191
+BE	Maasmechelen	190
+BE	Waregem	189
+BE	Châtelet	188
+BE	Ieper	187
+BE	Ninove	187
+BE	Geel	186
+BE	Halle	186
+BE	Hoboken	186
+BE	Wavre	185
+BE	Auderghem	184
+BE	Knokke-Heist	184
+BE	Schoten	183
+BE	Lier	182
+BE	Mol	181
+BE	Binche	179
+BE	Lommel	179
+BE	Menen	179
+BE	Oudenaarde	179
+BE	Tienen	178
+BE	Evergem	178
+BE	Heusden	176
+BE	Wevelgem	176
+BE	Geraardsbergen	176
+BE	Blauwput	174
+BE	Kessel-Lo	174
+BE	Helchteren	173
+BE	Houthalen	173
+BE	Tongeren	173
+BE	Deinze	173
+BE	Waterloo	173
+BE	Bilzen	172
+BE	Courcelles	172
+BE	Asse	170
+BE	Zaventem	168
+BE	Aarschot	166
+BE	Ans	165
+BE	Ath	163
+BE	Kapellen	163
+BE	Izegem	162
+BE	Arlon	162
+BE	Temse	161
+BE	Harelbeke	161
+BE	Herentals	161
+BE	Maaseik	159
+BE	Flémalle-Haute	159
+BE	Soignies	158
+BE	Ganshoren	158
+BE	Lanaken	157
+BE	Mortsel	157
+BE	Jumet	157
+BE	Zottegem	156
+BE	Ronse	156
+BE	Nivelles	155
+BE	Andenne	155
+BE	Marcinelle	154
+BE	Oupeye	154
+BE	Wondelgem	153
+BE	Overijse	153
+BE	Zwevegem	153
+BE	Ekeren	153
+BE	Heverlee	153
+BE	Beersel	152
+BE	Wetteren	151
+BE	Hamme	151
+BE	Willebroek	151
+BE	Saint-Nicolas	150
+BE	Westerlo	150
+BE	Diest	150
+BE	Saint-Ghislain	150
+BE	Manage	149
+BE	Maldegem	149
+BE	Fleurus	149
+BE	Koekelberg	148
+BE	Zedelgem	148
+BE	Koksijde	148
+BE	Edegem	148
+BE	Gembloux	147
+BE	Rixensart	147
+BE	Oostkamp	147
+BE	Zemst	145
+BE	Grivegnée	145
+BE	Chaudfontaine	145
+BE	Nijlen	144
+BE	Tervuren	144
+BE	Frameries	144
+BE	Schilde	143
+BE	Kontich	142
+BE	Zele	142
+BE	Boussu	142
+BE	Gilly	142
+BE	Bornem	141
+BE	Balen	141
+BE	Huy	141
+BE	Colfontaine	141
+BE	Zonhoven	141
+BE	Assebroek	141
+BE	Lochristi	140
+BE	Jambes	140
+BE	Poperinge	140
+BE	Sint-Andries	139
+BE	Tielt	139
+BE	Herent	139
+BE	Eeklo	138
+BF	Ouagadougou	1554
+BF	Bobo-Dioulasso	951
+BF	Koudougou	400
+BF	Saaba	369
+BF	Ouahigouya	353
+BF	Kaya	349
+BF	Banfora	343
+BF	Pouytenga	311
+BF	Houndé	295
+BF	Fada N'gourma	271
+BF	Nioko I	255
+BF	Dédougou	252
+BF	Tenkodogo	249
+BF	Djibo	248
+BF	Kongoussi	232
+BF	Léo	227
+BF	Koupéla	222
+BF	Titao	220
+BF	Saonré	218
+BF	Dori	216
+BF	Aribinda	214
+BF	Gaoua	213
+BF	Garango	201
+BF	Gourcy	200
+BF	Yako	197
+BF	Zorgo	188
+BF	Réo	184
+BF	Orodara	183
+BF	Ziniaré	182
+BF	Niangoloko	182
+BF	Nouna	180
+BF	Bama	177
+BF	Bittou	177
+BF	Kombissiri	169
+BF	Manga	169
+BF	Pô	168
+BF	Bourzanga	165
+BF	Barogo	163
+BF	Gao	163
+BF	Tougan	162
+BF	Sapouy	162
+BF	Yalgo	162
+BF	Kokologo	161
+BF	Dano	161
+BF	Mogtédo	160
+BF	Diébougou	160
+BF	Boussé	158
+BF	Solenzo	157
+BF	Boulsa	156
+BF	Pissila	153
+BF	Béguédo	148
+BF	Zabré	147
+BF	Bogandé	146
+BF	Boromo	142
+BF	Cinkansé	141
+BF	Zinguédéssé	140
+BF	Korsimoro	137
+BF	Batié	134
+BF	Kouka	131
+BF	Natiaboani	129
+BF	Tita	128
+BF	Kindi	128
+BF	Namponkoré	128
+BF	Tô	127
+BF	Toma	126
+BF	Diapaga	125
+BF	Karankasso	124
+BF	Gomboussougou	124
+BF	Gayéri	123
+BF	Pa	123
+BF	Mani	123
+BF	Sabou	123
+BF	Kompienga	123
+BG	Sofia	1074
+BG	Plovdiv	574
+BG	Varna	565
+BG	Burgas	459
+BG	Stara Zagora	349
+BG	Ruse	348
+BG	Pleven	300
+BG	Sliven	289
+BG	Pernik	287
+BG	Shumen	269
+BG	Dobrich	264
+BG	Blagoevgrad	260
+BG	Haskovo	254
+BG	Yambol	252
+BG	Veliko Tŭrnovo	243
+BG	Pazardzhik	235
+BG	Asenovgrad	234
+BG	Vratsa	223
+BG	Gabrovo	219
+BG	Kazanlak	219
+BG	Montana	218
+BG	Kyustendil	216
+BG	Kardzhali	210
+BG	Dimitrovgrad	195
+BG	Vidin	187
+BG	Targovishte	187
+BG	Dupnitsa	186
+BG	Petrich	175
+BG	Smolyan	175
+BG	Karlovo	174
+BG	Svishtov	174
+BG	Silistra	172
+BG	Razgrad	170
+BG	Sandanski	169
+BG	Lovech	167
+BG	Asparuhovo	164
+BG	Samokov	164
+BG	Sevlievo	157
+BG	Nova Zagora	154
+BG	Troyan	145
+BG	Aytos	145
+BG	Botevgrad	145
+BG	Gotse Delchev	143
+BG	Velingrad	142
+BG	Karnobat	140
+BG	Panagyurishte	139
+BG	Harmanli	138
+BG	Peshtera	137
+BG	Lom	136
+BG	Parvomay	130
+BG	Svilengrad	130
+BG	Popovo	129
+BG	Rakovski	126
+BG	Chirpan	123
+BG	Berkovitsa	123
+BH	Al Muharraq	420
+BH	Manama	384
+BH	Madīnat Ḩamad	365
+BH	Sitrah	269
+BH	Jidd Ḩafş	258
+BH	Dār Kulayb	256
+BI	Bujumbura	877
+BI	Gitega	255
+BI	Ngozi	248
+BI	Mpanda	243
+BI	Rumonge	236
+BI	Cibitoke	192
+BI	Kayanza	184
+BI	Cendajuru	180
+BI	Bubanza	176
+BI	Vyanda	172
+BI	Zanandore	167
+BI	Gatumba	135
+BI	Karusi	126
+BI	Kirundo	125
+BJ	Cotonou	824
+BJ	Abomey-Calavi	621
+BJ	Porto-Novo	514
+BJ	Parakou	505
+BJ	Godomè	503
+BJ	Abomey	343
+BJ	Djougou	308
+BJ	Bohicon	306
+BJ	Ekpé	274
+BJ	Nikki	257
+BJ	Malanville	254
+BJ	Kandi	237
+BJ	Kérou	233
+BJ	Natitingou	231
+BJ	Pobé	222
+BJ	Ouidah	218
+BJ	Lokossa	217
+BJ	Bassila	216
+BJ	Tchaourou	209
+BJ	Cové	209
+BJ	Sakété	209
+BJ	Comé	206
+BJ	Missérété	204
+BJ	Dogbo	203
+BJ	Kétou	199
+BJ	Savalou	195
+BJ	Banikoara	194
+BJ	Péhonko	193
+BJ	Kalalé	188
+BJ	Sinendé	188
+BJ	Banigbé	179
+BJ	Savé	177
+BJ	Bembèrèkè	177
+BJ	Dassa-Zoumè	172
+BJ	Kopargo	169
+BJ	Kouandé	165
+BJ	Tanguiéta	165
+BJ	Kpozoun	163
+BJ	Sé	163
+BJ	Ségbana	163
+BJ	Aplahoué	162
+BJ	Cobly	158
+BJ	Matéri	156
+BJ	Adjarra	155
+BJ	Djidja	154
+BJ	Klouékanmè	154
+BJ	Semi	154
+BJ	Allada	153
+BJ	Ndali	153
+BJ	Boukoumbé	150
+BJ	Adjaouèrè	148
+BJ	Toviklin	147
+BJ	Avrankou	143
+BJ	Glazoué	142
+BJ	Ganvié	141
+BJ	Djakotomé	140
+BJ	Zinvié	135
+BJ	Banté	133
+BJ	Ouaké	131
+BJ	Ouinhi	131
+BJ	Tobré	130
+BJ	Zé	130
+BJ	Toukountouna	128
+BJ	Pèrèrè	126
+BJ	Ouessé	125
+BJ	Athiémé	123
+BN	Sengkurong	202
+BN	Mentiri	198
+BN	Kuala Belait	177
+BN	Seria	173
+BN	Tutong	138
+BN	Serasa	136
+BN	Liang	130
+BO	La Paz	1416
+BO	Cochabamba	917
+BO	Sucre	474
+BO	Oruro	457
+BO	Sacaba	425
+BO	Quillacollo	415
+BO	Tarija	399
+BO	Potosí	376
+BO	Riberalta	315
+BO	Montero	298
+BO	Viacha	294
+BO	Trinidad	290
+BO	Yacuiba	288
+BO	Tiquipaya	250
+BO	Vinto	242
+BO	Colcapirhua	230
+BO	Sipe Sipe	217
+BO	Caranavi	214
+BO	Villamontes	199
+BO	Guayaramerín	190
+BO	Bermejo	188
+BO	Mizque	175
+BO	Villazón	174
+BO	Llallagua	168
+BO	Camiri	167
+BO	Cobija	163
+BO	San Borja	157
+BO	Tupiza	149
+BO	Warnes	148
+BO	Achocalla	140
+BO	Cotoca	135
+BO	Villa Yapacaní	135
+BO	Laja	134
+BO	El Torno	125
+BO	Huanuni	124
+BO	Punata	123
+BR	São Paulo	3521
+BR	Belo Horizonte	1650
+BR	Salvador	1647
+BR	Fortaleza	1549
+BR	Manaus	1490
+BR	Brasília	1486
+BR	Curitiba	1396
+BR	Recife	1286
+BR	Goiânia	1239
+BR	Belém	1225
+BR	Porto Alegre	1220
+BR	Guarulhos	1081
+BR	Maceió	1016
+BR	Campinas	1016
+BR	São Luís	958
+BR	Campo Grande	952
+BR	Natal	947
+BR	Teresina	933
+BR	Nova Iguaçu	907
+BR	João Pessoa	904
+BR	Osasco	854
+BR	Ribeirão Preto	844
+BR	Jaboatão	838
+BR	Sorocaba	829
+BR	Aracaju	815
+BR	Santo André	814
+BR	Contagem	792
+BR	Cuiabá	786
+BR	Londrina	767
+BR	Uberlândia	751
+BR	Porto Velho	741
+BR	Serra	722
+BR	Macapá	716
+BR	Florianópolis	713
+BR	Mauá	691
+BR	Belford Roxo	683
+BR	Joinville	679
+BR	Niterói	676
+BR	Jundiaí	666
+BR	Ananindeua	659
+BR	Santos	659
+BR	Boa Vista	648
+BR	Rio Branco	648
+BR	Montes Claros	644
+BR	Piracicaba	638
+BR	Caruaru	634
+BR	Vila Velha	628
+BR	Diadema	627
+BR	Carapicuíba	622
+BR	Petrolina	622
+BR	Grajaú	620
+BR	Betim	620
+BR	Bauru	616
+BR	Olinda	606
+BR	Blumenau	602
+BR	Franca	599
+BR	Caucaia	596
+BR	Cariacica	595
+BR	Praia Grande	592
+BR	Campina Grande	591
+BR	Paulista	585
+BR	Uberaba	581
+BR	São Vicente	574
+BR	Canoas	573
+BR	Guarujá	568
+BR	Pelotas	566
+BR	Anápolis	565
+BR	Taubaté	564
+BR	Barueri	563
+BR	Várzea Grande	561
+BR	Vitória	559
+BR	Maringá	558
+BR	Jardim Angela	558
+BR	Suzano	554
+BR	Palmas	553
+BR	Ponta Grossa	541
+BR	Limeira	540
+BR	Ceilândia	536
+BR	Sumaré	535
+BR	Viamão	534
+BR	Santa Maria	533
+BR	Volta Redonda	529
+BR	Petrópolis	522
+BR	Capao Redondo	520
+BR	São José	520
+BR	Parauapebas	518
+BR	Parnamirim	517
+BR	Sapopemba	516
+BR	Gravataí	515
+BR	Mossoró	514
+BR	Sacomã	511
+BR	Rondonópolis	509
+BR	Cascavel	507
+BR	Indaiatuba	506
+BR	Novo Hamburgo	504
+BR	Cotia	504
+BR	Cidade Ademar	499
+BR	Americana	497
+BR	Colombo	497
+BR	Magé	494
+BR	Arapiraca	494
+BR	Brasilandia	493
+BR	Itapevi	491
+BR	Marília	490
+BR	Itaboraí	490
+BR	Cabo Frio	488
+BR	Juazeiro	488
+BR	Campo Limpo	486
+BR	Maracanaú	484
+BR	Hortolândia	484
+BR	Divinópolis	481
+BR	Ipatinga	478
+BR	Sete Lagoas	477
+BR	Rio Verde	475
+BR	Santa Luzia	468
+BR	Samambaia	468
+BR	Imperatriz	467
+BR	Sinop	465
+BR	Jabaquara	464
+BR	Jacareí	462
+BR	Maricá	460
+BR	Jaraguá	460
+BR	Itaquera	459
+BR	São Leopoldo	457
+BR	Luziânia	457
+BR	Itabuna	453
+BR	Itaim Paulista	453
+BR	São Carlos	453
+BR	Sobral	451
+BR	Rio Claro	449
+BR	Plano Piloto	446
+BR	Taguatinga	440
+BR	Castanhal	438
+BR	Nova Friburgo	437
+BR	Planaltina	435
+BR	Santarém	435
+BR	Camaçari	434
+BR	Rio Grande	433
+BR	Alvorada	433
+BR	Cidade Dutra	427
+BR	Guarapuava	427
+BR	Pirituba	424
+BR	Passo Fundo	424
+BR	Teresópolis	420
+BR	Palhoça	419
+BR	Timon	418
+BR	Ibirité	413
+BR	Araçatuba	412
+BR	Vila Andrade	411
+BR	Araraquara	410
+BS	Nassau	477
+BS	Lucaya	216
+BS	Freeport	164
+BS	Killarney	133
+BT	Thimphu	314
+BT	Phuntsholing	166
+BT	Tsirang	150
+BT	Punākha	147
+BW	Gaborone	496
+BW	Francistown	322
+BW	Mogoditshane	297
+BW	Maun	292
+BW	Molepolole	274
+BW	Serowe	236
+BW	Tlokweng	236
+BW	Palapye	229
+BW	Mochudi	224
+BW	Mahalapye	220
+BW	Kanye	219
+BW	Selebi-Phikwe	206
+BW	Letlhakane	191
+BW	Ramotswa	182
+BW	Lobatse	173
+BW	Mmopone	160
+BW	Thamaga	159
+BW	Mosopa	154
+BW	Tonota	153
+BW	Bobonong	146
+BW	Gabane	142
+BW	Ghanzi	138
+BW	Jwaneng	137
+BW	Tutume	136
+BW	Janeng	130
+BY	Minsk	1320
+BY	Homyel'	708
+BY	Hrodna	601
+BY	Vitebsk	599
+BY	Mahilyow	594
+BY	Brest	587
+BY	Bobruysk	455
+BY	Baranovichi	414
+BY	Barysaw	368
+BY	Pinsk	353
+BY	Mazyr	324
+BY	Lida	322
+BY	Orsha	321
+BY	Soligorsk	313
+BY	Novopolotsk	309
+BY	Maladziečna	298
+BY	Polotsk	282
+BY	Zhlobin	277
+BY	Rechytsa	255
+BY	Horad Zhodzina	252
+BY	Svetlogorsk	250
+BY	Slutsk	245
+BY	Kobryn	229
+BY	Slonim	221
+BY	Volkovysk	217
+BY	Kalinkovichi	192
+BY	Smarhoń	188
+BY	Rahachow	178
+BY	Dzyarzhynsk	173
+BY	Osipovichi	171
+BY	Horki	170
+BY	Byaroza	168
+BY	Novogrudok	167
+BY	Vileyka	163
+BY	Luninyets	154
+BY	Krychaw	153
+BY	Smaliavičy	151
+BY	Ivatsevichi	150
+BY	Pruzhany	138
+BY	Pastavy	136
+BY	Fanipol	135
+BY	Dobrush	134
+BY	Hlybokaye	133
+BY	Stowbtsy	133
+BY	Zaslawye	132
+BY	Kalodzishchy	130
+BY	Oshmyany	130
+BY	Bykhov	128
+BY	Ivanovo	127
+BY	Nesvizh	126
+BY	Žytkavičy	126
+BY	Logoysk	125
+BY	Shchuchyn	124
+BY	Astraviec	123
+BY	Klimovichi	123
+BY	Lyasny	122
+BZ	Belize City	255
+BZ	San Pedro	132
+BZ	Orange Walk	124
+CA	Toronto	1672
+CA	Montréal	1328
+CA	Calgary	1143
+CA	Ottawa	1009
+CA	Edmonton	1005
+CA	Winnipeg	866
+CA	Mississauga	847
+CA	Vancouver	814
+CA	Brampton	810
+CA	Hamilton	755
+CA	Surrey	754
+CA	Québec	729
+CA	Halifax	687
+CA	Laval	662
+CA	London	650
+CA	Etobicoke	604
+CA	Markham	582
+CA	Vaughan	568
+CA	Gatineau	548
+CA	Victoria	538
+CA	Saskatoon	516
+CA	Kitchener	507
+CA	Burnaby	499
+CA	Windsor	479
+CA	Longueuil	479
+CA	Regina	476
+CA	Oakville	462
+CA	Richmond	458
+CA	Richmond Hill	449
+CA	Burlington	432
+CA	Nepean	424
+CA	Oshawa	419
+CA	Newton	399
+CA	Gloucester	387
+CA	Saguenay	386
+CA	Coquitlam	386
+CA	Barrie	384
+CA	Kelowna	380
+CA	Trois-Rivières	380
+CA	Guelph	379
+CA	Lévis	379
+CA	Abbotsford	376
+CA	Whitby	372
+CA	St. Catharines	370
+CA	Milton	365
+CA	Langley	364
+CA	Kingston	364
+CA	Cambridge	360
+CA	Sherbrooke	360
+CA	Orléans	355
+CA	Ottawa South	354
+CA	Ajax	346
+CA	Saanich	343
+CA	Terrebonne	334
+CA	Sainte-Foy	334
+CA	St. John's	332
+CA	Thunder Bay	330
+CA	Sydney	326
+CA	Waterloo	324
+CA	Ville-Marie	324
+CA	Brantford	324
+CA	Kamloops	323
+CA	Lethbridge	321
+CA	Whalley	320
+CA	Delta	319
+CA	Chilliwack	319
+CA	Dartmouth	318
+CA	Red Deer	318
+CA	Niagara Falls	316
+CA	Saint-Laurent	314
+CA	Chomedey	307
+CA	Pickering	303
+CA	Newmarket	302
+CA	Nanaimo	301
+CA	Airdrie	300
+CA	Kanata	300
+CA	Montréal-Nord	295
+CA	Le Sud-Ouest	294
+CA	Moncton	293
+CA	Peterborough	293
+CA	Repentigny	291
+CA	Charlesbourg	288
+CA	Saint-Hubert	287
+CA	Maple Ridge	287
+CA	Beauport	285
+CA	East Hastings	284
+CA	Saint-Léonard	282
+CA	Willowdale	282
+CA	Prince George	281
+CA	South Surrey	278
+CA	Les Rivières	277
+CA	Caledon	277
+CA	Stoney Creek	276
+CA	Cloverdale	271
+CA	Nutana Sector	269
+CA	Sarnia	269
+CA	Saint John	268
+CA	Sherwood Park	266
+CA	Grande Prairie	265
+CA	Confederation	265
+CA	Brossard	264
+CA	Verdun	263
+CA	Fort McMurray	258
+CA	Granby	257
+CA	Fleetwood	256
+CA	Guildford	255
+CA	Hull	252
+CA	Medicine Hat	251
+CA	Fredericton	251
+CA	Halton Hills	251
+CA	Downtown	249
+CA	Norfolk County	247
+CA	North Delta	247
+CA	Drummondville	244
+CA	Pierrefonds	243
+CA	Port Coquitlam	241
+CA	St. Albert	240
+CA	Aylmer	238
+CA	Saint-Michel	238
+CA	Aurora	235
+CA	Saint-Jérôme	234
+CA	Jonquière	234
+CA	Woburn	231
+CA	Metrotown	229
+CA	Welland	229
+CA	Lakewood	226
+CA	Belleville	225
+CA	North Bay	224
+CA	Brandon	221
+CA	Cornwall	221
+CA	West End	217
+CA	Langford	216
+CA	Rouge	216
+CA	Blainville	216
+CA	West Vancouver	213
+CA	Georgetown	210
+CA	L'Amoreaux	210
+CA	Malvern	209
+CA	Quinte West	209
+CA	Chatham	209
+CA	Innisfil	208
+CA	Kitsilano	207
+CA	Châteauguay	207
+CA	Rimouski	206
+CA	Saint-Eustache	205
+CA	Timmins	204
+CA	Sorel-Tracy	204
+CA	Mission	204
+CA	Val-des-Arbres	202
+CA	Stittsville	202
+CD	Kinshasa	4000
+CD	Lubumbashi	1491
+CD	Mbuji-Mayi	1450
+CD	Kananga	1117
+CD	Kisangani	1087
+CD	Bukavu	904
+CD	Kolwezi	889
+CD	Likasi	797
+CD	Tshikapa	797
+CD	Kikwit	714
+CD	Masina	697
+CD	Mbandaka	675
+CD	Goma	658
+CD	Matadi	652
+CD	Uvira	638
+CD	Bunia	632
+CD	Boma	545
+CD	Mwene	544
+CD	Butembo	535
+CD	Isiro	505
+CD	Kindu	484
+CD	Kabinda	468
+CD	Gandajika	456
+CD	Kamina	447
+CD	Gemena	444
+CD	Mwene-Ditu	435
+CD	Kipushi	412
+CD	Kalemie	401
+CD	Bumba	393
+CD	Mbanza-Ngungu	378
+CD	Beni	375
+CD	Moanda	359
+CD	Lisala	343
+CD	Ilebo	342
+CD	Tshilenge	341
+CD	Inkisi	340
+CD	Bukama	325
+CD	Bakwa	317
+CD	Kambove	316
+CD	Binga	311
+CD	Lodja	302
+CD	Katwa	299
+CD	Mulongo	299
+CD	Idiofa	296
+CD	Kongolo	295
+CD	Rutshuru	288
+CD	Manono	287
+CD	Babamba	286
+CD	Kasongo	286
+CD	Bulungu	285
+CD	Mweka	285
+CD	Kabalo	285
+CD	Baudhuinville	285
+CD	Buta	284
+CD	Kanyama	283
+CD	Miabi	283
+CD	Bolenge	282
+CD	Kimpese	282
+CD	Basoko	276
+CD	Hyosha	273
+CD	Gbadolite	272
+CD	Kalima	269
+CD	Inongo	262
+CD	Kituku	258
+CD	Tshela	253
+CD	Mangai	252
+CD	Kenge	252
+CD	Nyunzu	250
+CD	Nioki	249
+CD	Yangambi	249
+CD	Aketi	248
+CD	Mushie	248
+CD	Kutu	237
+CD	Dibaya-Lubwe	236
+CD	Mangina	235
+CD	Luputa	234
+CD	Kirumba	228
+CD	Kayna	226
+CD	Boende	225
+CD	Fungurume	224
+CD	Lusambo	222
+CD	Zongo	221
+CD	Businga	220
+CD	Watsa	217
+CD	Bolobo	217
+CD	Lukula	216
+CD	Kipamba	215
+CD	Masi-Manimba	214
+CD	Aru	213
+CD	Luebo	213
+CD	Kasangulu	213
+CD	Mangbwalu	213
+CD	Kanyobagonga	210
+CD	Malemba	210
+CD	Katanda	205
+CD	Lubero	204
+CD	Djugu	203
+CD	Basankusu	203
+CD	Dungu	203
+CD	Pweto	196
+CD	Lubao	194
+CD	Libenge	193
+CD	Kabare	192
+CD	Kampene	192
+CD	Mokambo	186
+CD	Malemba-Nkulu	159
+CD	Pepa	157
+CD	Demba	149
+CD	Kasongo-Lunda	142
+CD	Bondo	134
+CD	Wamba	132
+CD	Sake	131
+CD	Lukolela	122
+CF	Bangui	901
+CF	Bimbo	591
+CF	Bégoua	514
+CF	Carnot	359
+CF	Berbérati	322
+CF	Bambari	288
+CF	Bouar	268
+CF	Bossangoa	235
+CF	Kaga-Bandoro	235
+CF	Bangassou	233
+CF	Paoua	218
+CF	Bria	217
+CF	Kouango	191
+CF	Bocaranga	191
+CF	Baboua	184
+CF	Alindao	181
+CF	Sibut	179
+CF	Nola	179
+CF	Ippy	168
+CF	Ndélé	165
+CF	Batangafo	155
+CF	Mbaïki	148
+CF	Yaloké	147
+CF	Bozoum	144
+CF	Dekoa	140
+CF	Bouca	139
+CF	Boali	134
+CF	Baoro	134
+CF	Zemio	134
+CF	Bossembélé	131
+CF	Bobangui	128
+CF	Kabo	128
+CG	Brazzaville	1408
+CG	Pointe-Noire	1016
+CG	Dolisie	348
+CG	Nkayi	321
+CG	Kayes	242
+CG	Impfondo	221
+CG	Ouesso	202
+CG	Owando	189
+CG	Sibiti	182
+CG	Loutété	167
+CG	Bouansa	166
+CG	Gamboma	163
+CG	Loandjili	152
+CG	Mossaka	148
+CG	Mindouli	145
+CG	Oyo	144
+CG	Makoua	143
+CG	Loudima	143
+CG	Mossendjo	138
+CG	Mouyondzi	135
+CG	Bétou	127
+CG	Djambala	124
+CG	Pokola	123
+CH	Zürich	644
+CH	Genève	449
+CH	Basel	421
+CH	Lausanne	373
+CH	Bern	349
+CH	Winterthur	334
+CH	Luzern	286
+CH	Sankt Gallen	275
+CH	Lugano	251
+CH	Thun	209
+CH	Bellinzona	208
+CH	Köniz	204
+CH	Fribourg	196
+CH	Schaffhausen	191
+CH	Chur	188
+CH	Rapperswil	186
+CH	Uster	186
+CH	Sitten	186
+CH	Neuchâtel	183
+CH	Emmen	176
+CH	Zug	175
+CH	Vernier	173
+CH	Lancy	165
+CH	Montreux	161
+CH	Frauenfeld	160
+CH	Kriens	158
+CH	Wetzikon	157
+CH	Wil	155
+CH	Bulle	153
+CH	Horgen	151
+CH	Kreuzlingen	148
+CH	Aarau	147
+CH	Renens	145
+CH	Dietikon	145
+CH	Baar	143
+CH	Bülach	143
+CH	Riehen	141
+CH	Vevey	141
+CH	Dübendorf	141
+CH	Meyrin	141
+CH	Carouge	139
+CH	Baden	139
+CH	Reinach	139
+CH	Olten	136
+CH	Martigny-Ville	135
+CH	Wettingen	135
+CH	Allschwil	135
+CH	Monthey	133
+CH	Jona	133
+CH	Onex	132
+CH	Gossau	131
+CH	Muttenz	130
+CH	Nyon	130
+CH	Sierre	130
+CH	Solothurn	130
+CH	Cham	129
+CH	Burgdorf	128
+CH	Kloten	128
+CH	Pully	128
+CH	Littau	127
+CH	Grenchen	126
+CH	Einsiedeln	126
+CH	Locarno	126
+CH	Herisau	125
+CH	Steffisburg	125
+CH	Morges	125
+CH	Adliswil	123
+CH	Schwyz	123
+CI	Abidjan	2514
+CI	Abobo	1158
+CI	Bouaké	912
+CI	Korhogo	664
+CI	Daloa	650
+CI	Koumassi	642
+CI	San-Pédro	625
+CI	Gagnoa	526
+CI	Yamoussoukro	525
+CI	Sinfra	495
+CI	Man	492
+CI	Marcory	463
+CI	Bondoukou	376
+CI	Dabou	372
+CI	Divo	370
+CI	Anyama	366
+CI	Soubré	362
+CI	Abengourou	362
+CI	Bonon	346
+CI	Duekoué	342
+CI	Bouaflé	323
+CI	Séguéla	322
+CI	Daoukro	318
+CI	Grand-Bassam	311
+CI	Vavoua	295
+CI	Bingerville	288
+CI	Agboville	286
+CI	Danané	280
+CI	Adzopé	276
+CI	Méagui	273
+CI	Ferkessédougou	269
+CI	Dimbokro	265
+CI	Issia	261
+CI	Guiglo	261
+CI	Zagné	252
+CI	Agnibilékrou	251
+CI	Katiola	244
+CI	Aboisso	243
+CI	Oumé	242
+CI	Toumodi	237
+CI	Odienné	234
+CI	Tengréla	229
+CI	Boundiali	228
+CI	Bonoua	222
+CI	Ouangolodougou	222
+CI	Doropo	220
+CI	Affery	217
+CI	Zuénoula	210
+CI	Diégonéfla	208
+CI	Bloléquin	205
+CI	Hiré	204
+CI	Djapadji	199
+CI	Arrah	193
+CI	Fengolo	193
+CI	Grand-Lahou	192
+CI	Bongouanou	191
+CI	Akoupé	190
+CI	Tanda	189
+CI	Goya	188
+CI	Ndouci	187
+CI	Tiassalé	187
+CI	Saïoua	187
+CI	Sassandra	186
+CI	Ahouanou	184
+CI	Dianra	183
+CI	Balakouya	182
+CI	Béoumi	182
+CI	Kahin	182
+CI	Buyo	181
+CI	Gligbeuadji	180
+CI	Lakota	180
+CI	Grand-Zattry	177
+CI	Ancien-Prozi	177
+CI	Bonoufla	174
+CI	Konéfla	174
+CI	Zouan-Hounien	172
+CI	Tabou	172
+CI	Touba	170
+CI	Gbapleu	170
+CI	Boboniessoko	166
+CI	Zaliohouan	164
+CI	Diawala	162
+CI	Kaouara	162
+CI	Guépaouo	162
+CI	Yabayo	161
+CI	Luénoufla	160
+CI	Zou	159
+CI	Gonaté	158
+CI	Niellé	157
+CI	Adiaké	157
+CI	Tiébissou	156
+CI	Bouna	156
+CI	Oupoyo	154
+CI	Belleville	154
+CI	Guibéroua	153
+CI	Biankouma	152
+CI	Mabéhiri	152
+CI	Para	151
+CI	Gabiadji	150
+CI	Bédiala	150
+CI	Tafiré	149
+CI	Dagbao I	149
+CI	Gnatroa	148
+CI	Bangolo	148
+CI	Gohouo	148
+CI	Fronan	147
+CI	Biéby	147
+CI	Dagadji	146
+CI	Galébré	146
+CI	Moussadougou	146
+CI	Sahoua	144
+CI	Watté	144
+CI	Tortiya	144
+CI	Touih	144
+CI	Aboisso Comoé	144
+CI	Niablé	143
+CI	Bécédi-Brignan	142
+CI	Guézon	142
+CI	Bléniméouin	140
+CI	Mankono	140
+CI	Gnago	139
+CI	Mahapleu	139
+CI	Doukouya	139
+CI	Ogoudou	138
+CI	Lobakuya	137
+CI	Ebilassokro	136
+CI	Erémankono	136
+CI	Niapidou	135
+CI	Dabakala	135
+CI	Pélézi	135
+CI	Mignouré	135
+CI	Rubino	135
+CI	Dikodougou	134
+CI	Azaguié	134
+CI	Guéssabo	134
+CI	Vrouo	133
+CI	Baoutifla	133
+CI	Gbabam	133
+CI	Bianouan	133
+CI	Zaïbo	132
+CI	Bahé-Blaon	131
+CI	Sakassou	131
+CI	Maféré	130
+CI	Okromodou	130
+CI	Touagui	129
+CI	Nambingué	129
+CI	Diourouzon	129
+CI	Gadouan	129
+CI	Kranzadougou	129
+CI	Petitgoa I	128
+CL	Santiago	2199
+CL	Puente Alto	754
+CL	Maipú	710
+CL	Antofagasta	633
+CL	Valparaíso	531
+CL	Ñuñoa	506
+CL	San Bernardo	500
+CL	Puerto Montt	496
+CL	Arica	492
+CL	Peñalolén	492
+CL	Temuco	488
+CL	Concepción	473
+CL	Rancagua	461
+CL	Quilicura	459
+CL	La Pintana	449
+CL	Iquique	447
+CL	Talca	444
+CL	Calama	408
+CL	Coquimbo	402
+CL	La Serena	393
+CL	Talcahuano	388
+CL	Chillán	388
+CL	Renca	384
+CL	Colina	382
+CL	Alto Hospicio	377
+CL	Osorno	368
+CL	Valdivia	365
+CL	Villa Mercedes	363
+CL	Quilpué	361
+CL	Copiapó	360
+CL	Los Ángeles	354
+CL	Punta Arenas	343
+CL	Coronel	328
+CL	Lo Prado	323
+CL	Curicó	320
+CL	Lampa	320
+CL	Villa Alemana	312
+CL	San Antonio	296
+CL	Chiguayante	291
+CL	Ovalle	278
+CL	Paine	270
+CL	Linares	264
+CL	Quillota	260
+CL	Peñaflor	256
+CL	Buin	252
+CL	Padre Hurtado	251
+CL	Melipilla	251
+CL	Los Andes	251
+CL	San Felipe	244
+CL	Tomé	231
+CL	Talagante	228
+CL	La Calera	224
+CL	Villarrica	222
+CL	Lota	218
+CL	Limache	215
+CL	Penco	215
+CL	Coyhaique	214
+CL	Vallenar	212
+CL	Angol	212
+CL	Machalí	206
+CL	Concón	205
+CL	Castro	204
+CL	Constitución	203
+CL	Ancud	202
+CL	Molina	201
+CL	San Javier	200
+CL	San Clemente	199
+CL	Cauquenes	196
+CL	Rengo	195
+CL	Puerto Varas	194
+CL	Santa Cruz	187
+CL	Lautaro	185
+CL	Chimbarongo	183
+CL	Calbuco	182
+CL	Panguipulli	180
+CL	Victoria	180
+CL	La Ligua	179
+CL	Curanilahue	179
+CL	Quintero	179
+CL	Cañete	178
+CL	San Carlos	178
+CL	Río Bueno	177
+CL	Las Animas	173
+CL	Nueva Imperial	171
+CL	Chillán Viejo	170
+CL	Longaví	169
+CL	Vicuña	167
+CL	Cabrero	166
+CL	Mulchén	166
+CL	Pucón	164
+CL	Parral	164
+CL	Nacimiento	163
+CL	Pirque	163
+CL	El Monte	163
+CL	La Unión	162
+CL	Tocopilla	159
+CL	Coihueco	159
+CL	Arauco	157
+CL	Casablanca	157
+CL	Carahue	156
+CL	Hualqui	156
+CL	Collipulli	153
+CL	Graneros	153
+CL	Illapel	151
+CL	Llaillay	151
+CL	San Vicente	150
+CL	Vilcún	150
+CL	Freire	150
+CL	Lebu	149
+CL	Pitrufquén	148
+CL	Quellón	148
+CL	Loncoche	146
+CL	Purranque	144
+CL	Los Álamos	140
+CL	Cabildo	139
+CL	Tiltil	139
+CL	Paillaco	138
+CL	Puerto Natales	136
+CL	Los Vilos	135
+CL	Chicureo	134
+CL	Cartagena	134
+CL	Nancagua	134
+CL	Colbún	133
+CL	Quillón	132
+CL	La Cruz	132
+CL	Traiguén	131
+CL	San Esteban	131
+CL	Puerto Aysén	130
+CL	Pozo Almonte	130
+CL	Batuco	130
+CL	Llanquihue	127
+CL	Caldera	127
+CL	Coelemu	125
+CL	Cunco	125
+CL	Maullín	125
+CL	Putaendo	124
+CM	Douala	1157
+CM	Yaoundé	1140
+CM	Bamenda	648
+CM	Bafoussam	611
+CM	Maroua	560
+CM	Ngaoundéré	488
+CM	Kumba	474
+CM	Nkongsamba	403
+CM	Buea	375
+CM	Kousséri	373
+CM	Bertoua	371
+CM	Limbe	362
+CM	Foumban	361
+CM	Kumbo	354
+CM	Edéa	322
+CM	Ébolowa	318
+CM	Dschang	316
+CM	Tiko	308
+CM	Kribi	306
+CM	Mbalmayo	287
+CM	Guider	286
+CM	Sangmélima	283
+CM	Melong	277
+CM	Foumbot	273
+CM	Bafia	272
+CM	Mbouda	268
+CM	Mutengene	253
+CM	Mora	248
+CM	Meïganga	244
+CM	Yagoua	243
+CM	Loum	242
+CM	Bafang	233
+CM	Mokolo	228
+CM	Batouri	222
+CM	Banyo	219
+CM	Garoua Boulaï	216
+CM	Obala	213
+CM	Oku	211
+CM	Mbanga	210
+CM	Muyuka	209
+CM	Bangangté	209
+CM	Fundong	209
+CM	Fontem	207
+CM	Wum	206
+CM	Manjo	204
+CM	Ngaoundal	201
+CM	Ndop	200
+CM	Tibati	189
+CM	Tchéboa	188
+CM	Garoua	187
+CM	Pitoa	183
+CM	Lagdo	183
+CM	Yokadouma	181
+CM	Kaélé	181
+CM	Bogo	181
+CM	Bandjoun	178
+CM	Figuil	178
+CM	Magba	176
+CM	Akonolinga	173
+CM	Mbandjok	171
+CM	Makak	171
+CM	Touboro	170
+CM	Nanga Eboko	169
+CM	Eséka	167
+CM	Nkoteng	166
+CM	Bali	166
+CM	Blangwa	165
+CM	Njombé	165
+CM	Kekem	164
+CM	Nkambe	164
+CM	Bafut	160
+CM	Ambam	158
+CM	Souza Gare	158
+CM	Bamusso	157
+CM	Guidiguis	157
+CM	Maga	156
+CM	Abong Mbang	156
+CM	Tombel	156
+CM	Bélabo	156
+CM	Okoa	155
+CM	Ekondo Titi	155
+CM	Tcholliré	152
+CM	Lolodorf	149
+CM	Penja	146
+CM	Mamfe	143
+CM	Dizangué	139
+CM	Tonga	127
+CN	Shanghai	4987
+CN	Beijing	4354
+CN	Shenzhen	4183
+CN	Guangzhou	4012
+CN	Chengdu	3684
+CN	Tianjin	3330
+CN	Wuhan	3224
+CN	Dongguan	3106
+CN	Nanjing	3052
+CN	Hangzhou	3039
+CN	Foshan	3007
+CN	Chongqing	2731
+CN	Wuzhong	2684
+CN	Qingdao	2678
+CN	Shenyang	2655
+CN	Suzhou	2591
+CN	Pudong	2384
+CN	Harbin	2290
+CN	Hefei	2247
+CN	Dalian	2217
+CN	Changchun	2171
+CN	Xiamen	2149
+CN	Bao'an	2116
+CN	Wuxi	2097
+CN	Jinan	2082
+CN	Taiyuan	2075
+CN	Zhengzhou	2063
+CN	Shijiazhuang	1985
+CN	Kunming	1964
+CN	Zhongshan	1960
+CN	Nanning	1960
+CN	Shantou	1959
+CN	Fuzhou	1934
+CN	Ningbo	1932
+CN	Puyang	1895
+CN	Shiyan	1860
+CN	Tangshan	1836
+CN	Lüliang	1829
+CN	Changzhou	1814
+CN	Zibo	1769
+CN	Changsha	1759
+CN	Guiyang	1743
+CN	Ürümqi	1741
+CN	Lanzhou	1732
+CN	Huizhou	1703
+CN	Haikou	1695
+CN	Linyi	1656
+CN	Baoding	1655
+CN	Minhang	1648
+CN	Wenzhou	1628
+CN	Yunfu	1616
+CN	Huai'an	1579
+CN	Nanchang	1536
+CN	Hohhot	1533
+CN	Shaoxing	1517
+CN	Nantong	1508
+CN	Baoshan	1505
+CN	Yantai	1493
+CN	Zhuhai	1486
+CN	Baotou	1466
+CN	Qingyang	1458
+CN	Kunshan	1447
+CN	Weifang	1430
+CN	Zunyi	1428
+CN	Lianyungang	1415
+CN	Ganzhou	1406
+CN	Songjiang	1405
+CN	Ordos	1393
+CN	Jieyang	1378
+CN	Jilin	1377
+CN	Jiading	1373
+CN	Nanchong	1363
+CN	Datong	1360
+CN	Nanyang	1346
+CN	Jiangmen	1340
+CN	Jiangyin	1334
+CN	Fuyang	1330
+CN	Bayan Nur	1327
+CN	Chaozhou	1323
+CN	Qingyuan	1318
+CN	Xining	1295
+CN	Changshu	1295
+CN	Huainan	1291
+CN	Yancheng	1271
+CN	Taizhou	1268
+CN	Daqing	1267
+CN	Wuhu	1264
+CN	Dazhou	1261
+CN	Yangzhou	1259
+CN	Guilin	1254
+CN	Zhaoqing	1246
+CN	Mianyang	1245
+CN	Wanzhou	1243
+CN	Putian	1241
+CN	Shangqiu	1240
+CN	Yinchuan	1220
+CN	Yiwu	1217
+CN	Quanzhou	1212
+CN	Jinhua	1210
+CN	Cixi	1207
+CN	Changde	1207
+CN	Kaifeng	1205
+CN	Anshan	1204
+CN	Baoji	1199
+CN	Suqian	1199
+CN	Liuzhou	1199
+CN	Zhangjiagang	1197
+CN	Jinjiang	1190
+CN	Bozhou	1187
+CN	Qujing	1187
+CN	Zhanjiang	1184
+CN	Fushun	1183
+CN	Luoyang	1179
+CN	Guankou	1175
+CN	Handan	1165
+CN	Yichang	1162
+CN	Heze	1160
+CN	Liupanshui	1149
+CN	Maoming	1144
+CN	Qinzhou	1139
+CN	Luohe	1138
+CN	Xiangyang	1138
+CN	Yangjiang	1137
+CN	Yixing	1134
+CN	Qingpu	1128
+CN	Xuchang	1125
+CN	Zigong	1123
+CN	Xuzhou	1120
+CN	Neijiang	1119
+CN	Heshan	1118
+CN	Jining	1114
+CN	Putuo	1113
+CN	Xinyang	1109
+CN	Liaocheng	1109
+CN	Jinzhong	1108
+CN	Changzhi	1102
+CN	Tianshui	1101
+CN	Yangpu	1100
+CN	Weinan	1095
+CN	Jiaxing	1086
+CN	Jiujiang	1079
+CN	Anyang	1071
+CN	Luohu District	1069
+CN	Fengxiang	1068
+CN	Bijie	1066
+CN	Zhuzhou	1063
+CN	Shangrao	1057
+CN	Huaibei	1055
+CN	Xuhui	1053
+CN	Meishan	1052
+CO	Bogotá	2770
+CO	Cali	1547
+CO	Medellín	1414
+CO	Barranquilla	1098
+CO	Cartagena	956
+CO	Cúcuta	882
+CO	Soacha	809
+CO	Bucaramanga	762
+CO	Ibagué	728
+CO	Santa Marta	707
+CO	Montería	701
+CO	Valledupar	700
+CO	Pereira	684
+CO	Manizales	659
+CO	Buenaventura	658
+CO	Bello	627
+CO	Pasto	627
+CO	Neiva	598
+CO	Soledad	585
+CO	Villavicencio	567
+CO	Popayán	564
+CO	Palmira	559
+CO	Armenia	552
+CO	Itagüí	531
+CO	Sincelejo	527
+CO	Floridablanca	517
+CO	Tuluá	471
+CO	Dosquebradas	455
+CO	Riohacha	434
+CO	Tunja	415
+CO	Yopal	410
+CO	Florencia	410
+CO	Maicao	408
+CO	Piedecuesta	404
+CO	Envigado	404
+CO	Facatativá	377
+CO	Pitalito	368
+CO	Madrid	367
+CO	Cartago	367
+CO	Zipaquirá	361
+CO	Quibdó	359
+CO	Malambo	359
+CO	Rionegro	358
+CO	Mosquera	358
+CO	Chía	353
+CO	Magangué	352
+CO	Funza	342
+CO	Sogamoso	334
+CO	Girón	329
+CO	Girardot City	328
+CO	Sabanalarga	320
+CO	Ocaña	318
+CO	Aguachica	312
+CO	Cereté	308
+CO	Duitama	303
+CO	Montelíbano	301
+CO	Fusagasugá	298
+CO	Ciénaga	297
+CO	Tumaco	294
+CO	Apartadó	294
+CO	Chigorodó	294
+CO	Arauca	293
+CO	Sabaneta	287
+CO	Caldas	287
+CO	La Dorada	286
+CO	Calarcá	282
+CO	Ipiales	279
+CO	Yumbo	267
+CO	Planeta Rica	264
+CO	Granada	262
+CO	Chinchiná	262
+CO	Baranoa	262
+CO	San Marcos	246
+CO	Sahagún	243
+CO	Fundación	243
+CO	Los Patios	242
+CO	San Andrés	241
+CO	Caucasia	241
+CO	Orito	240
+CO	Marinilla	240
+CO	Mocoa	237
+CO	Espinal	237
+CO	Turbaco	237
+CO	Ayapel	237
+CO	El Banco	233
+CO	Cajicá	233
+CO	Barbosa	232
+CO	Pamplona	231
+CO	El Bagre	226
+CO	Puerto Berrío	226
+CO	Cimitarra	226
+CO	Chinú	225
+CO	Turbo	225
+CO	Arjona	225
+CO	La Estrella	222
+CO	Copacabana	222
+CO	Samaniego	222
+CO	Plato	220
+CO	Leticia	219
+CO	Florida	217
+CO	Puerto Tejada	215
+CO	San Gil	215
+CO	Chiquinquirá	213
+CO	Jamundí	212
+CO	Pradera	211
+CO	Piendamo	210
+CO	Sevilla	209
+CO	Miranda	208
+CO	Montenegro	205
+CO	Aracataca	205
+CO	Guaduas	205
+CO	La Unión	203
+CO	Acacías	202
+CO	Lorica	202
+CO	Bosconia	201
+CO	Túquerres	200
+CO	Segovia	200
+CO	Corozal	199
+CO	Líbano	199
+CO	El Cerrito	196
+CO	Barrancas	196
+CO	Patía	194
+CO	Payandé	194
+CO	San Pablo	193
+CO	Belalcázar	192
+CO	La Ceja	191
+CO	Gigante	190
+CO	Quimbaya	188
+CO	Villamaría	188
+CO	Sabanagrande	187
+CO	Curumaní	187
+CO	San Antero	185
+CO	Quinchía	185
+CO	Corinto	184
+CO	Puerto Rico	184
+CO	Puebloviejo	184
+CO	Sonsón	183
+CO	Sitionuevo	183
+CO	Anserma	182
+CO	Pivijay	182
+CO	San Onofre	182
+CO	Caicedonia	180
+CO	Fonseca	179
+CO	Villanueva	178
+CO	Puerto Wilches	178
+CO	Mompós	176
+CO	Guamo	175
+CO	Chimichagua	174
+CO	Socorro	173
+CO	Mitú	173
+CR	San José	579
+CR	Limón	251
+CR	San Francisco	236
+CR	Alajuela	218
+CR	Liberia	213
+CR	Paraíso	199
+CR	Puntarenas	189
+CR	San Isidro	187
+CR	Curridabat	186
+CR	San Vicente	186
+CR	Purral	173
+CR	Turrialba	170
+CR	San Miguel	170
+CR	San Pedro	166
+CR	Quesada	165
+CR	Ipís	163
+CR	Cartago	163
+CR	Chacarita	162
+CR	San Juan	161
+CR	Mercedes Norte	161
+CR	Guadalupe	161
+CR	Aserrí	161
+CR	San Rafael	159
+CR	San Felipe	158
+CR	Patarrá	155
+CR	Tejar	150
+CR	Heredia	148
+CR	San Pablo	147
+CR	Calle Blancos	144
+CR	Cañas	142
+CR	Guápiles	138
+CR	Siquirres	135
+CR	San Diego	130
+CR	Colima	126
+CR	Esparza	125
+CR	Nicoya	124
+CU	Havana	1471
+CU	Camagüey	590
+CU	Holguín	565
+CU	Guantánamo	522
+CU	Santa Clara	501
+CU	Almendares	490
+CU	Arroyo Naranjo	458
+CU	Mantilla	455
+CU	Las Tunas	451
+CU	Bayamo	439
+CU	Boyeros	434
+CU	Cienfuegos	432
+CU	Fontanar	423
+CU	Centro Habana	398
+CU	Matanzas	383
+CU	Marianao	366
+CU	Cerro	364
+CU	Manzanillo	358
+CU	Guanabacoa	336
+CU	Vedado	329
+CU	Palma Soriano	321
+CU	Alamar	316
+CU	Cárdenas	314
+CU	Moa	305
+CU	Puerto Padre	277
+CU	Contramaestre	265
+CU	Güines	263
+CU	Artemisa	261
+CU	San Luis	259
+CU	Morón	257
+CU	Colón	253
+CU	Florida	251
+CU	Trinidad	245
+CU	San Cristobal	244
+CU	Placetas	235
+CU	Jagüey Grande	233
+CU	Nuevitas	232
+CU	Banes	230
+CU	Bartolomé Masó	230
+CU	Corralillo	228
+CU	Jesús Menéndez	226
+CU	Jobabo	222
+CU	Baracoa	220
+CU	Jovellanos	217
+CU	Bauta	214
+CU	Santo Domingo	213
+CU	Cabaiguán	211
+CU	Regla	211
+CU	San Germán	210
+CU	Ranchuelo	209
+CU	Cacocum	206
+CU	Yaguajay	205
+CU	Manicaragua	204
+CU	Amancio	204
+CU	Jiguaní	203
+CU	Cifuentes	200
+CU	Guáimaro	198
+CU	Caibarién	198
+CU	Cumanayagua	197
+CU	Condado	196
+CU	Camajuaní	188
+CU	Remedios	185
+CU	Madruga	184
+CU	Vertientes	172
+CU	Ciro Redondo	172
+CU	Mariel	170
+CU	Yara	170
+CU	La Salud	170
+CU	Pilón	170
+CU	Maisí	168
+CU	Gibara	166
+CU	Naranjito	165
+CU	Viñales	165
+CU	Cueto	163
+CU	Encrucijada	162
+CU	Los Palacios	160
+CU	Limonar	159
+CU	Guanajay	159
+CU	Campechuela	158
+CU	Cruces	158
+CU	Chambas	155
+CU	Perico	155
+CU	Río Cauto	154
+CU	Calimete	152
+CU	Víbora	152
+CU	Palmira	152
+CU	Víbora Park	152
+CU	Lajas	150
+CU	Jimaguayú	145
+CU	Cauto Cristo	145
+CU	Minas	144
+CU	Cojímar	143
+CU	Esmeralda	142
+CU	Nueva Gerona	142
+CU	Jaruco	142
+CU	Colombia	142
+CU	Varadero	141
+CU	Fomento	141
+CU	Bahía Honda	141
+CU	Florencia	141
+CU	Jatibonico	140
+CU	Rodas	139
+CU	Niquero	137
+CU	Guisa	136
+CU	Bejucal	135
+CU	La Sierpe	130
+CU	Sibanicú	130
+CU	Media Luna	129
+CU	Abreus	129
+CU	Venezuela	129
+CU	Guane	129
+CU	Alquízar	124
+CU	Baraguá	124
+CU	Guayos	122
+CU	Jamaica	122
+CV	Praia	371
+CV	Mindelo	263
+CV	Espargos	157
+CV	Assomada	146
+CW	Willemstad	354
+CW	Bandariba	144
+CY	Nicosia	448
+CY	Limassol	392
+CY	Larnaca	268
+CY	Stróvolos	261
+CY	Famagusta	206
+CY	Paphos	190
+CY	Kyrenia	163
+CY	Mórfou	155
+CY	Káto Polemídia	152
+CY	Aradíppou	151
+CY	Aglantziá	147
+CY	Égkomi	143
+CY	Protaras	142
+CY	Germasógeia	132
+CY	Pérgamos	122
+CZ	Prague	1080
+CZ	Brno	616
+CZ	Ostrava	529
+CZ	Pilsen	411
+CZ	Liberec	321
+CZ	Olomouc	315
+CZ	Hradec Králové	301
+CZ	Pardubice	298
+CZ	Brno střed	294
+CZ	Havířov	288
+CZ	Zlín	270
+CZ	Kladno	264
+CZ	Most	252
+CZ	Stodůlky	246
+CZ	Opava	245
+CZ	Žižkov	241
+CZ	Frýdek-Místek	231
+CZ	Teplice	226
+CZ	Jihlava	224
+CZ	Chodov	224
+CZ	Karviná	221
+CZ	Chomutov	216
+CZ	Děčín	215
+CZ	Karlovy Vary	213
+CZ	Mladá Boleslav	209
+CZ	Prostějov	208
+CZ	Přerov	202
+CZ	Třinec	196
+CZ	Holešovice	194
+CZ	Vršovice	192
+CZ	Česká Lípa	192
+CZ	Tábor	190
+CZ	Libeň	190
+CZ	Znojmo	188
+CZ	Záběhlice	188
+CZ	Nusle	187
+CZ	Smíchov	187
+CZ	Třebíč	186
+CZ	Orlová	185
+CZ	Modřany	183
+CZ	Kolín	183
+CZ	Cheb	181
+CZ	Příbram	181
+CZ	Trutnov	177
+CZ	Písek	173
+CZ	Šumperk	170
+CZ	Vsetín	169
+CZ	Kroměříž	167
+CZ	Krč	165
+CZ	Nové Město	165
+CZ	Kobylisy	164
+CZ	Nový Jičín	163
+CZ	Břeclav	161
+CZ	Český Těšín	160
+CZ	Líšeň	157
+CZ	Litoměřice	156
+CZ	Havlíčkův Brod	156
+CZ	Královo Pole	156
+CZ	Chrudim	154
+CZ	Hodonín	153
+CZ	Hlubočepy	153
+CZ	Kopřivnice	153
+CZ	Dejvice	153
+CZ	Bohumín	152
+CZ	Starý Bohumín	152
+CZ	Klatovy	151
+CZ	Bystrc	151
+CZ	Krnov	150
+CZ	Černý Most	150
+CZ	Řepy	150
+CZ	Litvínov	150
+CZ	Strakonice	150
+CZ	Háje	149
+CZ	Sokolov	148
+CZ	Letňany	147
+CZ	Kutná Hora	147
+CZ	Beroun	147
+CZ	Michle	146
+CZ	Náchod	146
+CZ	Vyškov	144
+CZ	Blansko	141
+CZ	Žabovřesky	139
+CZ	Jirkov	139
+CZ	Mělník	139
+CZ	Hostivař	138
+CZ	Žatec	138
+CZ	Židenice	138
+CZ	Kadaň	137
+CZ	Louny	134
+CZ	Hranice	134
+CZ	Braník	133
+CZ	Vysočany	132
+CZ	Otrokovice	132
+CZ	Říčany	131
+CZ	Benešov	131
+CZ	Prosek	130
+CZ	Česká Třebová	129
+CZ	Pelhřimov	129
+CZ	Bohnice	128
+CZ	Neratovice	128
+CZ	Uherský Brod	128
+CZ	Jičín	128
+CZ	Košíře	127
+CZ	Svitavy	127
+CZ	Střížkov	125
+CZ	Rakovník	125
+CZ	Ostrov	125
+CZ	Poděbrady	123
+CZ	Slaný	123
+CZ	Bruntál	123
+DE	Berlin	1851
+DE	Hamburg	1358
+DE	Munich	1123
+DE	Köln	982
+DE	Stuttgart	794
+DE	Düsseldorf	788
+DE	Essen	770
+DE	Dortmund	767
+DE	Dresden	746
+DE	Bremen	739
+DE	Nürnberg	718
+DE	Hannover	718
+DE	Leipzig	711
+DE	Duisburg	710
+DE	Wandsbek	641
+DE	Bochum	621
+DE	Wuppertal	601
+DE	Bielefeld	576
+DE	Bonn	575
+DE	Hamburg-Nord	562
+DE	Mannheim	555
+DE	Hamburg-Mitte	549
+DE	Marienthal	536
+DE	Karlsruhe	533
+DE	Wiesbaden	528
+DE	Münster	520
+DE	Gelsenkirchen	520
+DE	Eimsbüttel	519
+DE	Aachen	515
+DE	Augsburg	509
+DE	Altona	500
+DE	Chemnitz	497
+DE	Kiel	497
+DE	Braunschweig	495
+DE	Krefeld	488
+DE	Magdeburg	486
+DE	Neue Neustadt	476
+DE	Oberhausen	468
+DE	Mainz	466
+DE	Freiburg	465
+DE	Erfurt	462
+DE	Lübeck	461
+DE	Hagen	446
+DE	Rostock	445
+DE	Kassel	441
+DE	Potsdam	427
+DE	Saarbrücken	423
+DE	Hamm	423
+DE	Herne	415
+DE	Mülheim	413
+DE	Harburg	411
+DE	Osnabrück	408
+DE	Neukölln	406
+DE	Solingen	405
+DE	Leverkusen	403
+DE	Oldenburg	399
+DE	Kreuzberg	391
+DE	Neuss	390
+DE	Heidelberg	379
+DE	Paderborn	377
+DE	Darmstadt	375
+DE	Würzburg	366
+DE	Charlottenburg	360
+DE	Regensburg	359
+DE	Wolfsburg	351
+DE	Schöneberg	350
+DE	Recklinghausen	350
+DE	Göttingen	349
+DE	Heilbronn	347
+DE	Ingolstadt	347
+DE	Ulm	347
+DE	Bottrop	346
+DE	Bergedorf	346
+DE	Pforzheim	345
+DE	Offenbach	345
+DE	Friedrichshain	343
+DE	Remscheid	342
+DE	Bremerhaven	337
+DE	Nippes	337
+DE	Reutlingen	336
+DE	Fürth	335
+DE	Marzahn	334
+DE	Rodenkirchen	332
+DE	Koblenz	328
+DE	Siegen	327
+DE	Jena	324
+DE	Gera	324
+DE	Salzgitter	322
+DE	Moers	322
+DE	Hildesheim	321
+DE	Erlangen	320
+DE	Mitte	320
+DE	Wilmersdorf	319
+DE	Witten	318
+DE	Trier	316
+DE	Zwickau	314
+DE	Kaiserslautern	314
+DE	Iserlohn	313
+DE	Schwerin	311
+DE	Gütersloh	310
+DE	Gesundbrunnen	306
+DE	Düren	306
+DE	Rahlstedt	304
+DE	Esslingen	304
+DE	Ratingen	303
+DE	Marl	302
+DE	Lünen	302
+DE	Velbert	296
+DE	Ludwigsburg	296
+DE	Lichterfelde	293
+DE	Flensburg	293
+DE	Wedding	292
+DE	Cottbus	291
+DE	Wilhelmshaven	291
+DE	Hellersdorf	290
+DE	Reinickendorf	290
+DE	Tübingen	289
+DE	Minden	288
+DE	Konstanz	285
+DE	Worms	285
+DE	Moabit	285
+DE	Neumünster	283
+DE	Dorsten	283
+DE	Lüdenscheid	282
+DE	Rheinhausen	280
+DE	Castrop-Rauxel	279
+DE	Bogenhausen	278
+DE	Gladbeck	277
+DE	Arnsberg	277
+DE	Rheine	277
+DE	Viersen	276
+DE	Delmenhorst	275
+DE	Bayreuth	274
+DE	Troisdorf	273
+DE	Gießen	273
+DE	Bocholt	272
+DE	Detmold	271
+DE	Steglitz	269
+DE	Norderstedt	267
+DE	Lüneburg	267
+DE	Billstedt	267
+DE	Celle	266
+DE	Dinslaken	266
+DE	Bamberg	265
+DE	Aschaffenburg	262
+DE	Neubrandenburg	261
+DE	Dessau	260
+DE	Lippstadt	259
+DE	Köpenick	259
+DE	Aalen	259
+DJ	Djibouti	792
+DJ	Ali Sabih	224
+DJ	Dikhil	181
+DJ	Tadjoura	140
+DJ	Arta	132
+DJ	Obock	124
+DK	Copenhagen	1074
+DK	Århus	534
+DK	Odense	425
+DK	Aalborg	378
+DK	Frederiksberg	308
+DK	Esbjerg	268
+DK	Randers	251
+DK	Kolding	248
+DK	Horsens	247
+DK	Vejle	245
+DK	Hvidovre	231
+DK	Avedøre	231
+DK	Roskilde	228
+DK	Herning	225
+DK	Silkeborg	223
+DK	Hørsholm	218
+DK	Greve	218
+DK	Hedensted	217
+DK	Valby	215
+DK	Næstved	211
+DK	Viborg	203
+DK	Fredericia	202
+DK	Rødovre	202
+DK	Ballerup	200
+DK	Charlottenlund	200
+DK	Køge	196
+DK	Vanløse	193
+DK	Hillerød	188
+DK	Taastrup	188
+DK	Helsingør	187
+DK	Holstebro	179
+DK	Slagelse	179
+DK	Viby	178
+DK	Albertslund	173
+DK	Holbæk	172
+DK	Sønderborg	167
+DK	Svendborg	165
+DK	Indre By	162
+DK	Allerød	161
+DK	Hjørring	160
+DK	Nørresundby	154
+DK	Glostrup	152
+DK	Ringsted	152
+DK	Frederikshavn	151
+DK	Haderslev	148
+DK	Birkerød	144
+DK	Farum	143
+DK	Skive	142
+DK	Brøndbyvester	141
+DK	Stenløse	141
+DK	Ishøj	139
+DK	Vordingborg	134
+DK	Nyborg	132
+DK	Solrød Strand	132
+DK	Frederikssund	130
+DK	Lillerød	129
+DK	Vallensbæk	129
+DK	Aabenraa	128
+DK	Tønder	128
+DK	Middelfart	128
+DK	Kalundborg	127
+DK	Tilst	125
+DM	Roseau	129
+DO	Santo Domingo	1484
+DO	La Romana	457
+DO	Bella Vista	419
+DO	San Cristóbal	392
+DO	Puerto Plata	382
+DO	La Vega	320
+DO	Punta Cana	316
+DO	Bonao	271
+DO	Baní	258
+DO	Moca	249
+DO	Azua	243
+DO	Cristo Rey	239
+DO	Mao	220
+DO	Boca Chica	215
+DO	Salcedo	213
+DO	Esperanza	205
+DO	Cotuí	204
+DO	Nagua	184
+DO	Villa Bisonó	182
+DO	Jarabacoa	173
+DO	Constanza	172
+DO	Villa Consuelo	169
+DO	Tamboril	153
+DO	Bayaguana	145
+DO	Río Grande	142
+DO	Monte Llano	138
+DO	Ciudad Nueva	137
+DO	Neiba	137
+DO	Quisqueya	133
+DO	Dajabón	128
+DO	Monte Plata	125
+DZ	Algiers	1538
+DZ	Oran	896
+DZ	Constantine	669
+DZ	Annaba	585
+DZ	Blida	576
+DZ	Batna City	538
+DZ	Bab Ezzouar	525
+DZ	Djelfa	516
+DZ	Sétif	502
+DZ	Biskra	452
+DZ	Tébessa	441
+DZ	El Oued	432
+DZ	Skikda	428
+DZ	Tiaret	423
+DZ	Chlef	423
+DZ	Béjaïa	420
+DZ	Tlemcen	417
+DZ	Ouargla	412
+DZ	Béchar	406
+DZ	Mostaganem	404
+DZ	El Achir	398
+DZ	Souk Ahras	392
+DZ	Médéa	381
+DZ	El Eulma	381
+DZ	Touggourt	379
+DZ	Ghardaïa	378
+DZ	Saïda	377
+DZ	Laghouat	367
+DZ	M'Sila	365
+DZ	Jijel	363
+DZ	Relizane	351
+DZ	Guelma	346
+DZ	Rouiba	343
+DZ	Aïn Beïda	341
+DZ	Khenchela	338
+DZ	Bou Saâda	334
+DZ	Mascara	330
+DZ	Baraki	325
+DZ	Tizi Ouzou	323
+DZ	Barika	313
+DZ	Aïn Oussera	313
+DZ	Messaad	312
+DZ	Aflou	306
+DZ	Beni Mered	305
+DZ	El Khroub	300
+DZ	Maghnia	296
+DZ	El Bayadh	293
+DZ	Hamma Bouziane	289
+DZ	Tamanghasset	286
+DZ	Rouissat	284
+DZ	Khemis Miliana	284
+DZ	Hassi Bahbah	277
+DZ	Birkhadem	268
+DZ	Sougueur	267
+DZ	Aïn Temouchent	266
+DZ	Bouïra	262
+DZ	Adrar	261
+DZ	Sidi Aïssa	259
+DZ	Besbes	257
+DZ	Cheria	257
+DZ	Tissemsilt	257
+DZ	Mecheria	255
+DZ	Ali Mendjeli	253
+DZ	Mila	251
+DZ	Mohammadia	250
+DZ	Kolea	248
+DZ	Sig	248
+DZ	Ech Chettia	245
+DZ	Guerara	242
+DZ	Ouled Djellal	242
+DZ	Larbaâ	241
+DZ	Arzew	241
+DZ	El Menia	239
+DZ	Boufarik	239
+DZ	Boudouaou	237
+DZ	Berrouaghia	236
+DZ	Aïn Touta	236
+DZ	Oued Rhiou	235
+DZ	Aïn Defla	235
+DZ	Drean	235
+DZ	Reghaïa	234
+DZ	Boghni	234
+DZ	Mansoûra	229
+DZ	En Nedjma	227
+DZ	Ksar Chellala	227
+DZ	Aïn Oulmene	226
+DZ	Tolga	225
+DZ	Frenda	222
+DZ	Aïn Fakroun	221
+DZ	Guemar	220
+DZ	Merouana	218
+DZ	Aïn Sefra	218
+DZ	Ouenza	218
+DZ	Douéra	215
+DZ	El Milia	214
+DZ	Tindouf	214
+DZ	Sedrata	213
+DZ	Sidi Amar	212
+DZ	Bordj Menaïel	211
+DZ	Oued Fodda	211
+DZ	Hassi Messaoud	211
+DZ	Boû Arfa	210
+DZ	Miliana	208
+DZ	Lakhdaria	207
+DZ	Tadjenanet	205
+DZ	Timizart	203
+DZ	Tebesbest	203
+DZ	Bou Ismaïl	202
+DZ	Meftah	202
+DZ	Souma	202
+DZ	Ouled Moussa	202
+DZ	Rouached	201
+DZ	Héliopolis	200
+DZ	Tighenif	200
+DZ	Beni Saf	199
+DZ	El Hadjira	199
+DZ	El Meghaïer	198
+DZ	Es Senia	198
+DZ	Sidi Khaled	197
+DZ	Bougara	196
+DZ	Akbou	196
+DZ	Debila	192
+DZ	Chetouane	192
+DZ	Arris	191
+DZ	El Kala	188
+DZ	El Affroun	187
+DZ	Djamaa	187
+DZ	Makouda	186
+DZ	Cherchell	185
+DZ	Bordj Ghdir	185
+DZ	Beni Tamou	184
+DZ	Hadjout	184
+DZ	Azzaba	184
+DZ	Beni Douala	183
+DZ	Aïn Taya	183
+DZ	El Attaf	183
+DZ	El Arrouch	182
+DZ	Reggane	182
+DZ	El Aouinet	182
+DZ	Gdyel	181
+DZ	Kaïs	181
+DZ	Tamalous	180
+DZ	Sebdou	180
+DZ	Aïn Bessem	180
+DZ	In Salah	180
+DZ	Aïn Smara	179
+DZ	Djidiouia	179
+DZ	Barbacha	179
+DZ	Bougaa	179
+DZ	el hed	179
+EC	Quito	1668
+EC	Guayaquil	1650
+EC	Cuenca	798
+EC	Ambato	622
+EC	Portoviejo	567
+EC	Eloy Alfaro	562
+EC	Machala	538
+EC	Loja	524
+EC	Manta	514
+EC	Riobamba	514
+EC	Ibarra	470
+EC	Esmeraldas	468
+EC	Quevedo	462
+EC	Latacunga	453
+EC	Daule	417
+EC	Milagro	365
+EC	Tulcán	294
+EC	Babahoyo	276
+EC	La Libertad	275
+EC	El Empalme	221
+EC	Pasaje	212
+EC	Chone	212
+EC	Salinas	209
+EC	Santa Elena	205
+EC	Rosa Zarate	205
+EC	Santa Rosa	204
+EC	Balzar	200
+EC	Huaquillas	199
+EC	Ventanas	195
+EC	La Troncal	191
+EC	Jipijapa	189
+EC	Azogues	187
+EC	Naranjito	185
+EC	Vinces	180
+EC	Otavalo	180
+EC	El Triunfo	180
+EC	Naranjal	179
+EC	Posorja	176
+EC	Playas	175
+EC	Pomasqui	169
+EC	Yaguachi Nuevo	167
+EC	Guabo	163
+EC	Cayambe	163
+EC	Arenillas	161
+EC	Machachi	160
+EC	Puyo	158
+EC	Nueva Loja	156
+EC	Samborondón	155
+EC	Macas	154
+EC	Pedro Carbo	153
+EC	Guaranda	149
+EC	Boca Suno	143
+EC	Valencia	137
+EC	Catamayo	136
+EC	Montecristi	135
+EC	Atuntaqui	132
+EC	Calceta	131
+EC	Tena	131
+EC	Gualaceo	131
+EC	Piñas	130
+EC	Cariamanga	130
+EC	Pelileo	129
+EC	La Maná	128
+EC	Pujilí	127
+EC	Montalvo	125
+EC	Sucre	124
+EC	Zamora	124
+EE	Tallinn	628
+EE	Tartu	302
+EE	Narva	233
+EE	Pärnu	201
+EE	Nõmme	199
+EE	Kohtla-Järve	188
+EE	Viljandi	132
+EE	Maardu	129
+EG	Cairo	3100
+EG	Alexandria	2294
+EG	Giza	2090
+EG	Port Said	883
+EG	Suez	836
+EG	Al Mansurah	789
+EG	Tanta	759
+EG	Assiut	727
+EG	Al Fayyum	720
+EG	Al Khuşūş	699
+EG	Esna	680
+EG	Zagazig	656
+EG	Ismailia	655
+EG	Luxor	650
+EG	Kom Ombo	640
+EG	Aswān	616
+EG	Damanhur	564
+EG	New Cairo	560
+EG	Damietta	553
+EG	Rosetta	549
+EG	Minya	533
+EG	Banī Suwayf	523
+EG	Sohag	517
+EG	Qina	503
+EG	Ḩalwān	480
+EG	Mallawī	461
+EG	Hurghada	455
+EG	Arīsh	446
+EG	Bilbeis	430
+EG	Banhā	427
+EG	Idkū	421
+EG	Marsá Maţrūḩ	420
+EG	Al Maţarīyah	403
+EG	Qalyub	395
+EG	Al Ḩawāmidīyah	394
+EG	Abū Kabīr	393
+EG	Mīt Ghamr	392
+EG	Akhmīm	389
+EG	Girga	389
+EG	Disūq	386
+EG	Samālūţ	377
+EG	Al-'Ubūr	373
+EG	Kirdāsah	371
+EG	Bilqās	370
+EG	Būsh	369
+EG	Ţahţā	366
+EG	Sinnūris	365
+EG	Al Manzalah	357
+EG	Munūf	355
+EG	Ashmūn	353
+EG	Maghāghah	344
+EG	Manfalūţ	343
+EG	Fāqūs	342
+EG	Banī Mazār	340
+EG	Al Fashn	336
+EG	Ţalkhā	336
+EG	Abnūb	334
+EG	Zefta	334
+EG	Abū Tīj	325
+EG	Dayrūţ	320
+EG	Ţimā	318
+EG	Dikirnis	318
+EG	Al Jammālīyah	316
+EG	Al Qūşīyah	316
+EG	Bibā	308
+EG	Al Qurayn	308
+EG	Awsīm	307
+EG	Fuwwah	306
+EG	El Shorouk	303
+EG	Al Minshāh	302
+EG	Al Badrashayn	301
+EG	Abū Qurqāş	300
+EG	Biyalā	298
+EG	Samannūd	297
+EG	Ibshawāy	294
+EG	Qūş	290
+EG	Al Khārjah	288
+EG	Al-Khārijah	288
+EG	Maţāy	287
+EG	Al Khānkah	286
+EG	Diyarb Najm	285
+EG	Edfu	282
+EG	Armant	281
+EG	Juhaynah	277
+EG	Shirbīn	276
+EG	Basyūn	274
+EG	Hihyā	274
+EG	Iţsā	273
+EG	Ţāmiyah	270
+EG	Talā	269
+EG	Farshūţ	266
+EG	Al Ghanāyim	266
+EG	Al Qanāyāt	266
+EG	Ad Dilinjāt	262
+EG	Al Balyanā	262
+EG	Quwaysinā	256
+EG	Dishnā	254
+EG	Ihnāsīyah	253
+EG	Al Bājūr	251
+EG	Darāw	249
+EG	Aş Şaff	248
+EG	Abū Ḩummuş	248
+EG	Dayr Mawās	247
+EG	Al Burj	246
+EG	Nag Hammâdi	244
+EG	Nabarūh	243
+EG	Al Ḩāmūl	242
+EG	Al Wāsiţah	241
+EG	Al Badārī	237
+EG	Kawm Ḩamādah	236
+EG	As Sāḩil	233
+EG	Al Ibrāhīmīyah	232
+EG	Al Marāghah	232
+EG	Safaga	232
+EG	Ţūkh	229
+EG	Balţīm	226
+EG	Al Ḩusaynīyah	225
+EG	Qillīn	220
+EG	Mīt Salsīl	219
+EG	Aga	217
+EG	Zaafarana	217
+EG	As Sanţah	214
+EG	Aş Şalāḩāt	213
+EG	Ain Sukhna	213
+EG	Ras Gharib	212
+EG	Sīdī Sālim	211
+EG	Kafr Şaqr	211
+EG	Ar Raḩmānīyah	211
+EG	Rafaḩ	210
+EG	Muţūbas	210
+EG	Fāraskūr	208
+EG	Abū Ḩammād	207
+EG	Shubrākhīt	203
+EG	Aţ Ţārif	197
+EG	El-Tor	196
+EG	Sīdī Barānī	196
+EG	Qahā	190
+EG	Fāyīd	187
+EG	Al Waqf	186
+EG	Al Maḩmūdīyah	186
+EG	Sāqultah	185
+EG	Badr	181
+EG	Awlād Şaqr	181
+EG	Quţūr	179
+EG	Al Qanţarah	178
+EG	Ar-Rawḍah	177
+EG	Kafr Shukr	176
+EG	Ţūd	175
+EG	Şidfā	174
+EG	As Sarw	171
+EH	Laayoune	443
+EH	Dakhla	326
+EH	Boujdour	207
+EH	El Marsa	170
+ER	Asmara	751
+ER	Keren	273
+ER	Himora	215
+ER	Massawa	152
+ER	Assab	146
+ER	Mendefera	133
+ER	Barentu	126
+ES	Madrid	1804
+ES	Barcelona	1299
+ES	Valencia	908
+ES	Zaragoza	829
+ES	Sevilla	829
+ES	Málaga	769
+ES	Murcia	687
+ES	Palma	662
+ES	Alicante	591
+ES	Bilbao	589
+ES	Córdoba	571
+ES	Valladolid	548
+ES	Vigo	542
+ES	Gijón	521
+ES	Eixample	516
+ES	Latina	507
+ES	Carabanchel	504
+ES	A Coruña	500
+ES	Fuencarral	489
+ES	Sant Martí	486
+ES	Elche	485
+ES	Granada	483
+ES	Ciudad Lineal	478
+ES	Oviedo	469
+ES	Terrassa	467
+ES	Badalona	467
+ES	Cartagena	463
+ES	Sabadell	460
+ES	Pamplona	456
+ES	Móstoles	455
+ES	Almería	444
+ES	Fuenlabrada	436
+ES	Leganés	434
+ES	Getafe	433
+ES	Sants-Montjuïc	428
+ES	Burgos	420
+ES	Santander	417
+ES	Albacete	416
+ES	Alcorcón	415
+ES	Horta-Guinardó	410
+ES	Nou Barris	408
+ES	Hortaleza	402
+ES	Marbella	395
+ES	Logroño	389
+ES	La Laguna	388
+ES	Badajoz	388
+ES	Madrid Centro	387
+ES	Arganzuela	386
+ES	Salamanca	384
+ES	Chamberí	382
+ES	Huelva	380
+ES	Sant Andreu	378
+ES	Tarragona	376
+ES	Usera	376
+ES	Lleida	375
+ES	Chamartín	374
+ES	Mataró	356
+ES	Villaverde	356
+ES	Retiro	355
+ES	León	353
+ES	Telde	351
+ES	Dos Hermanas	351
+ES	Gràcia	349
+ES	Algeciras	348
+ES	Cadiz	342
+ES	Alcobendas	341
+ES	Parla	340
+ES	Jaén	337
+ES	Delicias	332
+ES	Ourense	324
+ES	Moratalaz	324
+ES	Reus	322
+ES	Ciutat Vella	320
+ES	Orihuela	318
+ES	Barakaldo	317
+ES	Girona	317
+ES	Lugo	313
+ES	Cáceres	310
+ES	San Fernando	309
+ES	Guadalajara	306
+ES	Lorca	305
+ES	Centro	298
+ES	Toledo	294
+ES	Melilla	293
+ES	El Ejido	291
+ES	Ceuta	288
+ES	Pontevedra	288
+ES	Algorta	287
+ES	Torrevieja	287
+ES	Les Corts	287
+ES	Coslada	286
+ES	Getxo	284
+ES	Mijas	284
+ES	Avilés	281
+ES	Palencia	280
+ES	Arona	280
+ES	Torrent	280
+ES	Manresa	276
+ES	Valdemoro	273
+ES	Ciudad Real	273
+ES	Vélez-Málaga	272
+ES	Gandia	272
+ES	Rubí	270
+ES	Santa Lucía	268
+ES	Fuengirola	267
+ES	Benidorm	265
+ES	Valdefuentes	263
+ES	Ponferrada	262
+ES	Majadahonda	261
+ES	Campiña	261
+ES	Estepona	259
+ES	Ferrol	258
+ES	Aluche	258
+ES	Vicálvaro	258
+ES	Castelldefels	258
+ES	Viladecans	257
+ES	Sagunto	257
+ES	Torremolinos	256
+ES	Valverde	254
+ES	Paterna	253
+ES	Pueblo Nuevo	251
+ES	Irun	249
+ES	Zamora	249
+ES	Alcoy	248
+ES	Arrecife	248
+ES	Granollers	247
+ES	Motril	246
+ES	Gamonal	245
+ES	Santutxu	245
+ES	Mérida	245
+ES	Benalmádena	243
+ES	Ávila	240
+ES	Linares	240
+ES	Torrelavega	235
+ES	Elda	235
+ES	Cuenca	234
+ES	Aranjuez	232
+ES	Huesca	232
+ES	Vallecas	231
+ES	Utrera	229
+ES	Puertollano	228
+ES	Calvià	228
+ES	Segovia	227
+ES	Arganda	227
+ES	Las Águilas	226
+ES	Vila-real	225
+ES	Ventas	224
+ES	Ibiza	223
+ES	Buenavista	222
+ES	Numancia	221
+ET	Addis Ababa	1965
+ET	Jijiga	695
+ET	Gonder	683
+ET	Mek'ele	677
+ET	Nazrēt	676
+ET	Warder	671
+ET	Awasa	650
+ET	Bahir Dar	592
+ET	Dire Dawa	586
+ET	Dessie	520
+ET	Jimma	501
+ET	Shashamane	457
+ET	Bishoftu	455
+ET	Sodo	452
+ET	Arba Minch	448
+ET	Dīla	398
+ET	Harar	396
+ET	Ārabī	386
+ET	Debre Birhan	383
+ET	Āsela	373
+ET	Kombolcha	363
+ET	Debre Tabor	354
+ET	Ādīgrat	349
+ET	Weldiya	322
+ET	Sebeta	320
+ET	Burayu	318
+ET	Inda Silasē	316
+ET	Hāgere Hiywet	316
+ET	Arsi Negele	313
+ET	Gambēla	312
+ET	Aksum	307
+ET	Ziway	301
+ET	Butajīra	300
+ET	Adwa	293
+ET	Gununo	291
+ET	Āreka	291
+ET	Waliso	280
+ET	Negēlē	270
+ET	Alamata	265
+ET	Ciro	264
+ET	Āsosa	264
+ET	Gode	261
+ET	Tēpī	258
+ET	Goba	258
+ET	Duramē	257
+ET	Bodītī	255
+ET	Gimbi	254
+ET	Mīzan Teferī	249
+ET	Mojo	248
+ET	Dembī Dolo	247
+ET	Felege Neway	247
+ET	Metu	244
+ET	Wendo	244
+ET	Finote Selam	242
+ET	Hagere Maryam	240
+ET	Fichē	239
+ET	Kobo	237
+ET	Bonga	237
+ET	Dangila	237
+ET	Jinka	233
+ET	Āgaro	230
+ET	Chagni	229
+ET	Samara	224
+ET	Genet	220
+ET	Hadero	219
+ET	Werota	219
+ET	Kibre Mengist	218
+ET	Injibara	218
+ET	Shakiso	218
+ET	Degeh Bur	217
+ET	Burē	214
+ET	Kebri Dahar	214
+ET	Kemisē	209
+ET	Dodola	208
+ET	Ādēt	208
+ET	Āsasa	207
+ET	Shonē	205
+ET	Dolo	203
+ET	Gebre Guracha	203
+ET	Bedelē	201
+ET	Robit	199
+ET	Asaita	198
+ET	Nejo	198
+ET	Lalibela	198
+ET	Shinshicho	196
+ET	Lasoano	195
+ET	Bedēsa	194
+ET	Batī	194
+ET	Qorof	193
+ET	Babīlē	192
+ET	Bichena	191
+ET	Āwash	191
+ET	Mersa	191
+ET	Yabēlo	191
+ET	Ādīs Zemen	191
+ET	Dubti	190
+ET	Sheraro	190
+ET	Yamarugley	190
+ET	Korem	189
+ET	Ghinnir	188
+ET	Gīdolē	188
+ET	Badessa	188
+ET	Logīya	186
+ET	Gelemso	185
+ET	Ābīy Ādī	185
+ET	Bako	185
+ET	Fadhigaradle	184
+ET	Neefkuceliye	184
+ET	Āykel	184
+ET	Bale Hawassa	178
+ET	Leku	178
+ET	Bale Robe	177
+ET	Shambu	176
+ET	Īteya	176
+ET	Dayē	176
+ET	Āsbe Teferī	175
+ET	Dēra	175
+ET	Guder	175
+ET	Insēno	175
+ET	Abomsa	174
+ET	Tulu Bolo	173
+ET	Komtikas	171
+ET	Mehoni	171
+ET	Wonji	171
+ET	Mendī	171
+ET	Dabat	168
+ET	Gutin	168
+ET	Wacha	168
+ET	Tikil Dingay	168
+ET	Kofelē	167
+ET	Gasuba	167
+ET	Mertule Maryam	166
+ET	Huruta	166
+ET	Amba Giorgis	165
+ET	May Cadera	165
+ET	Ibnat	164
+ET	Deder	164
+ET	Filakit	163
+ET	Gurbetē	163
+ET	Waka	163
+ET	Bambesi	162
+ET	Felana	162
+ET	Maksenyit	161
+ET	Metemma	160
+ET	Sendafa	160
+ET	Chinahsen	159
+ET	Idaga Hamus	159
+ET	Worabe	159
+ET	Abala	159
+ET	Dimtu	159
+FI	Helsinki	812
+FI	Espoo	569
+FI	Tampere	511
+FI	Vantaa	503
+FI	Oulu	465
+FI	Turku	455
+FI	East Helsinki	413
+FI	Jyväskylä	386
+FI	Kuopio	354
+FI	Lahti	349
+FI	Pori	288
+FI	Joensuu	280
+FI	Kouvola	279
+FI	Lappeenranta	270
+FI	Vaasa	264
+FI	Hämeenlinna	262
+FI	Seinäjoki	259
+FI	Rovaniemi	256
+FI	Porvoo	228
+FI	Mikkeli	227
+FI	Salo	225
+FI	Kotka	224
+FI	Kokkola	220
+FI	Järvenpää	217
+FI	Lohja	214
+FI	Nurmijärvi	213
+FI	Hyvinge	209
+FI	Tuusula	206
+FI	Kirkkonummi	205
+FI	Vuosaari	197
+FI	Rauma	197
+FI	Kerava	196
+FI	Kaarina	191
+FI	Nokia	191
+FI	Kajaani	191
+FI	Mellunkylä	191
+FI	Kangasala	185
+FI	Ylöjärvi	184
+FI	Savonlinna	177
+FI	Vartiokylä	174
+FI	Vihti	170
+FI	Riihimäki	169
+FI	Leppävaara	169
+FI	Haaga	167
+FI	Kallio	164
+FI	Raseborg	164
+FI	Kaarela	163
+FI	Herttoniemi	161
+FI	Raisio	161
+FI	Hervanta	159
+FI	Lempäälä	158
+FI	Imatra	157
+FI	Sastamala	157
+FI	Oulunkylä	154
+FI	Raahe	154
+FI	Sibbo	151
+FI	Karhula	151
+FI	Hollola	151
+FI	Matinkylä	151
+FI	Laajasalo	150
+FI	Siilinjärvi	146
+FI	Pirkkala	146
+FI	Klaukkala	145
+FI	Mäntsälä	145
+FI	Tornio	145
+FI	Valkeakoski	144
+FI	Lieto	144
+FI	Iisalmi	143
+FI	Naantali	143
+FI	Lauttasaari	141
+FI	Suutarila	140
+FI	Jakobstad	140
+FI	Varkaus	140
+FI	Kurikka	140
+FI	Kemi	139
+FI	Hamina	139
+FI	Jämsä	139
+FI	Laukaa	137
+FI	Myyrmäki	136
+FI	Pitäjänmäki	134
+FI	Heinola	133
+FI	Espoonlahti	133
+FI	Äänekoski	133
+FI	Munkkiniemi	132
+FI	Haukipudas	132
+FI	Pieksämäki	131
+FI	Korsholm	131
+FI	Olari	130
+FI	Anjala	130
+FI	Vammala	129
+FI	Suurmetsä	128
+FI	Forssa	128
+FI	Janakkala	126
+FI	Orimattila	125
+FI	Väståboland	124
+FI	Ylivieska	124
+FI	Taka-Töölö	124
+FI	Loimaa	123
+FI	Viikki	123
+FI	Kontiolahti	123
+FI	Kauhava	123
+FJ	Nasinu	303
+FJ	Suva	278
+FJ	Lautoka	229
+FJ	Nadi	206
+FJ	Labasa	167
+FJ	Lami	157
+FJ	Sigatoka	133
+FR	Paris	1462
+FR	Marseille	937
+FR	Lyon	722
+FR	Toulouse	715
+FR	Nice	585
+FR	Nantes	570
+FR	Strasbourg	524
+FR	Bordeaux	515
+FR	Montpellier	498
+FR	Lille	489
+FR	Rennes	477
+FR	Reims	443
+FR	Le Havre	431
+FR	Cergy-Pontoise	428
+FR	Saint-Étienne	420
+FR	Toulon	411
+FR	Angers	410
+FR	Dijon	400
+FR	Grenoble	398
+FR	Nîmes	385
+FR	Brest	381
+FR	Le Mans	380
+FR	Amiens	378
+FR	Tours	376
+FR	Limoges	376
+FR	Villeurbanne	363
+FR	Besançon	358
+FR	Metz	352
+FR	Orléans	341
+FR	Rouen	341
+FR	Mulhouse	334
+FR	Montreuil	334
+FR	Perpignan	333
+FR	Caen	333
+FR	Nancy	324
+FR	Lyon 03	321
+FR	Argenteuil	319
+FR	Roubaix	315
+FR	Tourcoing	315
+FR	Saint-Denis	310
+FR	Avignon	300
+FR	Marseille 13	299
+FR	Nanterre	294
+FR	Lyon 08	294
+FR	Poitiers	293
+FR	Versailles	292
+FR	Courbevoie	292
+FR	Créteil	291
+FR	Pau	288
+FR	Lyon 07	287
+FR	Colombes	287
+FR	Marseille 08	281
+FR	Marseille 15	279
+FR	Marseille 09	277
+FR	La Rochelle	277
+FR	Antibes	276
+FR	Gare	275
+FR	Cannes	273
+FR	Calais	273
+FR	Béziers	272
+FR	Dunkerque	267
+FR	Aubervilliers	266
+FR	Mérignac	264
+FR	Bourges	261
+FR	Saint-Nazaire	259
+FR	Colmar	256
+FR	Maison Blanche	254
+FR	Valence	253
+FR	Quimper	253
+FR	Drancy	250
+FR	Noisy-le-Grand	250
+FR	Marseille 14	249
+FR	Picpus	249
+FR	Chambéry	248
+FR	Troyes	247
+FR	Antony	245
+FR	Marseille 12	242
+FR	Lorient	241
+FR	Sarcelles	241
+FR	Pessac	241
+FR	Ivry-sur-Seine	241
+FR	Évreux	240
+FR	Vénissieux	240
+FR	Cergy	240
+FR	Clichy	240
+FR	Marseille 11	238
+FR	Saint-Quentin	235
+FR	Niort	234
+FR	Belfort	234
+FR	Ajaccio	233
+FR	Vannes	232
+FR	Sartrouville	232
+FR	Maisons-Alfort	232
+FR	Meaux	232
+FR	Blois	232
+FR	Arles	231
+FR	Beauvais	231
+FR	Châteauroux	231
+FR	Cholet	231
+FR	Fréjus	230
+FR	Pantin	230
+FR	Lyon 06	230
+FR	Saint-Brieuc	230
+FR	Montauban	229
+FR	Albi	229
+FR	Tarbes	228
+FR	Lyon 09	228
+FR	Évry	228
+FR	Clamart	227
+FR	Marseille 10	226
+FR	Narbonne	225
+FR	Saint-Malo	225
+FR	Laval	225
+FR	Hyères	225
+FR	Lyon 05	223
+FR	Carcassonne	223
+FR	Angoulême	222
+FR	Annecy	222
+FR	Bondy	220
+FR	Villejuif	219
+FR	Grasse	218
+FR	Sevran	218
+FR	Castres	217
+FR	Marseille 04	217
+FR	Arras	217
+FR	Chelles	217
+FR	Cagnes-sur-Mer	217
+FR	Saint-Herblain	217
+FR	Douai	216
+FR	Vincennes	214
+FR	Roquette	214
+FR	Martigues	214
+FR	Marseille 03	213
+FR	Bobigny	212
+FR	Montluçon	212
+FR	Aubagne	212
+FR	Valenciennes	212
+FR	Suresnes	211
+FR	Meudon	211
+FR	Marseille 05	211
+FR	Bayonne	211
+FR	Istres	211
+FR	Thionville	211
+FR	Compiègne	210
+FR	Nevers	210
+FR	Chartres	209
+FR	Marseille 06	208
+FR	Le Cannet	208
+FR	Wattrelos	207
+FR	Gap	207
+GA	Libreville	920
+GA	Port-Gentil	405
+GA	Franceville	365
+GA	Owendo	309
+GA	Oyem	270
+GA	Moanda	267
+GA	Ntoum	250
+GA	Lambaréné	216
+GA	Mouila	208
+GA	Akanda	204
+GA	Tchibanga	190
+GA	Bitam	183
+GA	Koulamoutou	176
+GA	Oyam	173
+GA	Makokou	158
+GB	London	2994
+GB	Birmingham	1076
+GB	Glasgow	791
+GB	Manchester	754
+GB	Sheffield	746
+GB	Leeds	732
+GB	Edinburgh	718
+GB	Liverpool	705
+GB	Bristol	692
+GB	Cardiff	610
+GB	Leicester	607
+GB	Bradford	605
+GB	Belfast	590
+GB	Coventry	588
+GB	Brent	574
+GB	Birkenhead	570
+GB	Nottingham	569
+GB	Islington	565
+GB	Reading	564
+GB	Preston	560
+GB	Swansea	548
+GB	Brighton	533
+GB	Derby	520
+GB	Southampton	519
+GB	Wolverhampton	514
+GB	Plymouth	510
+GB	Stoke-on-Trent	508
+GB	Milton Keynes	506
+GB	Northampton	496
+GB	Oldham	487
+GB	Bexley	477
+GB	Luton	475
+GB	Barking	467
+GB	Archway	464
+GB	Portsmouth	456
+GB	Swindon	449
+GB	Dudley	446
+GB	Aberdeen	446
+GB	Sutton	433
+GB	St Helens	428
+GB	Ipswich	423
+GB	Wigan	419
+GB	Croydon	416
+GB	Warrington	415
+GB	Walsall	415
+GB	Mansfield	415
+GB	Sunderland	412
+GB	Ilford	410
+GB	Slough	406
+GB	Bournemouth	404
+GB	Peterborough	404
+GB	Oxford	403
+GB	Newport	402
+GB	Enfield Town	396
+GB	York	395
+GB	Telford	394
+GB	Poole	389
+GB	Burnley	387
+GB	Harrow	386
+GB	Huddersfield	386
+GB	Dundee	385
+GB	Blackburn	383
+GB	Cambridge	382
+GB	Blackpool	381
+GB	Basildon	381
+GB	Norwich	378
+GB	Middlesbrough	378
+GB	Bolton	376
+GB	Stockport	373
+GB	High Wycombe	365
+GB	Gloucester	364
+GB	Exeter	362
+GB	Colchester	361
+GB	Tottenham	361
+GB	Salford	360
+GB	Solihull	356
+GB	Watford	355
+GB	Saint Peters	354
+GB	Crawley	352
+GB	Cheltenham	345
+GB	Rotherham	343
+GB	Worthing	337
+GB	Doncaster	337
+GB	Chesterfield	336
+GB	Chelmsford	334
+GB	Mendip	332
+GB	Wakefield	331
+GB	Walthamstow	331
+GB	Dagenham	329
+GB	Basingstoke	328
+GB	Maidstone	328
+GB	Bedford	327
+GB	Woking	322
+GB	Lincoln	322
+GB	West Bromwich	321
+GB	Eastbourne	319
+GB	Worcester	319
+GB	Bath	319
+GB	Gillingham	318
+GB	Becontree	316
+GB	Rochdale	312
+GB	Romford	308
+GB	Hayes	306
+GB	Harlow	305
+GB	Hastings	305
+GB	High Peak	304
+GB	Darlington	304
+GB	Stevenage	303
+GB	Southport	303
+GB	Chester	301
+GB	Wembley	300
+GB	Grays	300
+GB	Harrogate	298
+GB	Hartlepool	298
+GB	Nuneaton	298
+GB	Redditch	296
+GB	Fulham	295
+GB	Grimsby	293
+GB	Cannock	293
+GB	St Albans	291
+GB	South Shields	289
+GB	Derry	289
+GB	Halifax	287
+GB	Edmonton	286
+GB	Tamworth	286
+GB	Gosport	286
+GB	Scunthorpe	286
+GB	Chatham	284
+GB	Carlisle	280
+GB	Southall	280
+GB	Rugby	279
+GB	Gateshead	279
+GB	Lisburn	278
+GB	Paisley	278
+GB	Putney	278
+GB	Shrewsbury	277
+GB	Fylde	277
+GB	Crewe	276
+GB	Bracknell	276
+GB	Battersea	275
+GB	East Kilbride	274
+GB	Hove	274
+GB	Aylesbury	273
+GB	Canary Wharf	271
+GB	Purley	268
+GB	Guildford	268
+GB	Peckham	267
+GB	Barnsley	267
+GB	Lowestoft	267
+GB	Chingford	266
+GE	Tbilisi	1024
+GE	Batumi	432
+GE	Kutaisi	368
+GE	Rustavi	358
+GE	Sokhumi	256
+GE	Gori	205
+GE	Poti	203
+GE	Zugdidi	200
+GE	Marneuli	162
+GE	Khashuri	155
+GE	Samtredia	144
+GE	Zestaponi	142
+GE	Telavi	141
+GE	Kobuleti	132
+GE	Akhaltsikhe	132
+GF	Cayenne	248
+GF	Matoury	162
+GF	Kourou	155
+GH	Kumasi	1595
+GH	Accra	1401
+GH	Tamale	681
+GH	Takoradi	624
+GH	Sekondi	534
+GH	Cape Coast	461
+GH	Atsiaman	450
+GH	Ashaiman	437
+GH	Obuase	424
+GH	Tema	395
+GH	Koforidua	389
+GH	Ho	362
+GH	Amanfrom	346
+GH	Medina Estates	318
+GH	Twifu Praso	318
+GH	Japekrom	310
+GH	Sunyani	305
+GH	Hohoe	303
+GH	Jirapa	302
+GH	Kasoa	295
+GH	Gbawe	294
+GH	Techiman	290
+GH	Bolgatanga	286
+GH	Wa	279
+GH	Mandela	278
+GH	Bawku	277
+GH	Winneba	267
+GH	Ejura	266
+GH	Berekum	266
+GH	Nungua	265
+GH	Aflao	258
+GH	Yendi	254
+GH	Buduburam	251
+GH	Akim Oda	246
+GH	Swedru	233
+GH	Kintampo	232
+GH	Mampong	227
+GH	Adenta	225
+GH	Suhum	225
+GH	Tafo	225
+GH	Tarkwa	223
+GH	Lashibi	222
+GH	Nsawam	221
+GH	Dome	220
+GH	Nkawkaw	219
+GH	Agogo	215
+GH	Asamankese	215
+GH	Wankyi	214
+GH	Osu	210
+GH	Konongo	209
+GH	Dunkwa	207
+GH	Taifa	206
+GH	Mankesim	204
+GH	Savelugu	202
+GH	Domaa-Ahenkro	193
+GH	Assin Foso	193
+GH	New Achimota	193
+GH	Bibiani	191
+GH	Mim	190
+GH	Prestea	189
+GH	Esim	188
+GH	Nkoranza	188
+GH	Elmina	185
+GH	Bimbila	185
+GH	Anloga	185
+GH	Akwatia	184
+GH	Sakumona	181
+GH	Atebubu	181
+GH	Awoshi	180
+GH	Ahwiaa	179
+GH	Bekwai	179
+GH	Akatsi	179
+GH	Dzodze	176
+GH	Nsoatre	176
+GH	Effiduase	175
+GH	New Tafo	174
+GH	Yegyi	174
+GH	Kade	174
+GH	Anyinam	172
+GH	Atronie	172
+GH	Begoro	172
+GH	Kpandu	168
+GH	Salaga	160
+GH	Navrongo	160
+GH	Saltpond	157
+GH	Elubo	155
+GH	Damongo	153
+GH	Dambai	150
+GH	Goaso	148
+GH	Shama Junction	145
+GH	Apam	142
+GH	Foso	142
+GH	Aburi	136
+GH	Keta	134
+GH	Tepa	134
+GH	Nalerigu	132
+GH	Bechem	130
+GH	Duayaw-Nkwanta	130
+GI	Gibraltar	163
+GM	Serekunda	583
+GM	Brikama	312
+GM	Bununka Kunda	258
+GM	Sukuta	238
+GM	Talinding	221
+GM	Faji Kunda	214
+GM	Bakau	208
+GM	Banjul	193
+GM	Nema Kunku	185
+GM	Farafenni	181
+GM	Busumbala	170
+GM	Lamin	169
+GM	Welingara	167
+GM	Brufut	166
+GM	Ibo Town	165
+GM	Sanchaba	158
+GM	Latri Kunda	154
+GM	Gunjur	151
+GM	Manjai Kunda	149
+GM	Dippa Kunda	146
+GM	New Jeshwang	144
+GM	Bakoti	143
+GM	Kunkujang	141
+GM	Sinchu Alagi	140
+GM	Kotu	140
+GM	Abuko	138
+GM	Latri Sabiji	137
+GM	Tanji	132
+GM	Kanifing	131
+GM	Soma	123
+GM	Sanyang	123
+GM	Farato	123
+GN	Conakry	1389
+GN	Camayenne	1368
+GN	Nzérékoré	476
+GN	Kankan	471
+GN	Manéah	441
+GN	Dubréka	427
+GN	Kindia	401
+GN	Siguiri	385
+GN	Dixinn	371
+GN	Kissidougou	341
+GN	Kamsar	337
+GN	Labé	328
+GN	Gueckedou	281
+GN	Mamou	281
+GN	Coyah	278
+GN	Faranah	265
+GN	Macenta	261
+GN	Fria	253
+GN	Boké	252
+GN	Kolaboui	239
+GN	Sangarédi	234
+GN	Koumbia	214
+GN	Kouroussa	191
+GN	Lola	180
+GN	Kolenté	177
+GN	Télimélé	174
+GN	Dabola	172
+GN	Bissikrima	170
+GN	Kintinian	167
+GN	Dogomet	167
+GN	Kérouané	164
+GN	Tougué	160
+GN	Pita	159
+GN	Donghol-Sigon	159
+GN	Wendou Borou	159
+GN	Banko	154
+GN	Douako	153
+GN	Forécariah	153
+GN	Koundara	149
+GN	Dinguiraye	145
+GN	Yende Millimou	143
+GN	Beyla	141
+GN	Mandiana	138
+GN	Albadéria	131
+GN	Moussadou	129
+GN	Arfa Moussaïa	129
+GN	Kamabi	127
+GP	Les Abymes	231
+GP	Baie-Mahault	176
+GP	Le Gosier	169
+GP	Petit-Bourg	158
+GP	Sainte-Anne	151
+GP	Le Moule	151
+GP	Sainte-Rose	142
+GP	Pointe-à-Pitre	123
+GQ	Bata	416
+GQ	Malabo	395
+GQ	Ebebiyin	158
+GR	Athens	815
+GR	Thessaloníki	564
+GR	Pátra	410
+GR	Piraeus	405
+GR	Lárisa	383
+GR	Peristéri	374
+GR	Irákleion	370
+GR	Kallithéa	317
+GR	Acharnés	315
+GR	Kalamariá	303
+GR	Níkaia	299
+GR	Glyfáda	295
+GR	Volos	293
+GR	Ílion	291
+GR	Ilioúpoli	280
+GR	Keratsíni	278
+GR	Évosmos	273
+GR	Khalándrion	272
+GR	Néa Smýrni	270
+GR	Maroúsi	269
+GR	Zográfos	267
+GR	Aigáleo	264
+GR	Néa Ionía	259
+GR	Ioánnina	256
+GR	Palaió Fáliro	253
+GR	Korydallós	252
+GR	Tríkala	248
+GR	Výronas	248
+GR	Agía Paraskeví	244
+GR	Galátsi	244
+GR	Chalkída	243
+GR	Petroúpolis	243
+GR	Sérres	241
+GR	Políchni	238
+GR	Ródos	237
+GR	Kalamata	233
+GR	Kavála	232
+GR	Chaniá	232
+GR	Kateríni	231
+GR	Alexandroupoli	230
+GR	Lamía	228
+GR	Irákleio	223
+GR	Xánthi	220
+GR	Kifisiá	218
+GR	Agrínio	217
+GR	Stavroúpoli	214
+GR	Chaïdári	214
+GR	Komotiní	214
+GR	Sykiés	212
+GR	Dráma	212
+GR	Véroia	211
+GR	Álimos	204
+GR	Corfu	200
+GR	Kozáni	191
+GR	Thívai	191
+GR	Pylaía	186
+GR	Argyroúpoli	185
+GR	Áno Liósia	183
+GR	Kardítsa	181
+GR	Rethymno	180
+GR	Cholargós	176
+GR	Vrilissia	175
+GR	Asprópyrgos	174
+GR	Kórinthos	174
+GR	Ptolemaḯda	173
+GR	Gérakas	173
+GR	Metamórfosi	173
+GR	Voúla	168
+GR	Kamaterón	168
+GR	Mytilene	168
+GR	Giannitsá	167
+GR	Neapoli	165
+GR	Trípoli	163
+GR	Agía Varvára	163
+GR	Kaisarianí	162
+GR	Moskháton	160
+GR	Pérama	159
+GR	Salamína	159
+GR	Elefsína	158
+GR	Chios	155
+GR	Mégara	153
+GR	Kilkís	151
+GR	Dhafní	151
+GR	Melíssia	151
+GR	Pýrgos	150
+GR	Árgos	149
+GR	Árta	148
+GR	Livadeiá	147
+GR	Artémida	147
+GR	Péfki	146
+GR	Oraiókastro	144
+GR	Aígio	143
+GR	Náousa	141
+GR	Kos	139
+GR	Koropí	138
+GR	Édessa	137
+GR	Peraía	135
+GR	Flórina	133
+GR	Panórama	132
+GR	Néa Erythraía	132
+GR	Préveza	131
+GR	Ellinikó	131
+GR	Amaliáda	129
+GR	Sparta	127
+GR	Orestiáda	127
+GR	Vári	126
+GR	Meneméni	125
+GR	Néa Mákri	125
+GT	Guatemala City	997
+GT	Villa Nueva	786
+GT	Mixco	682
+GT	Cobán	460
+GT	Quetzaltenango	425
+GT	Jalapa	400
+GT	Escuintla	395
+GT	Villa Canales	394
+GT	Jutiapa	382
+GT	Petapa	368
+GT	Chiquimula	334
+GT	Coatepeque	325
+GT	Chinautla	324
+GT	Totonicapán	322
+GT	Puerto Barrios	317
+GT	Chimaltenango	311
+GT	Malacatán	305
+GT	Retalhuleu	301
+GT	Huehuetenango	282
+GT	Mazatenango	278
+GT	Panzos	268
+GT	Amatitlán	268
+GT	Palín	257
+GT	Salamá	255
+GT	Chicacao	246
+GT	Zacapa	246
+GT	Comitancillo	244
+GT	Fraijanes	243
+GT	Patzún	241
+GT	Ostuncalco	228
+GT	Soloma	221
+GT	Asunción Mita	220
+GT	Colomba	218
+GT	Barberena	217
+GT	San Marcos	217
+GT	Sololá	213
+GT	Masagua	213
+GT	Cantel	205
+GT	Cuilapa	203
+GT	Patulul	202
+GT	Jacaltenango	193
+GT	Yepocapa	187
+GT	Ciudad Vieja	183
+GT	Comalapa	180
+GT	Momostenango	178
+GT	San Benito	175
+GT	San Sebastián	171
+GT	Jalpatagua	170
+GT	Sumpango	169
+GT	Nahualá	166
+GT	Guastatoya	158
+GT	San Felipe	156
+GT	Zaragoza	155
+GT	La Gomera	155
+GT	Alotenango	155
+GT	Nebaj	153
+GT	Cabricán	152
+GT	Patzicía	146
+GT	Esquipulas	144
+GT	El Estor	143
+GT	Flores	143
+GT	Salcajá	139
+GT	Gualán	139
+GT	Morales	138
+GT	Guazacapán	137
+GT	Palencia	136
+GT	Tiquisate	135
+GT	Lívingston	134
+GT	Jocotenango	134
+GT	El Asintal	132
+GT	Poptún	132
+GT	Santa Bárbara	131
+GT	Chisec	130
+GT	La Esperanza	128
+GT	Sanarate	126
+GT	El Tejar	125
+GT	El Palmar	123
+GT	Rabinal	123
+GU	Dededo Village	212
+GU	Yigo Village	143
+GU	Tamuning	140
+GW	Bissau	663
+GW	Gabú	222
+GW	Bafatá	183
+GW	Xitole	139
+GY	Georgetown	485
+GY	Linden	211
+GY	New Amsterdam	187
+HK	Hong Kong	2720
+HK	Kowloon	1494
+HK	Victoria	978
+HK	Tuen Mun	713
+HK	Sha Tin	704
+HK	Kowloon City	647
+HK	Kwai Chung	576
+HK	Tsuen Wan	565
+HK	Tai Po	524
+HK	Fanling	513
+HK	Yuen Long	447
+HK	Wan Chai	408
+HK	Aberdeen	397
+HK	Tung Chung	338
+HK	Nam Cheong	273
+HK	Mong Kok	251
+HK	LOHAS Park	224
+HK	Mei Foo	214
+HK	Ping Shan	213
+HK	Kai Tak	206
+HK	Jordan	204
+HK	Pat Heung	201
+HK	Whampoa	198
+HK	Choi Wan	196
+HK	Hang Hau	191
+HK	Sai Kung	189
+HK	Tai Koo	188
+HK	Taikoo Shing	187
+HK	Yau Tong	186
+HK	Shek Lei	178
+HK	Whampoa Garden	173
+HK	South Horizons	171
+HK	Leighton Hill	171
+HK	Chuk Yuen	169
+HK	Lei Tung	162
+HK	Wah Fu	162
+HK	Sham Tseng	161
+HK	Laguna City	151
+HK	Shuen Wan	150
+HK	Fo Tan	149
+HK	Kam Tin	148
+HK	Ha Tsuen	145
+HK	Chek Chue	144
+HK	Shek O	144
+HK	Sheung Shui	143
+HK	Fairview Park	142
+HK	Tai Wai	141
+HK	Cheung Chau	141
+HK	San Tin	140
+HK	Olympic	139
+HK	Discovery Bay	139
+HK	The Peak	139
+HK	So Uk	138
+HK	Kowloon Tong	137
+HK	Keng Hau	137
+HK	Lam Tin	137
+HK	Hok Yuen	135
+HK	Laguna Verde	135
+HK	Aldrich Bay	134
+HK	Wo Che	133
+HK	Kadoorie	132
+HK	Discovery Park	132
+HK	Ting Kau	130
+HK	Tin Wan	130
+HK	Kwun Tong	129
+HK	Kam Ying	129
+HK	Sam Shing	128
+HK	Braemar Hill	127
+HK	Mount Davis	127
+HK	Pok Hong	126
+HK	Lee On	125
+HK	Butterfly	124
+HK	Prince Edward	124
+HK	Fortress Hill	124
+HK	Mid Levels	124
+HK	City One	124
+HK	City Garden	123
+HN	Tegucigalpa	922
+HN	La Ceiba	471
+HN	Choloma	373
+HN	El Progreso	318
+HN	Comayagua	242
+HN	Puerto Cortez	219
+HN	La Lima	214
+HN	Danlí	212
+HN	Siguatepeque	208
+HN	Juticalpa	184
+HN	Villanueva	178
+HN	Tocoa	175
+HN	Tela	171
+HN	Olanchito	161
+HN	San Lorenzo	149
+HN	Cofradía	143
+HN	El Paraíso	137
+HN	La Paz	132
+HN	Yoro	126
+HN	Potrerillos	125
+HN	Santa Bárbara	123
+HR	Zagreb	815
+HR	Split	387
+HR	Rijeka	329
+HR	Osijek	275
+HR	Zadar	259
+HR	Sesvete	235
+HR	Pula	229
+HR	Slavonski Brod	212
+HR	Karlovac	205
+HR	Centar	192
+HR	Varaždin	190
+HR	Šibenik	176
+HR	Velika Gorica	173
+HR	Vinkovci	168
+HR	Sisak	167
+HR	Dubrovnik	164
+HR	Bjelovar	156
+HR	Koprivnica	149
+HR	Vukovar	149
+HR	Solin	145
+HR	Zaprešić	137
+HR	Samobor	130
+HR	Đakovo	130
+HR	Požega	130
+HR	Čakovec	123
+HT	Port-au-Prince	1111
+HT	Carrefour	665
+HT	Delmas	619
+HT	Port-de-Paix	553
+HT	Pétionville	532
+HT	Jacmel	371
+HT	Cap-Haïtien	367
+HT	Léogâne	366
+HT	Arcahaie	361
+HT	Les Cayes	355
+HT	Tigwav	343
+HT	Jérémie	312
+HT	Miragoâne	299
+HT	Gonaïves	291
+HT	Saint-Marc	257
+HT	Thomazeau	228
+HT	Grangwav	222
+HT	Verrettes	221
+HT	Kenscoff	205
+HT	Saint-Raphaël	194
+HT	Lenbe	181
+HT	Gressier	161
+HT	Terrier Rouge	146
+HT	Hinche	136
+HT	Fond Parisien	135
+HT	Grand Gosier	131
+HT	Désarmes	125
+HU	Budapest	1319
+HU	Pest	1001
+HU	Buda	714
+HU	Debrecen	450
+HU	Szeged	401
+HU	Miskolc	393
+HU	Pécs	381
+HU	Zugló	361
+HU	Győr	360
+HU	Nyíregyháza	343
+HU	Kecskemét	331
+HU	Székesfehérvár	319
+HU	Újpest	317
+HU	Kőbánya	280
+HU	Szombathely	279
+HU	Józsefváros	277
+HU	Szolnok	267
+HU	Tatabánya	257
+HU	Kaposvár	254
+HU	Érd	250
+HU	Sopron	249
+HU	Angyalföld	249
+HU	Erzsébetváros	249
+HU	Zalaegerszeg	249
+HU	Kispest	248
+HU	Békéscsaba	244
+HU	Ferencváros	243
+HU	Pestlőrinc	242
+HU	Veszprém	239
+HU	Eger	232
+HU	Kelenföld	231
+HU	Dunaújváros	224
+HU	Nagykanizsa	218
+HU	Cegléd	198
+HU	Rákospalota	196
+HU	Ózd	196
+HU	Baja	194
+HU	Újlipótváros	192
+HU	Újpalota	190
+HU	Pesterzsébet	190
+HU	Vác	187
+HU	Salgótarján	186
+HU	Szekszárd	185
+HU	Óbuda	184
+HU	Pápa	182
+HU	Gyöngyös	181
+HU	Kazincbarcika	180
+HU	Gödöllő	180
+HU	Gyula	180
+HU	Ajka	177
+HU	Orosháza	177
+HU	Dunakeszi	174
+HU	Kiskunhalas	171
+HU	Esztergom	170
+HU	Szentes	167
+HU	Jászberény	166
+HU	Komló	164
+HU	Budafok	164
+HU	Óhegy	161
+HU	Újszeged	159
+HU	Makó	159
+HU	Budaörs	158
+HU	Rákoskeresztúr	158
+HU	Naphegy	157
+HU	Hajdúszoboszló	154
+HU	Szentendre	154
+HU	Nagykőrös	153
+HU	Tata	152
+HU	Siófok	152
+HU	Karcag	150
+HU	Gyál	148
+HU	Monor	147
+HU	Várpalota	146
+HU	Békés	146
+HU	Dombóvár	144
+HU	Paks	144
+HU	Oroszlány	142
+HU	Hatvan	142
+HU	Mátyásföld	141
+HU	Lágymányos	141
+HU	Keszthely	140
+HU	Vecsés	139
+HU	Mezőtúr	138
+HU	Komárom	137
+HU	Mátészalka	137
+HU	Mohács	137
+HU	Csongrád	136
+HU	Kalocsa	135
+HU	Kisvárda	135
+HU	Szarvas	135
+HU	Veresegyház	135
+HU	Diósgyőr	134
+HU	Hajdúnánás	134
+HU	Balmazújváros	134
+HU	Mezőkövesd	133
+HU	Tapolca	133
+HU	Százhalombatta	133
+HU	Tiszaújváros	132
+HU	Dunaharaszti	130
+HU	Fót	129
+HU	Dabas	129
+HU	Abony	128
+HU	Püspökladány	126
+HU	Göd	126
+HU	Sárvár	124
+HU	Sashalom	124
+HU	Gyomaendrőd	123
+HU	Kiskőrös	123
+ID	Jakarta	2922
+ID	Surabaya	1695
+ID	Bekasi	1602
+ID	Bandung	1563
+ID	Medan	1561
+ID	Depok	1465
+ID	Tangerang	1383
+ID	Palembang	1292
+ID	Semarang	1286
+ID	Makassar	1193
+ID	Jepara	1122
+ID	Bandar Lampung	1080
+ID	Batam	1079
+ID	Bogor	1062
+ID	Pekanbaru	1042
+ID	Padang	953
+ID	Malang	920
+ID	Samarinda	912
+ID	Tasikmalaya	861
+ID	Denpasar	852
+ID	Balikpapan	834
+ID	Serang	832
+ID	Situbondo	828
+ID	Pontianak	812
+ID	Banjarmasin	811
+ID	Jambi City	779
+ID	Cimahi	769
+ID	Surakarta	726
+ID	Manado	672
+ID	Cilegon	671
+ID	Kupang	665
+ID	Mataram	655
+ID	Jayapura	636
+ID	Bengkulu	611
+ID	Yogyakarta	611
+ID	Palu	611
+ID	Cibinong	603
+ID	Sukabumi	601
+ID	Ambon	589
+ID	Kendari	587
+ID	Cirebon	585
+ID	Dumai	576
+ID	Pekalongan	563
+ID	Percut	558
+ID	Karawang	555
+ID	Jember	546
+ID	Palangkaraya	542
+ID	Cileungsir	537
+ID	Tegal	532
+ID	Binjai	528
+ID	Pasarkemis	523
+ID	Cilacap	507
+ID	Banda Aceh	505
+ID	Sorong	504
+ID	Tarakan	500
+ID	Probolinggo	497
+ID	Singkawang	496
+ID	Kediri	485
+ID	Lubuklinggau	484
+ID	Purwokerto	480
+ID	Tanjung Pinang	477
+ID	Bitung	474
+ID	Batu	471
+ID	Pangkalpinang	466
+ID	Citeureup	463
+ID	Loa Janan	461
+ID	Pasuruan	461
+ID	Ciputat	456
+ID	Ciampea	455
+ID	Ternate	453
+ID	Madiun	450
+ID	Rengasdengklok	449
+ID	Salatiga	449
+ID	Banjar	448
+ID	Sumedang	447
+ID	Gorontalo	446
+ID	Lhokseumawe	443
+ID	Langsa	441
+ID	Curug	437
+ID	Palopo	437
+ID	Bontang	436
+ID	Labuan Bajo	434
+ID	Padalarang	429
+ID	Pemalang	429
+ID	Tanjungbalai	428
+ID	Lembang	428
+ID	Singosari	425
+ID	Purwakarta	423
+ID	Metro	422
+ID	Cianjur	418
+ID	Pamulang	418
+ID	Cikupa	417
+ID	Ungaran	414
+ID	Plumbon	409
+ID	Sampit	408
+ID	Sawangan	407
+ID	Banjaran	406
+ID	Bima	402
+ID	Baubau	402
+ID	Parepare	400
+ID	Sunggal	397
+ID	Perbaungan	396
+ID	Blitar	388
+ID	Watampone	386
+ID	Astanajapura	385
+ID	Cikampek	382
+ID	Timika	378
+ID	Kisaran	377
+ID	Mojokerto	377
+ID	Payakumbuh	374
+ID	Purwodadi	373
+ID	Sidoarjo	373
+ID	Weru	373
+ID	Subang	370
+ID	Rangkasbitung	370
+ID	Gunungsitoli	370
+ID	Batang	369
+ID	Baturaja	367
+ID	Adiwerna	366
+ID	Singaraja	366
+ID	Garut	363
+ID	Martapura	363
+ID	Teluknaga	358
+ID	Klaten	356
+ID	Jombang	356
+ID	Paseh	355
+ID	Sukawati	354
+ID	Lumajang	352
+ID	Indramayu	351
+ID	Parung	351
+ID	Magelang	349
+ID	Bukittinggi	348
+ID	Bangil	347
+ID	Sepatan	344
+ID	Banyuwangi	343
+ID	Tebingtinggi	343
+ID	Kedungwuni	342
+ID	Soreang	342
+ID	Pamanukan	338
+ID	Lawang	335
+ID	Kuningan	334
+ID	Cileunyi	334
+ID	Kresek	332
+ID	Ciamis	331
+ID	Pelabuhanratu	331
+ID	Manokwari	328
+ID	Pati	327
+ID	Cikarang	326
+ID	Arjawinangun	325
+ID	Prabumulih	322
+IE	Dublin	1012
+IE	South Dublin	528
+IE	Cork	436
+IE	Limerick	307
+IE	Galway	289
+IE	Tallaght	283
+IE	Waterford	231
+IE	Swords	207
+IE	Drogheda	202
+IE	Dundalk	197
+IE	Bray	181
+IE	Douglas	164
+IE	Dún Laoghaire	163
+IE	Ennis	159
+IE	Navan	157
+IE	Carlow	156
+IE	Tralee	151
+IE	Droichead Nua	151
+IE	Sandyford	149
+IE	Balbriggan	147
+IE	Kilkenny	147
+IE	Athlone	146
+IE	Naas	144
+IE	Celbridge	142
+IE	Wexford	141
+IE	Finglas	141
+IE	Letterkenny	139
+IE	Sligo	139
+IE	Ballincollig	136
+IE	Greystones	135
+IE	Rathfarnham	132
+IE	Cluain Meala	131
+IE	Malahide	129
+IE	Blanchardstown	128
+IE	Carrigaline	126
+IE	Leixlip	125
+IE	Donaghmede	124
+IE	Lucan	124
+IL	Jerusalem	986
+IL	Tel Aviv	658
+IL	West Jerusalem	632
+IL	Haifa	534
+IL	Petaẖ Tiqva	504
+IL	Netanya	478
+IL	Ashdod	476
+IL	Bnei Brak	463
+IL	Beersheba	432
+IL	Ramat Gan	413
+IL	Reẖovot	387
+IL	Ashkelon	380
+IL	Bat Yam	359
+IL	Bet Shemesh	353
+IL	Kfar Saba	332
+IL	Jaffa	316
+IL	Herzliya	312
+IL	Hadera	312
+IL	Nazareth	278
+IL	Lod	278
+IL	Modiin Ilit	276
+IL	Ramla	276
+IL	Ra'anana	275
+IL	Hod HaSharon	251
+IL	Kiryat Gat	249
+IL	Givatayim	246
+IL	Qiryat Ata	243
+IL	Nahariyya	241
+IL	Eilat	229
+IL	Acre	227
+IL	Ness Ziona	224
+IL	Yavné	218
+IL	Ramat HaSharon	217
+IL	Afula	212
+IL	Tiberias	212
+IL	Eṭ Ṭaiyiba	210
+IL	Qiryat Bialik	210
+IL	Netivot	209
+IL	Qiryat Motsqin	208
+IL	Kiryat Ono	200
+IL	Qiryat Yam	200
+IL	Or Yehuda	192
+IL	Dimona	190
+IL	Safed	190
+IL	Ofaqim	186
+IL	Sakhnīn	178
+IL	Gedera	175
+IL	Yehud-Monosson	171
+IL	Giv'at Shmuel	169
+IL	Arad	167
+IL	Tirat Karmel	167
+IL	Sderot	166
+IL	Eṭ Ṭīra	163
+IL	Tamra	161
+IL	Yehud	160
+IL	Ganei Tikva	158
+IL	Qiryat HaYovel	158
+IL	Kfar Yona	157
+IL	Nesher	155
+IL	Gan Yavne	154
+IL	Kafr Qāsim	154
+IL	Maghār	152
+IL	Kafr Kannā	151
+IL	Qiryat Shmona	150
+IL	Kadima Zoran	150
+IL	Judeida Makr	145
+IL	Kuseifa	145
+IL	Shoham	144
+IL	Ariel	143
+IL	Kafr Mandā	142
+IL	Rahat	140
+IL	Or Akiva	138
+IL	Yāfā	137
+IL	Yirkā	131
+IL	Qalansuwa	130
+IL	Binyamina	126
+IL	Er Reina	125
+IM	Douglas	162
+IN	Mumbai	3563
+IN	Delhi	3322
+IN	Bengaluru	2915
+IN	Hyderabad	2644
+IN	Ahmedabad	2521
+IN	Chennai	2164
+IN	Kolkata	2152
+IN	Surat	2143
+IN	Pune	1768
+IN	Jaipur	1745
+IN	Kanpur	1680
+IN	Navi Mumbai	1612
+IN	Lucknow	1572
+IN	Nagpur	1551
+IN	Coimbatore	1462
+IN	Indore	1412
+IN	Thāne	1357
+IN	Vadodara	1350
+IN	Bhopal	1341
+IN	Rasapūdipalem	1315
+IN	Patna	1298
+IN	Kallakurichi	1297
+IN	Ludhiana	1272
+IN	Nashik	1219
+IN	Madurai	1211
+IN	Tirunelveli	1198
+IN	Agra	1196
+IN	Faridabad	1189
+IN	Rājkot	1179
+IN	Najafgarh	1168
+IN	Jamshedpur	1157
+IN	Gorakhpur	1151
+IN	Pimpri	1133
+IN	Kalyān	1124
+IN	Dombivali	1117
+IN	Meerut	1106
+IN	Virār	1106
+IN	Nowrangapur	1105
+IN	Srinagar	1098
+IN	Ghāziābād	1095
+IN	Dhanbad	1094
+IN	Aurangabad	1084
+IN	Varanasi	1079
+IN	Amritsar	1077
+IN	Vijayawada	1069
+IN	Ranchi	1058
+IN	Jabalpur	1040
+IN	Prayagraj	1036
+IN	Visakhapatnam	1031
+IN	Jodhpur	1028
+IN	Gwalior	1027
+IN	Teni	1017
+IN	Howrah	1014
+IN	Raipur	1014
+IN	Kota	1001
+IN	Shivaji Nagar	1000
+IN	Sholapur	999
+IN	Chandigarh	985
+IN	Tiruppur	981
+IN	Guwahati	981
+IN	Hubballi	971
+IN	Mysuru	959
+IN	Salem	958
+IN	Gurugram	942
+IN	Bhubaneswar	941
+IN	Bhiwandi	935
+IN	Jalandhar	932
+IN	Rohini	927
+IN	Kanayannur	923
+IN	Bhayandar	900
+IN	Narela	894
+IN	Alīgarh	868
+IN	Bareilly	863
+IN	Morādābād	849
+IN	Warangal	839
+IN	Dhārāvi	837
+IN	Guntur	819
+IN	Puducherry	811
+IN	Amravati	804
+IN	Bikaner	803
+IN	Kochi	796
+IN	Bhilai	792
+IN	Cuttack	781
+IN	Borivli	781
+IN	Bhavnagar	778
+IN	Sāngli	775
+IN	Jamnagar	775
+IN	Jammu	759
+IN	Bokāro	751
+IN	Nanded	742
+IN	Kozhikode	742
+IN	Kolhāpur	741
+IN	Nellore	740
+IN	Kalaburagi	737
+IN	Ajmer	736
+IN	Dehradun	723
+IN	Erode	722
+IN	Durgapur	720
+IN	Ulhasnagar	719
+IN	Loni	718
+IN	Siliguri	718
+IN	Ujjain	718
+IN	Bilimora	715
+IN	Karol Bāgh	711
+IN	Āsansol	710
+IN	Mangaluru	707
+IN	Belagavi	700
+IN	Sahāranpur	696
+IN	Vellore	696
+IN	Bhātpāra	695
+IN	Malegaon	694
+IN	Gaya	689
+IN	Ambattur	683
+IN	Jalgaon	678
+IN	Kurnool	678
+IN	Rāmgundam	673
+IN	Udaipur	672
+IN	Maheshtala	670
+IN	Patiāla	668
+IN	Shyamnagar	665
+IN	Davangere	660
+IN	Akola	655
+IN	Korba	647
+IN	Jhānsi	643
+IN	Thoothukudi	641
+IN	Ballari	641
+IN	Bhāgalpur	633
+IN	Agartala	632
+IN	Kākināda	620
+IN	Latur	619
+IN	Pānihāti	615
+IN	Dhule	613
+IN	Rohtak	612
+IN	Ahilyanagar	606
+IN	Kollam	606
+IN	Bilāspur	605
+IN	Bhilwara	600
+IN	Brahmapur	597
+IN	Muzaffarpur	595
+IN	Punāsa	592
+IN	Muzaffarnagar	591
+IN	Avadi	588
+IN	Kadapa	587
+IN	Kukatpally	585
+IN	Kāmārhāti	577
+IN	Mathura	575
+IN	Chānda	573
+IN	Vijayapura	572
+IN	Shivamogga	568
+IN	Alwar	568
+IQ	Baghdad	2686
+IQ	Mosul	1297
+IQ	Erbil	1270
+IQ	Basrah	1152
+IQ	Karbala	1104
+IQ	Kirkuk	1015
+IQ	Abū Ghurayb	949
+IQ	Sulaymaniyah	937
+IQ	Nasiriyah	747
+IQ	Najaf	695
+IQ	Al Hillah	675
+IQ	Al Maḩmūdīyah	592
+IQ	Dihok	584
+IQ	Al Diwaniyah	565
+IQ	Al-Kut	561
+IQ	Al Qurnah	535
+IQ	Al Madīnah	505
+IQ	Kelar	500
+IQ	Ramadi	473
+IQ	Al Fallūjah	436
+IQ	Ash Shaţrah	427
+IQ	Khānaqīn	418
+IQ	Bayjī	417
+IQ	Ash Sharqāt	400
+IQ	Al Miqdādīyah	395
+IQ	As Samawah	391
+IQ	Baqubah	391
+IQ	Sīnah	359
+IQ	Soran	354
+IQ	Az Zubayr	350
+IQ	Kufa	332
+IQ	Umm Qaşr	328
+IQ	Al Fāw	323
+IQ	Zaxo	308
+IQ	Al Hārithah	304
+IQ	Al Hindīyah	290
+IQ	Hajiawa	283
+IQ	Al Ḩayy	280
+IQ	Aş Şuwayrah	278
+IQ	Jamjamāl	275
+IQ	Simele	268
+IQ	Khāliş	265
+IQ	Ţūz Khūrmātū	245
+IQ	Ash Shāmīyah	240
+IQ	Halabja	239
+IQ	Al Musayyib	239
+IQ	Al-Hamdaniya	224
+IQ	Ar Rumaythah	217
+IQ	Koysinceq	212
+IQ	Tikrīt	206
+IQ	Balad	205
+IQ	Sinjār	196
+IQ	al-Qasim	192
+IQ	Hīt	179
+IQ	Al Maḩāwīl	177
+IQ	Ḩadīthah	176
+IQ	Kifrī	174
+IQ	Mandalī	173
+IQ	Batifa	167
+IQ	Baynjiwayn	165
+IQ	Ad Dujayl	162
+IQ	Tallkayf	153
+IQ	Al Mishkhāb	152
+IQ	Ṟuwandiz	151
+IQ	Ar Ruţbah	150
+IQ	AlZwya	122
+IQ	Barţalah	122
+IQ	Begova	122
+IR	Tehran	2675
+IR	Mashhad	1519
+IR	Isfahan	1244
+IR	Karaj	1203
+IR	Tabriz	1194
+IR	Shiraz	1118
+IR	Qom	949
+IR	Ahvaz	917
+IR	Kermanshah	788
+IR	Rasht	771
+IR	Kerman	760
+IR	Orūmīyeh	760
+IR	Zahedan	743
+IR	Hamadān	727
+IR	Āzādshahr	717
+IR	Arāk	710
+IR	Yazd	691
+IR	Eslamshahr	671
+IR	Ardabīl	641
+IR	Abadan	608
+IR	Zanjan	598
+IR	Bandar Abbas	593
+IR	Sanandaj	591
+IR	Qazvin	578
+IR	Khorramshahr	575
+IR	Khorramabad	574
+IR	Shahrīār	556
+IR	Shahr-e Qods	556
+IR	Khomeynī Shahr	527
+IR	Dezfūl	514
+IR	Marāgheh	512
+IR	Sari	505
+IR	Borūjerd	502
+IR	Qarchak	502
+IR	Gorgān	495
+IR	Golestān	490
+IR	Āmol	487
+IR	Pākdasht	486
+IR	Najafābād	485
+IR	Sabzevar	476
+IR	Neyshābūr	470
+IR	Būkān	462
+IR	Sirjan	456
+IR	Bābol	450
+IR	Nasimshahr	448
+IR	Nasīm Shahr	448
+IR	Bīrjand	444
+IR	Bojnūrd	438
+IR	Mīāneh	428
+IR	Fardīs	426
+IR	Varāmīn	424
+IR	Malāyer	420
+IR	Sāveh	419
+IR	Khowy	419
+IR	Shāhīn Shahr	416
+IR	Bushehr	407
+IR	Mahābād	403
+IR	Saqqez	389
+IR	Marvdasht	386
+IR	Rafsanjān	384
+IR	Kamālshahr	376
+IR	Jahrom	376
+IR	Īlām	375
+IR	Andīmeshk	368
+IR	Shahreẕā	367
+IR	Mīāndoāb	367
+IR	Shahrud	363
+IR	Gonbad-e Kāvūs	363
+IR	Iranshahr	362
+IR	Jīroft	361
+IR	Shahr-e Kord	359
+IR	Semnan	353
+IR	Marand	352
+IR	Zābol	349
+IR	Dorūd	349
+IR	Moḩammad Shahr	346
+IR	Andīsheh	341
+IR	Qūchān	334
+IR	Bāneh	324
+IR	Pārsābād	319
+IR	Lāhījān	318
+IR	Bam	315
+IR	Fasā	313
+IR	Parand	312
+IR	Yasuj	311
+IR	Kāshmar	310
+IR	Behshahr	308
+IR	Dogonbadan	308
+IR	Kāzerūn	307
+IR	Ahar	307
+IR	Marīvān	303
+IR	Alīgūdarz	302
+IR	Alvand	300
+IR	Kūhdasht	298
+IR	Fūlād Shahr	297
+IR	Qorveh	297
+IR	Borāzjān	293
+IR	Tajrīsh	293
+IR	Bāghestān	290
+IR	Shīrvān	288
+IR	Salmās	286
+IR	Naqadeh	286
+IR	Bonāb	283
+IR	Behbahān	282
+IR	Būmahen	281
+IR	Bahārestān	281
+IR	Shūshtar	278
+IR	Khomeyn	278
+IR	Nahāvand	276
+IR	Rāmhormoz	273
+IR	Meshgīn Shahr	272
+IR	Nūrābād	271
+IR	Pardīs	271
+IR	Tākestān	267
+IR	Mīnāb	266
+IR	Abhar	264
+IR	Dehdasht	264
+IR	Chālūs	264
+IR	Khāsh	264
+IR	Mobārakeh	264
+IR	Langarūd	261
+IR	Dāmghān	260
+IR	Fīrūzābād	258
+IR	Ārān Bīdgol	256
+IR	Bāqershahr	256
+IR	Dārāb	252
+IR	Māhdāsht	251
+IR	Robāţ Karīm	251
+IR	Lār	249
+IR	Meshkīn Dasht	249
+IR	Piranshahr	249
+IR	Kāmyārān	248
+IR	Sarāvān	245
+IR	Esfarāyen	244
+IR	Asadābād	244
+IR	Abadeh	243
+IR	Ābādeh	243
+IR	Zarand	243
+IR	Torbat-e Jām	243
+IR	Ardakān	243
+IR	Ṣāleḥīeh	242
+IR	Harsīn	240
+IR	Malārd	238
+IR	Zarrīn Shahr	236
+IR	Hashtgerd	236
+IR	Ābyek	235
+IR	Şabbāshahr	232
+IR	Bījār	232
+IR	Pīshvā	232
+IR	Kangāvar	231
+IS	Reykjavík	345
+IS	Kópavogur	195
+IS	Hafnarfjörður	173
+IS	Reykjanesbær	140
+IS	Akureyri	139
+IS	Keflavík	126
+IT	Rome	1523
+IT	Milan	1171
+IT	Naples	953
+IT	Turin	920
+IT	Palermo	805
+IT	Genoa	762
+IT	Bologna	628
+IT	Florence	606
+IT	Bari	563
+IT	Catania	558
+IT	Verona	508
+IT	Messina	469
+IT	Trieste	452
+IT	Padua	451
+IT	Brescia	448
+IT	Taranto	446
+IT	Parma	445
+IT	Prato	442
+IT	Modena	430
+IT	Quarto Oggiaro	427
+IT	Livorno	396
+IT	Cagliari	386
+IT	Rimini	386
+IT	Mestre	384
+IT	Foggia	370
+IT	Ferrara	363
+IT	Salerno	355
+IT	Monza	353
+IT	Siracusa	349
+IT	Bergamo	348
+IT	Trento	347
+IT	Perugia	347
+IT	Pescara	346
+IT	Forlì	342
+IT	Vicenza	335
+IT	Terni	333
+IT	Pisa	332
+IT	Bolzano	328
+IT	Piacenza	322
+IT	Novara	319
+IT	Arezzo	317
+IT	Udine	316
+IT	Andria	316
+IT	Cesena	312
+IT	La Spezia	305
+IT	Barletta	305
+IT	Alessandria	303
+IT	Sassari	303
+IT	Ancona	300
+IT	Brindisi	295
+IT	Treviso	293
+IT	Como	291
+IT	Busto Arsizio	289
+IT	Lucca	286
+IT	Pozzuoli	285
+IT	Ravenna	284
+IT	Lecce	284
+IT	Varese	284
+IT	Catanzaro	281
+IT	Marsala	279
+IT	Pesaro	278
+IT	Fuorigrotta	277
+IT	Latina	276
+IT	Gela	274
+IT	Aprilia	274
+IT	Asti	273
+IT	Ragusa	272
+IT	Casoria	272
+IT	Pistoia	272
+IT	Caserta	270
+IT	Cremona	267
+IT	Carpi	267
+IT	Altamura	266
+IT	Lamezia Terme	266
+IT	Imola	264
+IT	Arenella	260
+IT	Trapani	260
+IT	Pavia	256
+IT	Massa	255
+IT	Crotone	254
+IT	Afragola	254
+IT	Cosenza	253
+IT	Caltanissetta	251
+IT	Viareggio	249
+IT	Savona	248
+IT	Fano	247
+IT	Grosseto	247
+IT	Matera	246
+IT	Olbia	246
+IT	Acerra	245
+IT	Molfetta	244
+IT	Carrara	242
+IT	Benevento	242
+IT	Vigevano	241
+IT	Pianura	240
+IT	Legnano	240
+IT	Manfredonia	239
+IT	Foligno	239
+IT	Potenza	238
+IT	Moncalieri	237
+IT	Cuneo	237
+IT	Bisceglie	235
+IT	Pozzo Strada	234
+IT	Modica	233
+IT	Teramo	233
+IT	Cerignola	232
+IT	Trani	232
+IT	Siena	232
+IT	Portici	232
+IT	Ercolano	231
+IT	Montesilvano	231
+IT	Bagheria	231
+IT	Aversa	230
+IT	Velletri	230
+IT	Ponticelli	229
+IT	San Severo	228
+IT	Bitonto	227
+IT	Venice	226
+IT	Vittoria	226
+IT	Gallarate	225
+IT	Rovigo	224
+IT	Pordenone	223
+IT	Nettuno	223
+IT	Acireale	222
+IT	Campobasso	222
+IT	Scafati	221
+IT	Rivoli	221
+IT	Avellino	219
+IT	San Lorenzo	219
+IT	Nichelino	219
+IT	Civitavecchia	218
+IT	Viterbo	217
+IT	Battipaglia	217
+IT	Rho	217
+IT	Sanremo	217
+IT	Parella	216
+IT	Lecco	216
+IT	Collegno	216
+IT	Corato	216
+IT	Paternò	215
+IT	Vercelli	214
+IT	Misterbianco	213
+IT	Anzio	213
+IT	Soccavo	213
+IT	Monte Rosello	212
+IT	Scandicci	212
+IT	Vomero	212
+IT	Frosinone	211
+IT	Chieti	211
+IT	Alcamo	211
+JE	Saint Helier	167
+JM	Kingston	968
+JM	New Kingston	764
+JM	Spanish Town	381
+JM	Portmore	321
+JM	Montego Bay	288
+JM	Mandeville	217
+JM	May Pen	212
+JM	Old Harbour	161
+JM	Linstead	144
+JM	Savanna-la-Mar	129
+JO	Amman	1130
+JO	Zarqa	890
+JO	Irbid	754
+JO	Russeifa	518
+JO	Ḩayy Khildā	501
+JO	Ar Ramthā	395
+JO	Ṣuwayliḥ	389
+JO	As Salţ	328
+JO	Aqaba	308
+JO	Rukban	292
+JO	Mādabā	287
+JO	Mafraq	239
+JO	Ma'an	224
+JO	Al Jubayhah	216
+JO	Saḩāb	201
+JO	Jarash	164
+JO	Aţ Ţafīlah	159
+JO	Qīr Moāv	150
+JO	Karak City	147
+JO	Judita	141
+JO	Al Fuḩayş	138
+JO	Aydūn	136
+JO	Kurayyimah	134
+JO	Māḩiş	133
+JO	Safi	123
+JP	Tokyo	3120
+JP	Yokohama	1944
+JP	Osaka	1659
+JP	Nagoya	1527
+JP	Sapporo	1405
+JP	Fukuoka	1270
+JP	Kawasaki	1240
+JP	Kobe	1235
+JP	Kyoto	1210
+JP	Saitama	1151
+JP	Hiroshima	1096
+JP	Sendai	1047
+JP	Chiba	990
+JP	Kitakyushu	970
+JP	Setagaya	970
+JP	Sakai	909
+JP	Niigata	893
+JP	Hamamatsu	890
+JP	Ōta	865
+JP	Kumamoto	860
+JP	Aihara	852
+JP	Okayama	851
+JP	Sagamihara	849
+JP	Edogawe	835
+JP	Adachi	834
+JP	Shizuoka	833
+JP	Honchō	803
+JP	Kawaguchi	779
+JP	Kagoshima	771
+JP	Suginami	767
+JP	Itabashi	765
+JP	Hachiōji	761
+JP	Kotō	737
+JP	Himeji	728
+JP	Utsunomiya	720
+JP	Matsuyama	715
+JP	Matsudo	706
+JP	Ichikawa	705
+JP	Higashiosaka	703
+JP	Nishinomiya	697
+JP	Kurashiki	695
+JP	Ōita	691
+JP	Fukuyama	685
+JP	Kanazawa	683
+JP	Amagasaki	678
+JP	Katsushika	673
+JP	Fujisawa	663
+JP	Kashiwa	658
+JP	Machida	657
+JP	Toyota	653
+JP	Shinagawa	650
+JP	Takamatsu	647
+JP	Toyama	645
+JP	Yokosuka	640
+JP	Nagasaki	640
+JP	Hirakata	637
+JP	Gifu	634
+JP	Toyonaka	634
+JP	Miyazaki	634
+JP	Suita	621
+JP	Okazaki	620
+JP	Ichinomiya	617
+JP	Toyohashi	614
+JP	Minato	613
+JP	Takasaki	611
+JP	Nagano	611
+JP	Nara-shi	606
+JP	Iwaki	598
+JP	Wakayama	597
+JP	Kawagoe	595
+JP	Takatsuki	595
+JP	Shinjuku	591
+JP	Koshigaya	588
+JP	Ōtsu	587
+JP	Nakano	587
+JP	Tokorozawa	587
+JP	Asahikawa	578
+JP	Maebashi	576
+JP	Kita	576
+JP	Kochi	576
+JP	Kōriyama	572
+JP	Naha	564
+JP	Kasugai	556
+JP	Akita	555
+JP	Yokkaichi	553
+JP	Akashi	551
+JP	Kurume	551
+JP	Toshima	549
+JP	Aomori	546
+JP	Fukushima	542
+JP	Morioka	539
+JP	Meguro	537
+JP	Sumida	536
+JP	Ibaraki	536
+JP	Ichihara	532
+JP	Hakodate	525
+JP	Tsu	524
+JP	Yao	523
+JP	Mito	520
+JP	Tokushima	517
+JP	Nagaoka	517
+JP	Shimonoseki	515
+JP	Fuchū	513
+JP	Fukui-shi	512
+JP	Minato City	510
+JP	Hiratsuka	508
+JP	Sōka	500
+JP	Yamagata	499
+JP	Fuji	495
+JP	Sasebo	493
+JP	Chigasaki	493
+JP	Chōfu	493
+JP	Yamato	492
+JP	Tsukuba	492
+JP	Matsumoto	491
+JP	Bunkyo	490
+JP	Hachinohe	489
+JP	Neyagawa	488
+JP	Saga	483
+JP	Shibuya	480
+JP	Kasukabe	479
+JP	Ageo	476
+JP	Takarazuka	476
+JP	Minamirinkan	473
+JP	Atsugi	473
+JP	Arakawa	466
+JP	Kure	463
+JP	Isesaki	460
+JP	Taito	460
+JP	Kishiwada	453
+JP	Matsue	451
+JP	Nagareyama	447
+JP	Yachiyo	447
+JP	Kodaira	446
+JP	Itami	445
+JP	Suzuka	442
+JP	Kamirenjaku	442
+JP	Kumagaya	442
+JP	Yamaguchi	440
+JP	Uji	439
+JP	Hino	436
+JP	Kofu	435
+JP	Numazu	435
+JP	Jōetsu	435
+JP	Odawara	435
+JP	Anjō	434
+JP	Tottori-shi	434
+JP	Toyokawa	430
+JP	Izumi	430
+JP	Tachikawa	428
+KE	Nairobi	2097
+KE	Kakamega	1367
+KE	Mombasa	1099
+KE	Nakuru	755
+KE	Ruiru	700
+KE	Eldoret	690
+KE	Kisumu	631
+KE	Kikuyu	569
+KE	Thika	501
+KE	Naivasha	445
+KE	Karuri	441
+KE	Matuga	441
+KE	Mwala	426
+KE	Lang'ata	415
+KE	Ongata Rongai	415
+KE	Jomvu	404
+KE	Garissa	404
+KE	Kitale	403
+KE	Limuru	399
+KE	Juja	395
+KE	Kitengela	393
+KE	Kiambu	385
+KE	Mlolongo	369
+KE	Malindi	346
+KE	Mandera	339
+KE	Khwisero	337
+KE	Kisii	335
+KE	Ngong	320
+KE	Mtwapa	301
+KE	Wajir	300
+KE	Lodwar	288
+KE	Athi River	285
+KE	Meru	283
+KE	Nyeri	283
+KE	Isiolo	280
+KE	Ukunda	279
+KE	Kiserian	277
+KE	Kilifi	273
+KE	Nanyuki	270
+KE	Busia	268
+KE	Migori	268
+KE	Bungoma	261
+KE	Narok	256
+KE	Embu	255
+KE	Machakos	253
+KE	Githunguri	252
+KE	El Wak	246
+KE	Gilgil	246
+KE	Upper Gilgil	246
+KE	Mbale	245
+KE	Kimilili	237
+KE	Kapenguria	237
+KE	Kericho	232
+KE	Voi	231
+KE	Wanguru	227
+KE	Habaswein	223
+KE	Molo	220
+KE	Moyale	219
+KE	Ol Kalou	219
+KE	Mumias	213
+KE	Homa Bay	212
+KE	Kenol	210
+KE	Kinoi	210
+KE	Masalani	209
+KE	Webuye	206
+KE	Njoro	205
+KE	Iten	205
+KE	Kapsabet	205
+KE	Lugulu	202
+KE	Tetu	198
+KE	Nyahururu	194
+KE	Marsabit	190
+KE	Ramu	189
+KE	Siaya	182
+KE	Mariakani	178
+KE	Maralal	177
+KE	Mairo Inya	175
+KE	Rongai	175
+KE	Kerugoya	173
+KE	Pumwani	172
+KE	Kitui	170
+KE	Makutano	169
+KE	Elburgon	168
+KE	Watamu	167
+KE	Lamu	159
+KE	Kajiado	157
+KE	Kabarnet	157
+KE	Nyamira	156
+KE	Isebania	155
+KE	Karatina	153
+KE	Kakuma	152
+KE	Lafey	151
+KE	Bondo	151
+KE	Chuka	150
+KE	Kihancha	149
+KE	Maua	149
+KE	Taveta	148
+KE	Takaba	147
+KE	Eldama Ravine	146
+KE	Hola	145
+KE	Maai Mahiu	144
+KE	Mai	144
+KE	Rongo	144
+KE	Makueni Boma	144
+KE	Ogembo	141
+KE	Oyugis	141
+KE	Wote	140
+KE	Emali	135
+KE	Garba Tula	132
+KE	Mwingi	130
+KE	Awendo	130
+KE	Kiminini	129
+KE	Mazeras	127
+KE	Malaba	125
+KE	Muhoroni	123
+KE	Makindu	123
+KG	Bishkek	949
+KG	Osh	568
+KG	Jalal-Abad	351
+KG	Karakol	290
+KG	Tokmok	267
+KG	Uzgen	222
+KG	Kara-Balta	220
+KG	Balykchy	207
+KG	Naryn	203
+KG	Bazar-Korgon	203
+KG	Talas	201
+KG	Razzakov	185
+KG	Kyzyl-Kyya	179
+KG	Suzak	175
+KG	Batken	167
+KG	Kara Suu	163
+KG	Iradan	162
+KG	Tash-Kumyr	154
+KG	Belovodskoye	152
+KG	Kant	150
+KG	Lebedinovka	145
+KG	Toktogul	143
+KG	Massy	141
+KG	Nookat	135
+KG	Ivanovka	132
+KG	Kochkor-Ata	131
+KG	Kara-Kulja	125
+KG	Ala-Buka	124
+KG	Kyzyl-Suu	123
+KG	Suluktu	123
+KH	Phnom Penh	1254
+KH	Takeo	919
+KH	Siem Reap	373
+KH	Battambang	345
+KH	Paoy Paet	315
+KH	Dangkao	276
+KH	Sihanoukville	270
+KH	Preaek Prasab	254
+KH	Kampong Cham	248
+KH	Anlong Veaeng	239
+KH	Pursat	229
+KH	Ta Khmau	228
+KH	Bavet	209
+KH	Kep	190
+KH	Kandoeng	184
+KH	Kampong Speu	182
+KH	Koh Kong	182
+KH	Prey Veng	182
+KH	Suong	173
+KH	Stung Treng	158
+KH	Tbeng Meanchey	156
+KH	Svay Rieng	155
+KH	Sisophon	152
+KH	Dar	151
+KH	Kampot	151
+KH	Phumĭ Tnaôt	147
+KH	Kratié	141
+KH	Kampong Thom	141
+KH	Lumphat	139
+KH	Samraong	137
+KH	Pailin	134
+KH	Mémót	131
+KH	Banlung	130
+KH	Snuol	128
+KH	Yeang	127
+KH	Ângk Tasaôm	127
+KI	Tarawa	201
+KM	Moroni	273
+KM	Moutsamoudou	162
+KM	Fomboni	131
+KP	Pyongyang	1795
+KP	Hamhŭng	748
+KP	Hŭngnam	588
+KP	Kaesŏng	582
+KP	Wŏnsan	574
+KP	Chongjin	572
+KP	Sariwŏn-si	557
+KP	Sinŭiju	537
+KP	Haeju	472
+KP	Kanggye	458
+KP	Hyesan	439
+KP	Songnim-ni	390
+KP	Paek'ak	355
+KP	Chaeryŏng-ni	354
+KP	Ŭllyul	329
+KP	Kangnyŏng	327
+KP	Kangsŏn	320
+KP	Hwasŏng	316
+KP	Myŏnggan-dong	316
+KP	Hyesan-dong	313
+KP	Kwail-ŭp	300
+KP	Ŭndŏk	299
+KP	Ŏrang	296
+KP	Sinwŏn-ŭp	288
+KP	Yuktae-dong	276
+KP	Hongwŏn	266
+KP	Hwadae	260
+KP	Rajin	257
+KP	Ongjin	253
+KP	Kilju	252
+KP	Chaeryŏng-ŭp	231
+KP	Anju	224
+KP	Uiju	224
+KP	Puryŏng-ŭp	221
+KP	Songhwa	210
+KP	Hoeryŏng	209
+KP	Sijung	205
+KP	Chunggang	203
+KP	Sŭngho 1-tong	200
+KP	Changyŏn	198
+KP	Songwŏn	195
+KP	Songwŏn-ŭp	195
+KP	Yŏnsa-ŭp	195
+KP	Sunan	191
+KP	Hwangju-ŭp	189
+KP	Kyŏngsŏng	189
+KP	Aoji-ri	185
+KP	Ranam	185
+KP	Anbyŏn-ŭp	178
+KP	Samjiyŏn-ŭp	177
+KP	Kusŏng-si	176
+KP	Chŏngju	170
+KP	Kangdong-ŭp	170
+KP	Sŏnbong	165
+KP	Unggi	165
+KP	Iwŏn-ŭp	162
+KP	Hŭkkyo-ri	159
+KP	Kosan	158
+KP	Yŏnan-ŭp	151
+KP	Namyang	149
+KP	Yŏnggwang-ŭp	148
+KP	Musan-ŭp	147
+KP	Kowŏn-ŭp	147
+KP	Hoeyang	145
+KP	Kapsan-ŭp	143
+KP	Anak	141
+KP	Onsŏng	141
+KP	Kujang-ŭp	140
+KP	Sil-li	140
+KP	Chunghwa	139
+KP	Sinmak	137
+KP	Sakchu-ŭp	134
+KP	Ayang-ni	127
+KP	Sinanju	125
+KR	Seoul	3217
+KR	Busan	1829
+KR	Incheon	1743
+KR	Daegu	1538
+KR	Daejeon	1213
+KR	Gwangju	1183
+KR	Suwon	1091
+KR	Ulsan	1046
+KR	Goyang-si	1030
+KR	Changwon	1013
+KR	Seongnam-si	956
+KR	Cheongju-si	924
+KR	Bucheon-si	922
+KR	Cheonan	812
+KR	Hwaseong-si	801
+KR	Jeonju	793
+KR	Ansan-si	789
+KR	Anyang-si	772
+KR	Kimhae	729
+KR	Pohang	701
+KR	Jeju City	699
+KR	Uijeongbu-si	692
+KR	Masan	659
+KR	Gumi	636
+KR	Sejong	628
+KR	Pyeongtaek	604
+KR	Yangsan	598
+KR	Gwangmyeong	598
+KR	Wŏnju	577
+KR	Chinju	554
+KR	Iksan	554
+KR	Gunpo	535
+KR	Chuncheon	535
+KR	Suncheon	526
+KR	Yeosu	518
+KR	Mokpo	518
+KR	Gyeongsan-si	517
+KR	Gunsan	514
+KR	Hanam	504
+KR	Gyeongju	495
+KR	Osan	489
+KR	Geoje	483
+KR	Chungju	458
+KR	Gangneung	456
+KR	Gimpo-si	451
+KR	Icheon-si	443
+KR	Guri-si	442
+KR	Yangju	424
+KR	Seogwipo	423
+KR	Gijang	420
+KR	Gwangyang	393
+KR	Andong	392
+KR	Gimcheon	387
+KR	Jeongeup	374
+KR	Siheungdong	358
+KR	Yeoju	335
+KR	Hwado	326
+KR	Sangju	318
+KR	Donghae City	318
+KR	Asan	313
+KR	Wabu	311
+KR	Boryeong	307
+KR	Muan	303
+KR	Namyangju	301
+KR	Kwangyang	299
+KR	Hongseong	299
+KR	Yeongju	291
+KR	Wanju	290
+KR	Yangp'yŏng	289
+KR	Ungsang	289
+KR	Sinhyeon	287
+KR	Nangen	285
+KR	Sokcho	285
+KR	Naesŏ	285
+KR	Mungyeong	278
+KR	Changnyeong	273
+KR	Seosan	272
+KR	Koch'ang	270
+KR	Gongju	269
+KR	Kyosai	269
+KR	Tongyeong	266
+KR	Anseong	263
+KR	Hwawŏn	254
+KR	Uiwang	251
+KR	Pubal	251
+KR	Kosong	250
+KR	Chinch'ŏn	247
+KR	Hwasun	245
+KR	Buyeo	245
+KR	Okcheon	238
+KR	Eisen	237
+KR	Gapyeong	235
+KR	Tallang-dong	234
+KR	Yecheon	234
+KR	Sinan	231
+KR	Miryang	230
+KR	Yeonggwang	227
+KR	Yeongam	227
+KR	Ido-dong	220
+KR	Kimje	212
+KR	Damyang	212
+KR	Koesan	211
+KR	Nonsan	209
+KR	Yeongdong	209
+KR	Munsan	208
+KR	Seodong	206
+KR	Naju	206
+KR	Santyoku	205
+KR	Jangseong	205
+KR	Hadong	202
+KR	Cheorwon	202
+KR	Ara-dong	201
+KR	Yesan	199
+KR	Jungpyong	193
+KR	Boseong	193
+KR	Heunghae	190
+KR	Yeonil	186
+KR	Jangheung	186
+KR	Kunwi	185
+KR	Tangjin	181
+KR	Cheongsong gun	177
+KR	Jinan-gun	177
+KR	Kurye	173
+KR	Waegwan	172
+KR	Seonghwan	171
+KR	Hayang	165
+KR	Goseong	163
+KR	Changsu	163
+KR	Imsil	160
+KR	Ganghwa-gun	160
+KR	Neietsu	159
+KR	Kinzan	159
+KR	Yŏnmu	158
+KR	Yanggu	155
+KR	Haenam	155
+KR	Gaigeturi	154
+KR	Namsa	154
+KR	Taesal-li	152
+KR	Hwacheon	152
+KR	Puan	149
+KR	Jenzan	144
+KR	Jumunjin	144
+KR	Beolgyo	141
+KR	Ora-dong	127
+KR	Sintansin	122
+KW	Al Aḩmadī	798
+KW	Ḩawallī	405
+KW	As Sālimīyah	384
+KW	Al Farwānīyah	294
+KW	Al Faḩāḩīl	261
+KW	Kuwait City	245
+KW	Ar Rumaythīyah	241
+KW	Ar Riqqah	228
+KW	Salwá	202
+KW	Al Manqaf	198
+KW	Ar Rābiyah	191
+KW	Bayān	175
+KW	Al Finţās	152
+KW	Al Mahbūlah	135
+KW	Ad Dasmah	133
+KY	George Town	171
+KY	West Bay	124
+KZ	Almaty	1406
+KZ	Shymkent	1095
+KZ	Aktobe	708
+KZ	Karagandy	706
+KZ	Taraz	598
+KZ	Kyzylorda	596
+KZ	Astana	588
+KZ	Oral	574
+KZ	Pavlodar	574
+KZ	Semey	541
+KZ	Atyrau	539
+KZ	Turkestan	477
+KZ	Kostanay	458
+KZ	Petropavl	448
+KZ	Temirtau	413
+KZ	Kokshetau	388
+KZ	Aktau	384
+KZ	Rudnyy	352
+KZ	Ekibastuz	349
+KZ	Taldykorgan	341
+KZ	Zhezqazghan	323
+KZ	Zhanaozen	322
+KZ	Balqash	285
+KZ	Sarqant	277
+KZ	Baikonur	265
+KZ	Satpayev	264
+KZ	Kentau	240
+KZ	Ridder	229
+KZ	Qulsary	226
+KZ	Shchuchinsk	217
+KZ	Stepnogorsk	216
+KZ	Altay	212
+KZ	Aksu	212
+KZ	Zhitikara	208
+KZ	Saran	206
+KZ	Talghar	205
+KZ	Konayev	205
+KZ	Arkalyk	205
+KZ	Shakhtinsk	204
+KZ	Lisakovsk	200
+KZ	Shu	199
+KZ	Karatau	195
+KZ	Zhetysay	191
+KZ	Arys	190
+KZ	Novokazalinsk	189
+KZ	Abay	188
+KZ	Aqsay	187
+KZ	Atbasar	187
+KZ	Zharkent	186
+KZ	Zhangatas	183
+KZ	Ayagoz	183
+KZ	Aral	182
+KZ	Esik	182
+KZ	Mangistau	177
+KZ	Shiyeli	173
+KZ	Kandyagash	168
+KZ	Shalqar	166
+KZ	Shalkar	165
+KZ	Tekeli	163
+KZ	Shardara	159
+KZ	Saryaghash	159
+KZ	Khromtau	154
+KZ	Kalbatau	148
+KZ	Zhangaqorghan	146
+KZ	Lenger	146
+KZ	Burunday	145
+KZ	Ushtobe	143
+KZ	Shemonaikha	142
+KZ	Zhosaly	142
+KZ	Balykshi	139
+KZ	Otegen Batyra	137
+KZ	Embi	137
+KZ	Maqanshy	137
+KZ	Turar Ryskulov	136
+KZ	Makinsk	133
+KZ	Zaysan	133
+KZ	Tasbuget	128
+KZ	Merke	126
+KZ	Sarykemer	123
+LA	Vientiane	917
+LA	Savannakhet	355
+LA	Pakse	297
+LA	Thakhèk	292
+LA	Ban Khoan	256
+LA	Ban Napè	252
+LA	Luang Prabang	235
+LA	Xam Nua	216
+LA	Ban Xèpôn	189
+LA	Sekong	187
+LA	Ban Nambak	167
+LA	Ban Xénô	159
+LA	Muang Xay	158
+LA	Vang Vieng	158
+LA	Muang Sing	153
+LA	Pakxan	148
+LA	Ban Laongam	146
+LA	Borikhan	135
+LA	Ban Houakhoua	124
+LA	Muang Không	122
+LB	Beirut	1384
+LB	Tripoli	479
+LB	Sidon	404
+LB	Tyre	368
+LB	Aley	361
+LB	Habboûch	314
+LB	Jounieh	310
+LB	Zahlé	280
+LB	Ghazieh	224
+LB	Baalbek	176
+LB	En Nâqoûra	158
+LB	El Hermel	149
+LB	Byblos	144
+LB	Bsharri	141
+LC	Gros Islet	159
+LC	Castries	141
+LK	Colombo	805
+LK	Maharagama	442
+LK	Jaffna	411
+LK	Moratuwa	410
+LK	Negombo	370
+LK	Pita Kotte	344
+LK	Kandy	334
+LK	Trincomalee	329
+LK	Kalmunai	316
+LK	Galle	305
+LK	Point Pedro	300
+LK	Batticaloa	295
+LK	Katunayaka	291
+LK	Ambalantota	284
+LK	Valvedditturai	280
+LK	Matara	276
+LK	Dambulla	258
+LK	Kolonnawa	255
+LK	Kotikawatta	254
+LK	Anuradhapura	247
+LK	Vavuniya	245
+LK	Beliatta	242
+LK	Hendala	239
+LK	Ambalangoda	238
+LK	Ratnapura	219
+LK	Badulla	218
+LK	Pottuvil	214
+LK	Puttalam	214
+LK	Devinuwara	212
+LK	Ampara	209
+LK	Welisara	203
+LK	Kalutara	193
+LK	Bentota	192
+LK	Matale	191
+LK	Mannar	189
+LK	Homagama	186
+LK	Beruwala	185
+LK	Panadura	184
+LK	Mulleriyawa	183
+LK	Kandana	183
+LK	Ja Ela	179
+LK	Wattala	175
+LK	Mullaittivu	170
+LK	Kelaniya	170
+LK	Peliyagoda	170
+LK	Kurunegala	169
+LK	Nuwara Eliya	166
+LK	Chilaw	157
+LK	Gampola	156
+LK	Eravur Town	152
+LK	Hanwella Ihala	151
+LK	Weligama	149
+LK	Vakarai	145
+LK	Kataragama	145
+LK	Hambantota	141
+LK	Kegalle	134
+LK	Hatton	123
+LR	Monrovia	1242
+LR	Gbarnga	293
+LR	Buchanan	275
+LR	Ganta	252
+LR	Kakata	229
+LR	Zwedru	196
+LR	Harbel	195
+LR	Harper	188
+LR	Pleebo City	188
+LR	Foya Kamara	176
+LR	New Yekepa	157
+LR	Voinjama	152
+LR	Tubmanburg	148
+LR	Saclepea	144
+LR	Greenville	142
+LR	Sanniquellie	134
+LS	Maseru	600
+LS	Maputsoe	249
+LS	Mohale's Hoek	216
+LS	Mafeteng	213
+LS	Hlotse	210
+LS	Butha-Buthe	201
+LS	Mabote	195
+LS	Quthing	184
+LS	Teyateyaneng	165
+LS	Thaba-Tseka	129
+LT	Vilnius	736
+LT	Kaunas	538
+LT	Klaipėda	415
+LT	Šiauliai	315
+LT	Panevėžys	293
+LT	Alytus	222
+LT	Šilainiai	201
+LT	Eiguliai	201
+LT	Antakalnis	200
+LT	Fabijoniškės	192
+LT	Naujoji Vilnia	192
+LT	Šeškinė	190
+LT	Marijampolė	187
+LT	Naujininkai	183
+LT	Pašilaičiai	182
+LT	Mazeikiai	180
+LT	Karoliniškės	177
+LT	Lazdynai	176
+LT	Justiniškės	176
+LT	Naujamiestis	168
+LT	Jonava	163
+LT	Utena	159
+LT	Aleksotas	156
+LT	Kėdainiai	151
+LT	Vilkpėdė	146
+LT	Telsiai	146
+LT	Taurage	146
+LT	Pilaitė	143
+LT	Ukmerge	142
+LT	Plunge	137
+LT	Palanga	135
+LT	Visaginas	134
+LT	Kretinga	131
+LT	Gargždai	128
+LT	Radviliskis	128
+LU	Luxembourg	277
+LU	Dudelange	134
+LV	Riga	862
+LV	Daugavpils	280
+LV	Liepāja	260
+LV	Jelgava	234
+LV	Jūrmala	228
+LV	Ventspils	181
+LV	Rēzekne	163
+LV	Valmiera	151
+LV	Ogre	151
+LV	Jēkabpils	145
+LV	Mārupe	138
+LV	Salaspils	134
+LV	Dārzciems	133
+LV	Tukums	127
+LV	Cēsis	123
+LY	Tripoli	1141
+LY	Benghazi	870
+LY	Misratah	596
+LY	Zliten	451
+LY	Al Khums	449
+LY	Az Zāwīyah	447
+LY	Zawiya	431
+LY	Janzūr	393
+LY	Sabha	386
+LY	Tobruk	376
+LY	Ajdabiya	363
+LY	Al Ajaylat	361
+LY	Al Jadīd	356
+LY	Sirte	327
+LY	Darnah	320
+LY	Al Jumayl	319
+LY	Al Marj	292
+LY	Şabrātah	289
+LY	Al Ḩurshah	285
+LY	Şurmān	278
+LY	Msalātah	272
+LY	As Sawānī	239
+LY	Tarhuna	229
+LY	At Tāj	215
+LY	Bani Walid	214
+LY	Al Jawf	205
+LY	Gharyan	190
+LY	Zuwarah	184
+LY	Ubari	183
+LY	Zintan	182
+LY	Al Abyār	180
+LY	Al Burayqah	177
+LY	Murzuk	175
+LY	Shahhat	171
+LY	Nālūt	169
+LY	Al Qubbah	157
+LY	Hūn	156
+LY	Al Ghurayfah	153
+LY	Yafran	151
+LY	Az Zuwaytīnah	145
+LY	An Nāşirīyah	144
+LY	Qaryat Sulūq	141
+LY	Qarqūzah	132
+LY	Al-'Alūaṣ	131
+LY	Wādī 'Utbah	129
+LY	Mizdah	129
+LY	Qaşr Khiyār	129
+LY	Brak	127
+LY	Bin Jawwād	125
+LY	Al Qawāsim	123
+LY	Ar Rayāyinah	123
+MA	Casablanca	1915
+MA	Rabat	1287
+MA	Fes	1092
+MA	Tangier	1017
+MA	Marrakesh	998
+MA	Salé	986
+MA	Agadir	836
+MA	Meknes	754
+MA	Oujda	735
+MA	Kenitra	686
+MA	Tétouan	645
+MA	Al Hoceïma	629
+MA	Temara	585
+MA	Safi	580
+MA	Mohammedia	477
+MA	Khouribga	463
+MA	El Jadida	461
+MA	Beni Mellal	459
+MA	Ait Melloul	433
+MA	Nador	420
+MA	Dar Bouazza	407
+MA	Taza	403
+MA	Settat	394
+MA	Berrechid	386
+MA	Khemisset	379
+MA	Inezgane	377
+MA	Larache	369
+MA	Guelmim	359
+MA	Khenifra	358
+MA	Berkane	345
+MA	Taourirt	336
+MA	Bouskoura	335
+MA	Oued Zem	323
+MA	Sidi Slimane	319
+MA	Errachidia	318
+MA	Guercif	315
+MA	Oulad Teïma	312
+MA	Ben Guerir	311
+MA	Ouislane	310
+MA	Tiflet	308
+MA	Lqoliaa	301
+MA	Taroudant	296
+MA	Sefrou	295
+MA	Essaouira	292
+MA	Fnidek	291
+MA	Sidi Kacem	287
+MA	Tiznit	286
+MA	Tan-Tan	283
+MA	Ouarzazate	279
+MA	Youssoufia	272
+MA	Ifrane	272
+MA	Lahraouyine	266
+MA	Martil	265
+MA	Aïn Harrouda	261
+MA	Skhirate	255
+MA	Ouezzane	255
+MA	Benslimane	250
+MA	Beni Enzar	249
+MA	Mdiq	248
+MA	Sidi Bennour	247
+MA	Midelt	246
+MA	Azrou	244
+MA	Tirhanimîne	236
+MA	My Drarga	236
+MA	Dakhla	236
+MA	Ben Jerrar	230
+MA	Ad Darwa	228
+MA	Al Aaroui	228
+MA	Kasba Tadla	227
+MA	Bejaâd	226
+MA	Sidi Taibi	226
+MA	Jerada	218
+MA	Chefchaouen	216
+MA	Mrirt	216
+MA	Tinghir	214
+MA	El Aïoun	214
+MA	Azemmour	211
+MA	Zagora	209
+MA	Ait Ourir	207
+MA	Azilal	205
+MA	Smara	205
+MA	Tine Biougra	204
+MA	Taounate	203
+MA	Bouznika	202
+MA	Had Soualem	200
+MA	Imzouren	200
+MA	Zaïo	198
+MA	Aourir	197
+MA	El Hajeb	196
+MA	Zeghanghane	193
+MA	Ben Ahmed	190
+MA	Tit Mellil	189
+MA	Asilah	184
+MA	Tabount	184
+MA	Laâttaouia	182
+MA	Demnate	179
+MA	Arfoud	179
+MA	Bouarfa	177
+MA	Mehdya	177
+MA	Aïn Taoujdat	176
+MA	Tamesna	175
+MA	Oadar Temsia	175
+MA	Chichaoua	174
+MA	Tahla	174
+MA	Sabaa Aiyoun	169
+MA	Rich	168
+MA	Missour	167
+MA	Bouknadel	166
+MA	Aïn Attig	165
+MA	Tamansourt	165
+MA	Echemmaia Est	163
+MA	Oulad Barhil	163
+MA	Bir Jdid	162
+MA	Oulad Ayad	161
+MA	Gueznaia	161
+MA	Mediouna	157
+MA	Sidi Ifni	154
+MA	Selouane	153
+MA	El Gara	151
+MA	Imi-n-Tanout	151
+MA	Sidi Rahal	150
+MA	New Fes	150
+MA	Setti Fatma	149
+MA	El Ksiba	148
+MA	El Mansouria	147
+MA	Ahfir	146
+MA	Al Brouj	145
+MA	Douar Toulal	144
+MA	Reçani	143
+MA	Tata	143
+MA	Sebt Gzoula	142
+MA	Bni Bouayach	141
+MA	Beni Yakhlef	140
+MA	Oulmes	138
+MA	Aoulouz	138
+MA	Asni	137
+MA	Kelaat Mgouna	136
+MA	Méchouar-Kasba	136
+MA	Agouraï	135
+MA	Tamallalt	134
+MA	Goulmima	134
+MA	Boujniba	132
+MA	Lalla Mimouna	131
+MA	Boumia	131
+MA	El Harhoura	130
+MA	Midar	128
+MA	Driouch	127
+MA	Assa	126
+MA	Amizmiz	125
+MA	Ait Yazza	125
+MC	Monaco	182
+MC	Monte-Carlo	127
+MD	Chisinau	797
+MD	Tiraspol	396
+MD	Bălţi	354
+MD	Bender	332
+MD	Rîbniţa	235
+MD	Cahul	186
+MD	Ungheni	186
+MD	Soroca	166
+MD	Durleşti	162
+MD	Orhei	158
+MD	Dubăsari	152
+MD	Comrat	151
+MD	Edineţ	151
+MD	Ceadîr-Lunga	151
+MD	Căuşeni	147
+MD	Strășeni	139
+MD	Hînceşti	130
+MD	Floreşti	129
+MD	Drochia	127
+MD	Codru	126
+MD	Slobozia	124
+ME	Podgorica	487
+ME	Nikšić	241
+ME	Herceg Novi	140
+ME	Pljevlja	140
+ME	Budva	134
+ME	Bar	133
+ME	Bijelo Polje	124
+ME	Cetinje	123
+MG	Antananarivo	1162
+MG	Toamasina	587
+MG	Antsirabe	511
+MG	Mahajanga	510
+MG	Fianarantsoa	451
+MG	Toliara	423
+MG	Antsiranana	370
+MG	Sambava	298
+MG	Antalaha	268
+MG	Tôlanaro	267
+MG	Antanifotsy	266
+MG	Ambovombe	263
+MG	Ambilobe	257
+MG	Ambanja	253
+MG	Moramanga	246
+MG	Antsalova	241
+MG	Morondava	238
+MG	Hell-Ville	231
+MG	Ivato	229
+MG	Ambatondrazaka	225
+MG	Amboasary	221
+MG	Manakara	216
+MG	Ambalavao	214
+MG	Maroantsetra	212
+MG	Ambositra	209
+MG	Soavinandriana	206
+MG	Ihosy	205
+MG	Marovoay	204
+MG	Vangaindrano	202
+MG	Antsohihy	201
+MG	Ampanihy	201
+MG	Mahanoro	200
+MG	Andilamena	199
+MG	Ikongo	197
+MG	Vavatenina	195
+MG	Faratsiho	194
+MG	Mananara	193
+MG	Nosy Varika	193
+MG	Farafangana	192
+MG	Andapa	191
+MG	Betafo	191
+MG	Ambato Boeny	188
+MG	Amparafaravola	188
+MG	Ambatolampy	185
+MG	Maromandia	183
+MG	Didy	182
+MG	Ambodimanga II	182
+MG	Bealanana	181
+MG	Itampolo	179
+MG	Fandriana	176
+MG	Mampikony	174
+MG	Arivonimamo	173
+MG	Tsiombe	173
+MG	Ankazobe	169
+MG	Ambodifotatra	169
+MG	Sahavato	167
+MG	Maevatanana	166
+MG	Betioky	165
+MG	Miandrarivo	164
+MG	Vohipaho	164
+MG	Mananjary	163
+MG	Tsaratanana	163
+MG	Marolambo	162
+MG	Ankazoabo	161
+MG	Anjozorobe	160
+MG	Vohibinany	159
+MG	Ambohidratrimo	159
+MG	Ampahana	158
+MG	Morombe	155
+MG	Boriziny	155
+MG	Maintirano	154
+MG	Manjakandriana	153
+MG	Beloha	152
+MG	Ivohibe	149
+MG	Jafaro	148
+MG	Sakaraha	148
+MG	Miandrivazo	147
+MG	Sitampiky	145
+MG	Soanindrariny	145
+MG	Bekily	145
+MG	Vondrozo	141
+MG	Fenoarivo Be	140
+MG	Beroroha	136
+MG	Befandriana	136
+MG	Betroka	135
+MG	Amboanjo	130
+MG	Sadabe	130
+MG	Vatomandry	130
+MG	Ifanadiana	129
+MG	Ambarakaraka	127
+MG	Alarobia	126
+MG	Ankazondandy	126
+MG	Vohipeno	125
+MG	Ikalamavony	125
+MG	Soalala	123
+MG	Imerimandroso	123
+MG	Ifatsy	122
+MG	Kopoky	122
+MH	Majuro	159
+MH	Ebaye	122
+MK	Skopje	689
+MK	Kumanovo	274
+MK	Prilep	272
+MK	Bitola	263
+MK	Čair	255
+MK	Tetovo	251
+MK	Kisela Voda	241
+MK	Veles	241
+MK	Gostivar	226
+MK	Shtip	220
+MK	Centar Župa	213
+MK	Ohrid	205
+MK	Gjorče Petro	202
+MK	Kavadarci	197
+MK	Struga	193
+MK	Butel	190
+MK	Kochani	185
+MK	Strumica	184
+MK	Kičevo	176
+MK	Lipkovo	168
+MK	Zelino	159
+MK	Saraj	159
+MK	Radovis	158
+MK	Tearce	152
+MK	Kriva Palanka	144
+MK	Šuto Orizare	144
+MK	Gevgelija	144
+MK	Negotino	140
+MK	Studeničani	135
+MK	Vinica	135
+MK	Debar	134
+MK	Delcevo	132
+MK	Resen	129
+MK	Ilinden	128
+MK	Brvenica	128
+MK	Kamenjane	124
+MK	Bogovinje	123
+ML	Bamako	2056
+ML	Sikasso	591
+ML	Koutiala	467
+ML	Ségou	454
+ML	Kayes	441
+ML	Mopti	431
+ML	Kalaban Koro	385
+ML	Gao	365
+ML	Kati	361
+ML	San	321
+ML	Bougouni	300
+ML	Timbuktu	290
+ML	Kita	275
+ML	Dialakorodji	266
+ML	Koulikoro	253
+ML	Fana	238
+ML	Markala	232
+ML	Niono	229
+ML	Nioro	228
+ML	Pèlèngana	225
+ML	Kolokani	221
+ML	Bourem	206
+ML	Sangarébougou	206
+ML	Massiogo	203
+ML	Djenné	201
+ML	Kidal	200
+ML	Kadiolo	195
+ML	Douentza	192
+ML	Bla	184
+ML	Moninnpébougou	181
+ML	Zégoua	178
+ML	Diré	177
+ML	Diéma	175
+ML	Banamba	175
+ML	Bankass	174
+ML	Bamba	169
+ML	Bafoulabé	164
+ML	Mahina	164
+ML	Sibi	163
+ML	Diourou	163
+ML	Bandiagara	163
+ML	Dougabougou	162
+ML	Koro	157
+ML	Yanfolila	156
+ML	Siribala Coro	156
+ML	Kabala	156
+ML	Finnkolo	156
+ML	Moribabougou	155
+ML	Nara	154
+ML	Dioïla	153
+ML	Kouri	152
+ML	I-n-Tillit	149
+ML	Toubakoura	149
+ML	Goundam	139
+ML	Yorosso	132
+ML	Kangaba	131
+ML	Sagalo	126
+ML	Ké-Macina	125
+MM	Yangon	2116
+MM	Mandalay	1099
+MM	Hlaingthaya	829
+MM	Mawlamyine	662
+MM	Kalemyo	590
+MM	Insein	498
+MM	Bago	494
+MM	Amarapura	487
+MM	Pathein	487
+MM	Yawnghwe	434
+MM	Monywa	427
+MM	Kyaukpyu	424
+MM	Sittwe	422
+MM	Meiktila	421
+MM	Myeik	416
+MM	Kēng Tung	414
+MM	Mu-se	406
+MM	Taunggyi	400
+MM	Myingyan	376
+MM	Dawei	370
+MM	Mingaladon	369
+MM	Pyay	368
+MM	Hinthada	367
+MM	Kyauktan	364
+MM	Lashio	362
+MM	Pakokku	356
+MM	Thaton	352
+MM	Ann	346
+MM	Möng Yang	342
+MM	Kyimyindine	334
+MM	Yenangyaung	332
+MM	Taungoo	327
+MM	San Chaung	316
+MM	Thayetmyo	313
+MM	Pyinmana	312
+MM	Magway	311
+MM	Heho	305
+MM	Kalaw	305
+MM	Myitkyina	301
+MM	Chauk	301
+MM	Mogok	300
+MM	Nyaunglebin	299
+MM	Sangyoung	299
+MM	Mudon	299
+MM	Shwebo	298
+MM	Taikkyi	297
+MM	Lakang	292
+MM	Sagaing	281
+MM	Thanhlyin	280
+MM	Dawbon	274
+MM	Taungdwingyi	265
+MM	Thanlyin	264
+MM	Bogale	263
+MM	Gwa	257
+MM	Hpākān	245
+MM	Yamethin	245
+MM	Shwegu	242
+MM	Myaungmya	241
+MM	Kanbe	241
+MM	Kawthoung	241
+MM	Myaydo	240
+MM	Minbu	239
+MM	Thanbyuzayat	239
+MM	Bhamo	234
+MM	Tharyarwady	233
+MM	Thongwa	229
+MM	Kyaiklat	229
+MM	Tachilek	227
+MM	Manaung	225
+MM	Kyaukse	225
+MM	Hpa-An	224
+MM	Kyaikto	221
+MM	Martaban	221
+MM	Nyaung-U	220
+MM	Kawkareik	220
+MM	Kyaikkami	219
+MM	Pyapon	217
+MM	Twante	216
+MM	Myawaddy	212
+MM	Mawlaik	211
+MM	Nyaung	209
+MM	Tamu	209
+MM	Möng La	207
+MM	Kyaukpadaung	207
+MM	Wakema	207
+MM	Maubin	206
+MM	Myanaung	206
+MM	Oke Kan	205
+MM	Tatkon	204
+MM	Ahlone	203
+MM	Pazundaung	202
+MM	Pyu	201
+MM	Kayan	201
+MM	Nyaungdon	200
+MM	Shwenatha	200
+MM	Kyaukme	200
+MM	Möng Yawng	198
+MM	Letpandan	197
+MM	Hlegu	197
+MM	Daik-u	196
+MM	Thanatpin	195
+MM	Paungde	192
+MM	Botataung	191
+MM	Mrauk U	190
+MM	Ye	186
+MM	Tangyan	183
+MM	Namhkam	183
+MM	Mohnyin	182
+MM	Wundwin	180
+MM	Pyawbwe	179
+MM	Danai	179
+MM	Kyauktaga	178
+MM	Aungban	176
+MM	Lewe	174
+MM	Pauk Kone	173
+MM	Labutta	172
+MM	Lawksawk	172
+MM	Paung	172
+MM	Kungyangon	168
+MM	Payathonzu	165
+MM	Panglong	165
+MM	Taungup	164
+MM	Katha	163
+MM	Hmaw Bi	161
+MM	Kanbalu	158
+MM	Mogaung	158
+MM	Kutkai	158
+MM	Zee Kone	158
+MM	Hakha	158
+MM	Shwegyin	157
+MM	Yedashe	156
+MM	Madaya	156
+MM	Pawgan	155
+MM	Kyonpyaw	155
+MM	Nansang	154
+MM	Kyeintali	154
+MM	Laukkai	153
+MM	Hopin	153
+MM	Yesagyo	153
+MM	Ah Lel	152
+MM	Waw	152
+MM	Sinngu	151
+MM	Zalun	148
+MM	Ye-u	143
+MM	Ingabu	141
+MM	Kyauktaw	140
+MM	Myenigon	136
+MM	Aung San	136
+MM	Okpo	133
+MM	Loikaw	132
+MN	Ulan Bator	919
+MN	Erdenet	313
+MN	Darhan	290
+MN	Choibalsan	212
+MN	Nalayh	199
+MN	Mörön	199
+MN	Bayanhongor	176
+MN	Ulaangom	173
+MN	Khovd	173
+MN	Arvayheer	172
+MN	Ölgii	169
+MN	Bogd	167
+MN	Dalandzadgad	158
+MN	Sühbaatar	151
+MN	Undurkhaan	151
+MN	Tsetserleg	147
+MN	Saynshand	141
+MN	Dzüünharaa	137
+MN	Baruun-Urt	135
+MN	Altai	133
+MN	Bulgan	132
+MN	Dzuunmod	130
+MN	Zuunmod	130
+MN	Uliastay	128
+MO	Macau	806
+MO	Taipa	335
+MO	Sé	228
+MO	Luhuan	191
+MO	Zhuojiacun	155
+MP	Saipan	220
+MQ	Fort-de-France	300
+MQ	Le Lamentin	201
+MQ	Le Robert	154
+MQ	Sainte-Marie	143
+MQ	Le François	140
+MQ	Ducos	132
+MQ	Saint-Joseph	130
+MQ	La Trinité	123
+MR	Nouakchott	1088
+MR	Nouadhibou	382
+MR	Kiffa	249
+MR	Dar Naim	247
+MR	Néma	245
+MR	Mbera	243
+MR	Ksar	240
+MR	Kaédi	237
+MR	Zouérat	235
+MR	Tevragh Zeina	219
+MR	Bougadoum	201
+MR	Sélibaby	181
+MR	Atar	176
+MR	Guerou	166
+MR	Boutilimitt	165
+MR	Tékane	148
+MR	Bogué	142
+MR	Aleg	139
+MR	Tembedgha	132
+MR	Rosso	126
+MR	Akjoujt	126
+MR	Ṭinṭâne	125
+MR	Elghabra	124
+MT	Birkirkara	156
+MT	Mosta	153
+MT	Sliema	150
+MT	Qormi	130
+MT	Żabbar	125
+MU	Port Louis	394
+MU	Vacoas	340
+MU	Curepipe	280
+MU	Quatre Bornes	278
+MU	Triolet	156
+MU	Goodlands	145
+MU	Bambous	133
+MU	Mahébourg	131
+MU	Saint Pierre	129
+MU	Le Hochet	125
+MV	Male	322
+MW	Lilongwe	1056
+MW	Blantyre	950
+MW	Mzuzu	500
+MW	Zomba	344
+MW	Karonga	264
+MW	Kasungu	257
+MW	Mangochi	246
+MW	Salima	204
+MW	Liwonde	203
+MW	Balaka	202
+MW	Dedza	187
+MW	Nkhotakota	179
+MW	Mchinji	178
+MW	Nsanje	174
+MW	Mzimba	172
+MW	Mponela	166
+MW	Rumphi	159
+MW	Ntcheu	155
+MW	Mwanza	143
+MW	Chitipa	141
+MW	Monkey Bay	130
+MW	Mulanje	129
+MW	Nkhata Bay	127
+MX	Mexico City	3506
+MX	Tijuana	1387
+MX	Iztapalapa	1355
+MX	Puebla	1301
+MX	Ciudad Juárez	1230
+MX	Zapopan	1215
+MX	Guadalajara	1177
+MX	Mérida	1096
+MX	Monterrey	1066
+MX	Mexicali	1016
+MX	Chihuahua	962
+MX	Cancún	943
+MX	Hermosillo	901
+MX	Culiacán	899
+MX	Morelia	862
+MX	Torreón	858
+MX	Álvaro Obregón	852
+MX	Aguascalientes	850
+MX	Saltillo	842
+MX	Guadalupe	821
+MX	Tlalnepantla	808
+MX	Tlaquepaque	806
+MX	Coyoacán	784
+MX	Tuxtla	777
+MX	Reynosa	768
+MX	Tlalpan	758
+MX	Cuauhtémoc	729
+MX	Toluca	700
+MX	Ciudad Apodaca	683
+MX	Ensenada	666
+MX	Xochimilco	665
+MX	Veracruz	654
+MX	Nuevo Laredo	645
+MX	Azcapotzalco	644
+MX	Tonalá	639
+MX	Benito Juárez	621
+MX	Xico	620
+MX	Iztacalco	620
+MX	Mazatlán	618
+MX	Irapuato	617
+MX	Miguel Hidalgo	611
+MX	Benito Juarez	596
+MX	Tapachula	595
+MX	Villahermosa	595
+MX	Celaya	583
+MX	Cuernavaca	582
+MX	Tepic	577
+MX	Ciudad Obregón	574
+MX	Ixtapaluca	568
+MX	Coatzacoalcos	557
+MX	Tampico	556
+MX	Tláhuac	552
+MX	Santa Catarina	551
+MX	Uruapan	547
+MX	Cholula	541
+MX	Nicolás Romero	531
+MX	Zumpango	530
+MX	Coacalco	527
+MX	Nogales	515
+MX	Gómez Palacio	507
+MX	Los Mochis	507
+MX	Oaxaca	505
+MX	La Paz	500
+MX	Tehuacán	499
+MX	Campeche	469
+MX	Buenavista	466
+MX	Ciudad Acuña	465
+MX	Jiutepec	464
+MX	Monclova	464
+MX	Córdoba	452
+MX	Ciudad Madero	444
+MX	Chilpancingo	433
+MX	Cuautitlán	423
+MX	Chicoloapan	416
+MX	Chetumal	411
+MX	Chalco	411
+MX	Comitán	408
+MX	Salamanca	401
+MX	Manzanillo	400
+MX	Tuxtepec	399
+MX	Cuautla	397
+MX	Piedras Negras	388
+MX	Colima	383
+MX	Fresnillo	379
+MX	Zacatecas	359
+MX	Huixquilucan	353
+MX	Ciudad Valles	353
+MX	Orizaba	351
+MX	Miramar	344
+MX	Navojoa	337
+MX	Minatitlán	335
+MX	Ciudad Guzmán	335
+MX	Yautepec	325
+MX	Teziutlan	322
+MX	Tepexpan	320
+MX	Tulancingo	320
+MX	Apatzingán	320
+MX	Rosarito	317
+MX	Temixco	313
+MX	García	306
+MX	Cárdenas	303
+MX	Atlixco	294
+MX	Paraiso	294
+MX	Tecomán	293
+MX	Ciudad Mante	291
+MX	Tlaxcala	291
+MX	Salina Cruz	291
+MX	Ocotlán	289
+MX	Lerdo	282
+MX	Matehuala	278
+MX	Agua Prieta	278
+MX	Kanasín	278
+MX	Cozumel	278
+MX	Silao	272
+MX	Guamúchil	269
+MX	Guanajuato	269
+MX	El Pueblito	267
+MX	Guasave	267
+MX	Linares	265
+MX	Frontera	264
+MX	Cadereyta	261
+MX	Montemorelos	260
+MX	Ramos Arizpe	258
+MX	Tultepec	256
+MX	Tecate	254
+MX	Puerto Peñasco	250
+MX	Cortazar	248
+MX	Ciudad Hidalgo	246
+MX	Altamira	244
+MX	Acámbaro	241
+MX	Huauchinango	237
+MX	Pátzcuaro	235
+MX	Sabinas	234
+MX	Zinacantepec	233
+MX	Coatepec	232
+MX	Rioverde	230
+MX	Matamoros	229
+MX	Arandas	228
+MX	Huamantla	228
+MX	Uriangato	227
+MX	Teoloyucan	226
+MX	Acayucan	226
+MX	Zacapu	224
+MX	Pijijiapan	224
+MX	Polanco	224
+MX	Apizaco	222
+MX	Valladolid	221
+MX	Valle Hermoso	221
+MX	San Pedro	221
+MX	Tierra Blanca	219
+MY	Kuala Lumpur	1206
+MY	Johor Bahru	926
+MY	Petaling Jaya	899
+MY	Ipoh	872
+MY	Shah Alam	861
+MY	Subang Jaya	842
+MY	Pelentong	764
+MY	Malacca	761
+MY	Kota Bharu	754
+MY	Kuantan	740
+MY	Sungai Petani	738
+MY	Pasir Gudang	731
+MY	Mukim Pulai	711
+MY	Kota Kinabalu	707
+MY	Kota Damansara	707
+MY	Sandakan	663
+MY	Taman Petaling	650
+MY	Alor Setar	646
+MY	Kuching	635
+MY	Puchong	613
+MY	Seremban	611
+MY	Tawau	610
+MY	Setapak	594
+MY	Kluang	569
+MY	Muar	561
+MY	Miri	548
+MY	Kapar	519
+MY	Batu Caves	504
+MY	Klang	490
+MY	Kajang	486
+MY	Teluk Intan	482
+MY	Pasir Mas	480
+MY	Paya Terubong	476
+MY	Sungai Buloh	472
+MY	Taiping	467
+MY	Wangsa Maju	464
+MY	Bukit Mertajam	461
+MY	Sepang	460
+MY	Bandar Sunway	447
+MY	Bandar Utama	447
+MY	Bukit Jalil	447
+MY	Rawang	446
+MY	Sibu	445
+MY	Kulim	413
+MY	Skudai	400
+MY	George Town	398
+MY	Batu Pahat	395
+MY	Sitiawan	395
+MY	Bintulu	389
+MY	Bercham	387
+MY	Setia Alam	387
+MY	Masai	376
+MY	Pasir Puteh	371
+MY	Cheras	369
+MY	Tasek Glugor	368
+MY	Bayan Lepas	361
+MY	Seri Kembangan	361
+MY	Ampang	355
+MY	Titiwangsa	349
+MY	Bukit Bintang	347
+MY	Port Dickson	345
+MY	Maran	333
+MY	Butterworth	328
+MY	Lahad Datu	325
+MY	Kuala Krai	324
+MY	Perling	318
+MY	Ijok	318
+MY	Sentul	316
+MY	Seri Manjung	316
+MY	Taman Melawati	315
+MY	Pagoh	309
+MY	Labuan	308
+MY	Pendang	307
+MY	Bandar Kinrara	306
+MY	Kuala Nerus	306
+MY	Semenyih	304
+MY	Marudi	300
+MY	Val Dor	298
+MY	Kampung Manjoi	294
+MY	Kepong	293
+MY	Cukai	287
+MY	Parit Sulung	287
+MY	Cyberjaya	281
+MY	Putatan	280
+MY	Donggongon	279
+MY	Keningau	279
+MY	Ulu Tiram	274
+MY	Taman Senai	271
+MY	Serendah	267
+MY	Segamat	264
+MY	Yan Besar	260
+MY	Tanjong Malim	257
+MY	Johor Jaya	257
+MY	Perai	256
+MY	Gelang Patah	254
+MY	Kangar	253
+MY	Kulai	253
+MY	Jelutong	252
+MY	Jitra	252
+MY	Semporna	250
+MY	Kempas	249
+MY	Seremban 2	249
+MY	Parit	247
+MY	Kampong Sidam	247
+MY	Setia Tropika	246
+MY	Ara Damansara	245
+MY	Bukit Indah	245
+MY	Putra Heights	245
+MY	Temerluh	245
+MY	Kampong Dungun	242
+MY	Serian	241
+MY	Simpang Empat	241
+MY	Kuala Selangor	236
+MY	Hulu Langat	235
+MY	Bandar Labuan	234
+MY	Bukit Tengah	233
+MY	Pandamaran	232
+MY	Kota Tinggi	230
+MY	Bau	229
+MY	Padang Serai	225
+MY	Kuchai Lama	224
+MY	Putrajaya	224
+MY	Sri Petaling	224
+MY	Taman Melati	224
+MY	Bentong Town	222
+MY	Sungai Siput	221
+MY	Niah	221
+MY	Banting	220
+MY	Bedong	218
+MY	Sri Aman	218
+MY	Batu Gajah	215
+MY	Bangi	212
+MY	Elmina	212
+MY	Kampung Perak	212
+MY	Bandar Baharu	211
+MY	Sarikei	210
+MY	Durian Tunggal	205
+MY	Mentakab	205
+MY	Rompin	205
+MY	Pontian Besar	202
+MY	Bentung	201
+MY	Nibong Tebal	200
+MY	Raub	200
+MY	Bangsar	200
+MY	Bukit Gambir	200
+MY	Lumut	199
+MY	Kuala Kangsar	198
+MY	Sipitang	198
+MY	Kampung Setia	197
+MY	Klebang Besar	197
+MZ	Maputo	1120
+MZ	Matola	1095
+MZ	Nampula	878
+MZ	Beira	829
+MZ	Chimoio	650
+MZ	Tete	597
+MZ	Quelimane	591
+MZ	Lichinga	530
+MZ	Nacala	490
+MZ	Pemba	483
+MZ	Mocuba	443
+MZ	Gurúè	411
+MZ	Xai-Xai	393
+MZ	Maxixe	356
+MZ	Mandimba	345
+MZ	Ressano Garcia	332
+MZ	Angoche	323
+MZ	Inhambane	309
+MZ	Cuamba	303
+MZ	Montepuez	297
+MZ	Dondo	287
+MZ	Chibuto	271
+MZ	Manhiça	255
+MZ	Chokwé	252
+MZ	Mozambique	236
+MZ	Nametil	229
+MZ	Monapo	224
+MZ	Alto Molocue	221
+MZ	Marromeu	214
+MZ	Moatize	213
+MZ	Vilankulo	208
+MZ	Manica	205
+MZ	Gondola	198
+MZ	Chiúre	195
+MZ	Namialo	193
+MZ	Milange	187
+MZ	Mutuáli	181
+MZ	Macia	180
+MZ	Songo	176
+MZ	Ribáuè	174
+MZ	Nhamatanda	173
+MZ	Micolene	172
+MZ	Mocímboa	167
+MZ	Boane	165
+MZ	Mueda	165
+MZ	Namapa-erati	162
+MZ	Catandica	161
+MZ	Massinga	156
+MZ	Mossuril	155
+MZ	Morrumbala	155
+MZ	Xilembene	154
+MZ	Malema	153
+MZ	Macomia	152
+MZ	Namacurra	150
+MZ	Gorongosa	148
+MZ	Caia	146
+MZ	Iapala	142
+MZ	Murrupula	140
+MZ	Maganja	134
+MZ	Chinde	133
+MZ	Pebane	131
+MZ	Búzi	128
+MZ	Machipanda	126
+MZ	Messica	126
+MZ	Ulongué	126
+NA	Windhoek	621
+NA	Rundu	274
+NA	Walvis Bay	271
+NA	Swakopmund	230
+NA	Oshakati	208
+NA	Rehoboth	185
+NA	Katima Mulilo	183
+NA	Otjiwarongo	183
+NA	Ondangwa	164
+NA	Okahandja	164
+NA	Grootfontein	155
+NA	Ongwediva	155
+NA	Keetmanshoop	152
+NA	Helao Nafidi	152
+NA	Tsumeb	151
+NA	Gobabis	150
+NA	Katutura	146
+NA	Ndiyona	144
+NA	Lüderitz	123
+NC	Nouméa	305
+NC	Mont-Dore	157
+NC	Dumbéa	139
+NE	Niamey	1151
+NE	Maradi	601
+NE	Zinder	565
+NE	Tahoua	399
+NE	Agadez	387
+NE	Arlit	326
+NE	Alaghsas	298
+NE	Dosso	282
+NE	Gaya	248
+NE	Tessaoua	242
+NE	Diffa	233
+NE	Dogondoutchi	224
+NE	Méhana	201
+NE	Dakoro	199
+NE	Téra	199
+NE	Mirriah	196
+NE	Madaoua	195
+NE	Matamey	193
+NE	Magaria	187
+NE	Tibiri	186
+NE	Nguigmi	179
+NE	Youri Kourtéré	178
+NE	Tillabéri	176
+NE	Illéla	174
+NE	Abalak	172
+NE	Tanout	166
+NE	Ayorou	162
+NE	Gouré	157
+NE	Guidan Roumdji	154
+NE	Aguié	153
+NE	Mayahi	149
+NE	Baléyara	147
+NE	Kollo	141
+NE	Gazaoua	141
+NE	Birnin Gaouré	140
+NE	Say	135
+NE	Maïné Soroa	133
+NE	Filingué	129
+NE	Madarounfa	129
+NE	Torodi	126
+NG	Lagos	3923
+NG	Kano	2216
+NG	Ibadan	1910
+NG	Abuja	1640
+NG	Port Harcourt	1456
+NG	Kaduna	1360
+NG	Benin City	1335
+NG	Onitsha	1246
+NG	Aba	1077
+NG	Maiduguri	1054
+NG	Ilorin	1039
+NG	Jos	1020
+NG	Sokoto	1020
+NG	Zaria	990
+NG	Enugu	975
+NG	Warri	954
+NG	Oyo	858
+NG	Abeokuta	857
+NG	Akure	854
+NG	Bauchi	833
+NG	Katsina	819
+NG	Osogbo	803
+NG	Gombe	748
+NG	Ile-Ife	748
+NG	Ajegunle	742
+NG	Owerri	738
+NG	Calabar	735
+NG	Ebute Ikorodu	732
+NG	Okene	692
+NG	Ikare	682
+NG	Yola	678
+NG	Uyo	661
+NG	Ado-Ekiti	660
+NG	Ogbomoso	658
+NG	Minna	652
+NG	Lekki	633
+NG	Bida	632
+NG	Makurdi	624
+NG	Ondo	612
+NG	Umuahia	608
+NG	Iseyin	604
+NG	Gboko	604
+NG	Yenagoa	604
+NG	Ijebu Ode	600
+NG	Obalende	585
+NG	Ilesa	570
+NG	Ikeja	560
+NG	Akowonjo	556
+NG	Alimosho	555
+NG	Sapele	552
+NG	Efon-Alaaye	529
+NG	Owo	526
+NG	Ikot Ekpene	505
+NG	Iwo	500
+NG	Jimeta	498
+NG	Atani	480
+NG	Aliayabiagba	477
+NG	Gusau	476
+NG	Mubi	475
+NG	Ikire	471
+NG	Shagamu	463
+NG	Ugep	448
+NG	Chakwama	447
+NG	Mushin	446
+NG	Nnewi	440
+NG	Surulere	438
+NG	Ise-Ekiti	436
+NG	Ila Orangun	423
+NG	Saki	423
+NG	Oshodi	413
+NG	Awka	410
+NG	Ijero-Ekiti	409
+NG	Inisa	405
+NG	Suleja	403
+NG	Ede	400
+NG	Kisi	394
+NG	Shomolu	393
+NG	Irewe	373
+NG	Gbongan	373
+NG	Ejigbo	372
+NG	Funtua	370
+NG	Igboho	370
+NG	Buguma	368
+NG	Ikirun	366
+NG	Abakaliki	366
+NG	Okrika	365
+NG	Amaigbo	357
+NG	Lafia	357
+NG	Gashua	355
+NG	Modakeke	346
+NG	Bama	344
+NG	Ilobu	344
+NG	Jalingo	343
+NG	Okigwe	340
+NG	Offa	337
+NG	Esuk Oron	335
+NG	Nsukka	333
+NG	Nguru	333
+NG	Hadejia	333
+NG	Ijebu-Igbo	331
+NG	Uromi	330
+NG	Birnin Kebbi	329
+NG	Pindiga	326
+NG	Azare	325
+NG	Nkpor	322
+NG	Ikere-Ekiti	321
+NG	Lafiagi	321
+NG	Kontagora	314
+NG	Kuje	312
+NG	Biu	308
+NG	Olupona	308
+NG	Lere	305
+NG	Wukari	305
+NG	Igbo-Ora	304
+NG	Emure-Ekiti	301
+NG	Isieke	300
+NG	Ifo	297
+NG	Igede-Ekiti	295
+NG	Effium	295
+NG	Idanre	294
+NG	Potiskum	293
+NG	Keffi	293
+NG	Makoko	293
+NG	Epe	291
+NG	Gamboru	291
+NG	Ogaminana	290
+NG	Ihiala	289
+NG	Ipoti	287
+NG	Lalupon	285
+NG	Ughelli	283
+NG	Bende	282
+NG	Oke Mesi	282
+NG	Kafanchan	282
+NG	Ikom	281
+NG	Agulu	281
+NG	Daura	280
+NG	Numan	279
+NG	Kagoro	278
+NG	Ode	275
+NG	Igbo-Ukwu	274
+NG	Aramoko-Ekiti	273
+NG	Igbara-Odo	272
+NG	Ozubulu	272
+NG	Aku	272
+NG	Oyan	271
+NG	Jega	271
+NG	Asaba	271
+NG	Ohafia-Ifigh	271
+NG	Afikpo	268
+NG	Apomu	268
+NI	Managua	986
+NI	León	380
+NI	Masaya	361
+NI	Chinandega	356
+NI	Matagalpa	330
+NI	Estelí	311
+NI	Granada	299
+NI	Mateare	247
+NI	Jinotega	235
+NI	El Viejo	231
+NI	Nueva Guinea	230
+NI	Ciudad Sandino	224
+NI	Juigalpa	224
+NI	Tipitapa	224
+NI	Bluefields	211
+NI	Diriamba	187
+NI	Ocotal	184
+NI	Puerto Cabezas	183
+NI	Chichigalpa	182
+NI	Rivas	173
+NI	Jinotepe	172
+NI	Boaco	170
+NI	Nagarote	162
+NI	Jalapa	155
+NI	San Marcos	153
+NI	Masatepe	146
+NI	Nandaime	144
+NI	Rama	143
+NI	Somoto	143
+NI	Corinto	139
+NI	Río Blanco	130
+NI	Camoapa	129
+NI	El Crucero	128
+NI	Siuna	127
+NI	Somotillo	124
+NL	Rotterdam	932
+NL	Amsterdam	861
+NL	The Hague	689
+NL	Utrecht	614
+NL	Groningen	495
+NL	Eindhoven	485
+NL	Tilburg	471
+NL	Breda	429
+NL	Nijmegen	421
+NL	Almere Stad	420
+NL	Haarlem	403
+NL	Arnhem	403
+NL	Enschede	392
+NL	Zaanstad	374
+NL	Amersfoort	374
+NL	Apeldoorn	370
+NL	Hoofddorp	364
+NL	Zwolle	360
+NL	Leeuwarden	353
+NL	Maastricht	350
+NL	Leiden	346
+NL	Dordrecht	345
+NL	Zoetermeer	340
+NL	Venlo	319
+NL	Deventer	312
+NL	Delft	308
+NL	Alkmaar	308
+NL	Heerlen	305
+NL	Hilversum	289
+NL	Hengelo	287
+NL	Purmerend	283
+NL	Lelystad	283
+NL	Amstelveen	282
+NL	Roosendaal	279
+NL	Oss	276
+NL	Schiedam	275
+NL	Spijkenisse	274
+NL	Helmond	273
+NL	Vlaardingen	272
+NL	Almelo	270
+NL	Gouda	268
+NL	Zaandam	268
+NL	Hoorn	262
+NL	Assen	262
+NL	Velsen-Zuid	260
+NL	Ede	260
+NL	Nieuwegein	248
+NL	Veenendaal	248
+NL	Zeist	247
+NL	Den Helder	244
+NL	Hardenberg	241
+NL	Emmen	239
+NL	Oosterhout	230
+NL	Doetinchem	223
+NL	Kerkrade	223
+NL	Kampen	221
+NL	Weert	221
+NL	Woerden	220
+NL	Sittard	220
+NL	Heerhugowaard	218
+NL	Rijswijk	217
+NL	Middelburg	216
+NL	Emmeloord	215
+NL	Zwijndrecht	214
+NL	Waalwijk	214
+NL	Vlissingen	213
+NL	Ridderkerk	213
+NL	Drachten	213
+NL	Soest	212
+NL	Roermond	212
+NL	Heerenveen	208
+NL	Medemblik	204
+NL	Huizen	203
+NL	Tiel	202
+NL	Harderwijk	201
+NL	Maarssen	199
+NL	Heemskerk	198
+NL	Venray	198
+NL	Hoogeveen	197
+NL	Barendrecht	197
+NL	Nijkerk	196
+NL	Voorburg	195
+NL	Beverwijk	194
+NL	Goes	192
+NL	Zutphen	190
+NL	Wageningen	188
+NL	Castricum	188
+NL	Barneveld	187
+NL	Hoogvliet	187
+NL	Gorinchem	186
+NL	Uden	186
+NL	IJsselstein	184
+NL	Epe	183
+NL	Sneek	181
+NL	Geleen	181
+NL	Maassluis	181
+NL	Wijchen	181
+NL	IJmuiden	179
+NL	Papendrecht	178
+NL	Nieuw-Vennep	177
+NL	Oldenzaal	177
+NL	Bussum	177
+NL	Valkenswaard	176
+NL	Meppel	175
+NL	Ypenburg	173
+NL	Bergen	172
+NL	Winterswijk	172
+NL	Boxtel	172
+NL	Brunssum	171
+NL	Leusden	171
+NL	Best	171
+NL	Delfzijl	169
+NL	Veendam	168
+NL	Dronten	168
+NL	Terneuzen	167
+NL	Geldrop	167
+NL	Rijssen	167
+NL	Uithoorn	164
+NL	Culemborg	164
+NL	Dalfsen	163
+NL	Zaltbommel	162
+NL	Zevenaar	161
+NL	Oisterwijk	161
+NL	Leiderdorp	161
+NL	Geldermalsen	160
+NL	Heemstede	160
+NL	Beuningen	160
+NL	Duiven	160
+NL	Dongen	160
+NL	Wassenaar	159
+NL	Veghel	159
+NL	Wierden	159
+NL	Waddinxveen	159
+NL	Ommoord	159
+NL	Vught	158
+NL	Hoensbroek	158
+NL	Nijverdal	158
+NL	Baarn	157
+NL	Diemen	156
+NL	Assendelft	156
+NL	Heiloo	155
+NL	Haaksbergen	155
+NL	Borne	155
+NL	Sliedrecht	154
+NL	Steenbergen	154
+NL	Oud-Beijerland	154
+NL	Bilthoven	152
+NL	Schijndel	152
+NL	Nuenen	152
+NL	Putten	152
+NO	Oslo	1040
+NO	Bergen	542
+NO	Trondheim	465
+NO	Stavanger	386
+NO	Kristiansand	342
+NO	Drammen	324
+NO	Lillestrøm	299
+NO	Sandnes	292
+NO	Fredrikstad	289
+NO	Sandefjord	254
+NO	Asker	249
+NO	Sarpsborg	243
+NO	Tønsberg	235
+NO	Ålesund	229
+NO	Skien	225
+NO	Moss	223
+NO	Tromsø	205
+NO	Haugesund	201
+NO	Nesttun	189
+NO	Porsgrunn	185
+NO	Bodø	185
+NO	Arendal	176
+NO	Hamar	172
+NO	Lillehammer	170
+NO	Horten	165
+NO	Ytrebygda	155
+NO	Grimstad	155
+NO	Kristiansund	155
+NO	Larvik	152
+NO	Molde	150
+NO	Halden	148
+NO	Harstad	145
+NO	Levanger	142
+NO	Time	141
+NO	Tromsdalen	135
+NO	Kongsberg	133
+NO	Gjøvik	133
+NO	Alta	123
+NP	Kathmandu	1201
+NP	Pokhara	775
+NP	Bharatpur	608
+NP	Pātan	547
+NP	Birgañj	518
+NP	Biratnagar	495
+NP	Hetauda	443
+NP	Janakpur	442
+NP	Butwāl	442
+NP	Dharān	416
+NP	Nepalgunj	408
+NP	Birendranagar	394
+NP	Lahān	321
+NP	Bhimdatta	297
+NP	Triyuga	267
+NP	Inaruwa	265
+NP	Rājbirāj	264
+NP	Banepā	260
+NP	Gulariyā	230
+NP	Chautārā	227
+NP	Panauti	216
+NP	Ṭikāpur	212
+NP	Dipayal	184
+NP	Gaur	165
+NP	Siraha	157
+NP	Tānsen	154
+NP	Jaleshwar	154
+NP	Bāgluṅ	153
+NP	Dhankutā	149
+NP	Wāliṅ	148
+NP	Dailekh	145
+NP	Malaṅgawā	142
+NP	Bhadrapur	140
+NP	Dārchulā	135
+NP	Ilām	132
+NP	Dhulikhel	128
+NZ	Auckland	1237
+NZ	Christchurch	642
+NZ	Wellington	618
+NZ	Manukau City	602
+NZ	North Shore	509
+NZ	Hamilton	436
+NZ	Tauranga	394
+NZ	Dunedin	363
+NZ	Lower Hutt	337
+NZ	New Plymouth	300
+NZ	Hastings	299
+NZ	Napier	258
+NZ	Rotorua	257
+NZ	Porirua	249
+NZ	Invercargill	240
+NZ	Papatoetoe	234
+NZ	Nelson	233
+NZ	Whangarei	226
+NZ	Whanganui	221
+NZ	Upper Hutt	218
+NZ	Manurewa	201
+NZ	Gisborne	196
+NZ	Papakura	189
+NZ	Rolleston	182
+NZ	Blenheim	174
+NZ	Paraparaumu	173
+NZ	Timaru	171
+NZ	Masterton	169
+NZ	Mangere East	169
+NZ	Remuera	166
+NZ	Avondale	164
+NZ	Taupo	163
+NZ	Otara	156
+NZ	New Lynn	155
+NZ	Mangere	154
+NZ	Massey	149
+NZ	Massey East	149
+NZ	Pukekohe East	146
+NZ	Ashburton	146
+NZ	Wainuiomata	142
+NZ	Epsom	142
+NZ	Stoke	141
+NZ	Levin	141
+NZ	Richmond	140
+NZ	Rangiora	138
+NZ	Henderson	137
+NZ	Whakatane	136
+NZ	Otahuhu	133
+NZ	Lincoln	131
+NZ	Takanini	131
+NZ	Mount Eden	125
+NZ	Titirangi	124
+NZ	Karori	124
+NZ	Hamilton East	124
+NZ	Cambridge	123
+NZ	Homai	122
+OM	Muscat	893
+OM	Seeb	686
+OM	Bawshar	619
+OM	Şalālah	404
+OM	Şaḩam	374
+OM	Rustaq	346
+OM	Sohar	329
+OM	As Suwayq	327
+OM	Al Buraymī	271
+OM	Nizwá	268
+OM	Sur	267
+OM	Qurayyāt	251
+OM	Al Khābūrah	224
+OM	Shināş	219
+OM	Izkī	190
+OM	Liwá	162
+OM	Bidbid	146
+OM	Badīyah	136
+OM	Khasab	134
+OM	Adam	131
+OM	Yanqul	129
+PA	Panamá	639
+PA	San Miguelito	567
+PA	Juan Díaz	317
+PA	David	286
+PA	Arraiján	277
+PA	Colón	277
+PA	Las Cumbres	263
+PA	La Chorrera	247
+PA	Pedregal	227
+PA	Tocumen	225
+PA	Parque Lefevre	192
+PA	Chilibre	183
+PA	Cativá	172
+PA	Río Abajo	163
+PA	Nuevo Belén	155
+PA	Ancón	144
+PA	Alcalde Díaz	142
+PA	El Chorrillo	135
+PA	Changuinola	134
+PA	La Cabima	134
+PA	La Concepción	133
+PA	Veracruz	131
+PA	Curundú	128
+PA	Penonomé	127
+PA	Sabanitas	125
+PE	Lima	2782
+PE	Callao	1140
+PE	Arequipa	1004
+PE	Trujillo	959
+PE	Chiclayo	743
+PE	Piura	696
+PE	Huancayo	675
+PE	Cusco	655
+PE	Iquitos	614
+PE	Pucallpa	571
+PE	Chimbote	563
+PE	Tacna	535
+PE	Ica	531
+PE	Juliaca	496
+PE	Cajamarca	449
+PE	Huánuco	443
+PE	Miraflores	433
+PE	Sullana	401
+PE	Chincha Alta	391
+PE	Ayacucho	374
+PE	San Martin	361
+PE	Puno	359
+PE	Huaraz	345
+PE	Talara	315
+PE	Tumbes	311
+PE	Chosica	298
+PE	Breña	286
+PE	San Juan	280
+PE	Chilca	271
+PE	Selva Alegre	270
+PE	Abancay	269
+PE	Moquegua	264
+PE	Chulucanas	262
+PE	San Isidro	261
+PE	San Fernando	260
+PE	Jesus Maria	257
+PE	Santiago	253
+PE	Huaral	249
+PE	Pisco	249
+PE	Wanchaq	243
+PE	Belen	240
+PE	Catacaos	239
+PE	Paita	237
+PE	Huacho	234
+PE	Ilo	231
+PE	Tingo María	231
+PE	Jaén	229
+PE	Tarma	227
+PE	Moyobamba	224
+PE	Huancavelica	223
+PE	Centenario	218
+PE	Cono Norte	218
+PE	Barranca	215
+PE	Jacobo Hunter	215
+PE	Lambayeque	209
+PE	Picsi	209
+PE	Chepén	205
+PE	Yurimaguas	205
+PE	Saña	198
+PE	Tambopata	197
+PE	Juanjuí	194
+PE	Barranco	194
+PE	La Unión	187
+PE	Ferreñafe	185
+PE	Sicuani	183
+PE	La Oroya	183
+PE	Chocope	180
+PE	Imperial	180
+PE	Nuevo Imperial	180
+PE	Chachapoyas	179
+PE	Tambo Grande	173
+PE	La Rinconada	172
+PE	Pacasmayo	171
+PE	Tocache	170
+PE	Mollendo	170
+PE	Chaupimarca	169
+PE	Paramonga	166
+PE	La Peca	164
+PE	Chancay	164
+PE	Hualmay	163
+PE	Monsefú	160
+PE	Marcavelica	160
+PE	Querecotillo	159
+PE	Guadalupe	159
+PE	Santa Ana	159
+PE	Rioja	158
+PE	La Banda	158
+PE	Laredo	157
+PE	Yanacancha	155
+PE	Yauri	154
+PE	Nazca	153
+PE	Sechura	152
+PE	Moche	150
+PE	Huamachuco	148
+PE	Paiján	145
+PE	Jauja	145
+PE	Virú	144
+PE	Huaura	144
+PE	Bagua Grande	143
+PE	El Pedregal	142
+PE	Ayaviri	139
+PE	Huanta	136
+PE	Aguaytía	135
+PE	Santa Rosa	134
+PE	Uchiza	133
+PE	La Breita	133
+PE	Andahuaylas	132
+PE	Mala	131
+PE	Zarumilla	130
+PE	Camaná	128
+PE	Huarmey	127
+PE	Yunguyo	127
+PE	Chongoyape	127
+PE	Ilave	127
+PE	San Clemente	126
+PE	San Antonio	125
+PE	Pimentel	125
+PE	Satipo	125
+PE	Junín	124
+PE	Pátapo	124
+PE	Bellavista	123
+PE	Coishco	123
+PF	Faaa	173
+PF	Papeete	162
+PF	Punaauia	160
+PG	Port Moresby	533
+PG	Lae	276
+PG	Arawa	201
+PG	Mount Hagen	183
+PG	Popondetta	168
+PG	Madang	166
+PG	Kokopo	162
+PG	Mendi	162
+PG	Kimbe	137
+PG	Goroka	136
+PG	Wewak	135
+PG	Bulolo	127
+PG	Daru	123
+PH	Quezon City	1756
+PH	Davao	1360
+PH	Caloocan	1309
+PH	Manila	1265
+PH	Taguig	1144
+PH	Budta	1129
+PH	Malingao	1059
+PH	Zamboanga	1009
+PH	Cebu City	983
+PH	Antipolo	956
+PH	Pasig City	924
+PH	Valenzuela	852
+PH	General Santos	850
+PH	Paranaque City	839
+PH	Las Piñas	785
+PH	Calamba	758
+PH	Makati City	714
+PH	Lapu-Lapu City	706
+PH	Angeles City	695
+PH	Imus	694
+PH	Iloilo	688
+PH	Marikina City	687
+PH	Bacolod City	674
+PH	Mansilingan	674
+PH	Dasmariñas	665
+PH	Mandaluyong	652
+PH	Pasay	645
+PH	Tarlac City	634
+PH	Cotabato	619
+PH	Malabon	605
+PH	Bacoor	597
+PH	San Pedro	591
+PH	Iligan	585
+PH	Mandaue City	576
+PH	Iligan City	559
+PH	Butuan	557
+PH	Cabuyao	556
+PH	San Pablo	548
+PH	Biñan	548
+PH	Santol	547
+PH	Cainta	532
+PH	Baguio	522
+PH	Malolos	519
+PH	Mantampay	515
+PH	Bagong Silang	512
+PH	Marawi City	510
+PH	Tacloban	509
+PH	San Fernando	501
+PH	Libertad	500
+PH	Navotas	499
+PH	Ormoc	488
+PH	Batangas	487
+PH	Taytay	481
+PH	Lucena	478
+PH	Meycauayan	478
+PH	NIA Valencia	473
+PH	Olongapo	470
+PH	Binangonan	468
+PH	Santa Rosa	465
+PH	Commonwealth	464
+PH	Lipa City	461
+PH	Panabo	460
+PH	Kabankalan	459
+PH	Toledo	455
+PH	Pagadian	454
+PH	Koronadal	449
+PH	Bago City	439
+PH	Panalanoy	435
+PH	Mabalacat City	434
+PH	Sorsogon	433
+PH	Roxas City	430
+PH	Legaspi	424
+PH	Concepcion	423
+PH	Naga	418
+PH	Dagupan	414
+PH	Tuguegarao	409
+PH	Ilagan	405
+PH	Pandi	403
+PH	Capas	403
+PH	Mariveles	395
+PH	Guyong	394
+PH	Urdaneta	382
+PH	San Jose	379
+PH	La Trinidad	378
+PH	Norzagaray	375
+PH	Gingoog	373
+PH	Candelaria	371
+PH	Baliuag	368
+PH	Angono	367
+PH	Rodriguez	367
+PH	San Mateo	367
+PH	San Juan	366
+PH	Talisay	365
+PH	Muricay	363
+PH	Bulaon	363
+PH	Gapan	360
+PH	Bayambang	360
+PH	Cadiz	359
+PH	Rosario	358
+PH	Bayawan	356
+PH	Santa Cruz	356
+PH	Sultan Kudarat	354
+PH	Hagonoy	351
+PH	Tabuk	350
+PH	Calumpit	350
+PH	Apalit	348
+PH	Plaridel	348
+PH	Silang	346
+PH	Malita	344
+PH	Guiguinto	344
+PH	Manolo Fortich	344
+PH	Midsayap	343
+PH	Himamaylan	342
+PH	Los Baños	342
+PH	Tacurong	342
+PH	Dinaig	342
+PH	Digos	341
+PH	Cavite City	340
+PH	Tayabas	340
+PH	Iriga City	340
+PH	Quezon	338
+PH	Dumaguete	337
+PH	Carmona	335
+PH	Laoag	335
+PH	Pulilan	334
+PH	Bayugan	332
+PH	Maramag	331
+PH	Santiago	329
+PH	Catbalogan	328
+PH	Paniqui	326
+PH	Mati	325
+PH	Tanza	325
+PH	Isulan	319
+PH	Jolo	318
+PH	Calasiao	317
+PH	Bislig	316
+PH	Bocaue	314
+PH	Catarman	313
+PH	Escalante	312
+PH	Monkayo	310
+PH	General Trias	310
+PH	Daanbantayan	308
+PH	Dipolog	306
+PH	Ozamiz City	305
+PH	Banga	303
+PH	Surallah	302
+PH	Sablayan	302
+PH	Prosperidad	300
+PH	Alabel	300
+PH	Calauan	299
+PK	Lahore	3606
+PK	Karachi	3409
+PK	Peshawar	2181
+PK	Faisalabad	1949
+PK	Rawalpindi	1832
+PK	Gujranwala	1585
+PK	Multan	1473
+PK	Hyderabad	1386
+PK	Quetta	1251
+PK	Bannu	1165
+PK	Sargodha	988
+PK	Sialkot	955
+PK	Bahawalpur	951
+PK	Muzaffarābād	851
+PK	Battagram	837
+PK	Islamabad	776
+PK	Shekhupura	769
+PK	Gujrat	758
+PK	Sukkur	751
+PK	Sahiwal	734
+PK	Okara	731
+PK	Kasur	715
+PK	Tando Allahyar	650
+PK	Wah Cantt	633
+PK	Larkana	603
+PK	Nawabshah	603
+PK	Jhang Sadr	584
+PK	Hafizabad	564
+PK	Chiniot	564
+PK	Mardan	548
+PK	Mingora	529
+PK	Abbottabad	525
+PK	Mirpur Khas	518
+PK	Skardu	510
+PK	Bahawalnagar	492
+PK	Muzaffargarh	485
+PK	Jacobabad	468
+PK	Gilgit	466
+PK	Shikarpur	453
+PK	Dadu	448
+PK	Shahkot	447
+PK	Kamoke	447
+PK	Garhi Khairo	440
+PK	Jhelum	436
+PK	Saddiqabad	436
+PK	Burewala	429
+PK	Muridke	405
+PK	Arif Wala	396
+PK	Kohat	389
+PK	Layyah	389
+PK	Tordher	387
+PK	Umarkot	380
+PK	Lodhran	380
+PK	Khanpur	377
+PK	Khuzdar	376
+PK	Manjhand	375
+PK	Gojra	374
+PK	Bhakkar	363
+PK	Narowal	362
+PK	Mianwali	360
+PK	Daska Kalan	356
+PK	Pakpattan	356
+PK	Tando Adam	354
+PK	Chishtian	350
+PK	Shahdad Kot	347
+PK	Charsadda	347
+PK	Ghotki	346
+PK	Jaranwala	346
+PK	Badin	343
+PK	Ahmadpur East	341
+PK	Phool Nagar	338
+PK	Vihari	336
+PK	Kamalia	335
+PK	Kot Addu	323
+PK	Khushāb	321
+PK	Wazirabad	320
+PK	Chakwal	318
+PK	Model Town	316
+PK	Swabi	312
+PK	Chaman	298
+PK	Kandhkot	297
+PK	Hasilpur	297
+PK	Nowshera Kalan	297
+PK	Arifwala	296
+PK	Attock City	292
+PK	Chichawatni	288
+PK	Kharian	285
+PK	Fatehjang	285
+PK	Alahabad	283
+PK	Kambar	278
+PK	Moro	277
+PK	Mian Channun	276
+PK	Turbat	275
+PK	Topi	274
+PK	Bhalwal	273
+PK	Dipalpur	273
+PK	Pano Aqil	270
+PK	Kotri	270
+PK	Harunabad	269
+PK	Gwadar	266
+PK	Pattoki	265
+PK	Rabwah	265
+PK	Kahror Pakka	264
+PK	Gujar Khan	263
+PK	Chuhar Kana	263
+PK	Shorkot	260
+PK	Shahdadpur	259
+PK	Minchinabad	259
+PK	Shabqadar	258
+PK	Mansehra	258
+PK	Shujaabad	257
+PK	Haveli Lakha	256
+PK	Lala Musa	255
+PK	Mailsi	254
+PK	Shakargarh	254
+PK	Sibi	253
+PK	Jampur	253
+PK	Sambrial	251
+PK	Sanghar	249
+PK	Kabirwala	247
+PK	Chunian	239
+PK	Chitral	239
+PK	Jahangira	239
+PK	Sangla Hill	239
+PK	Haripur	239
+PK	Nankana Sahib	237
+PK	Sharifabad	235
+PK	Pasrur	231
+PK	Pabbi	230
+PK	Qabula	229
+PK	Rajanpur	225
+PK	Rohri	225
+PK	Zhob	225
+PK	Matli	224
+PK	Jahanian	224
+PK	Buni	224
+PK	Rawalakot	224
+PK	Hadali	223
+PK	Mirpur Mathelo	222
+PK	Dullewala	221
+PK	Hala	219
+PK	Ratodero	219
+PK	Jatoi Shimali	217
+PK	Kotli	217
+PK	Jauharabad	216
+PK	Bat Khela	215
+PK	Kahna Nau	214
+PK	Mustafabad	214
+PK	Talagang	212
+PK	Taunsa	212
+PL	Warsaw	1305
+PL	Kraków	897
+PL	Wrocław	820
+PL	Łódź	804
+PL	Poznań	732
+PL	Gdańsk	698
+PL	Szczecin	629
+PL	Lublin	580
+PL	Bydgoszcz	574
+PL	Białystok	544
+PL	Katowice	536
+PL	Gdynia	507
+PL	Częstochowa	498
+PL	Sosnowiec	477
+PL	Radom	476
+PL	Mokotów	467
+PL	Gliwice	446
+PL	Rzeszów	445
+PL	Toruń	444
+PL	Kielce	439
+PL	Zabrze	438
+PL	Bytom	435
+PL	Praga Południe	424
+PL	Bielsko-Biala	420
+PL	Olsztyn	412
+PL	Ursynów	387
+PL	Ruda Śląska	382
+PL	Rybnik	378
+PL	Wola	375
+PL	Bielany	363
+PL	Tychy	361
+PL	Białołeka	359
+PL	Opole	357
+PL	Elbląg	357
+PL	Płock	357
+PL	Wałbrzych	357
+PL	Targówek	353
+PL	Bemowo	352
+PL	Włocławek	347
+PL	Zielona Góra	344
+PL	Tarnów	343
+PL	Chorzów	337
+PL	Kalisz	330
+PL	Koszalin	328
+PL	Legnica	326
+PL	Śródmieście	316
+PL	Słupsk	314
+PL	Jaworzno	311
+PL	Psie Pole	309
+PL	Praga Północ	305
+PL	Grudziądz	304
+PL	Nowy Sącz	290
+PL	Ochota	288
+PL	Konin	285
+PL	Inowrocław	279
+PL	Lubin	278
+PL	Jelenia Góra	278
+PL	Wawer	278
+PL	Siedlce	278
+PL	Piła	275
+PL	Mysłowice	269
+PL	Stargard	267
+PL	Pabianice	266
+PL	Gniezno	265
+PL	Fordon	265
+PL	Suwałki	263
+PL	Przemyśl	259
+PL	Stalowa Wola	258
+PL	Zamość	257
+PL	Głogów	256
+PL	Wrzeszcz	255
+PL	Leszno	252
+PL	Żory	251
+PL	Bełchatów	251
+PL	Łomża	249
+PL	Świdnica	246
+PL	Chełm	245
+PL	Tczew	245
+PL	Mielec	244
+PL	Racibórz	242
+PL	Będzin	241
+PL	Zgierz	241
+PL	Biała Podlaska	240
+PL	Ełk	236
+PL	Świętochłowice	236
+PL	Pruszków	235
+PL	Ostrołęka	232
+PL	Starachowice	232
+PL	Zawiercie	231
+PL	Żoliborz	226
+PL	Legionowo	225
+PL	Tarnobrzeg	225
+PL	Puławy	223
+PL	Skierniewice	221
+PL	Kutno	220
+PL	Krosno	219
+PL	Dębica	218
+PL	Ursus	217
+PL	Nysa	217
+PL	Wejherowo	216
+PL	Ciechanów	215
+PL	Rumia	212
+PL	Radomsko	211
+PL	Zduńska Wola	211
+PL	Sieradz	211
+PL	Kołobrzeg	211
+PL	Otwock	208
+PL	Bieńczyce	206
+PL	Żyrardów	203
+PL	Świnoujście	202
+PL	Bolesławiec	202
+PL	Nowa Sól	201
+PL	Świdnik	200
+PL	Chrzanów	200
+PL	Knurów	199
+PL	Sanok	199
+PL	Mikołów	197
+PL	Chojnice	197
+PL	Żary	197
+PL	Szczecinek	196
+PL	Sochaczew	196
+PL	Brzeg	196
+PL	Jasło	195
+PL	Olkusz	194
+PL	Kwidzyn	194
+PL	Oleśnica	192
+PL	Malbork	192
+PL	Wołomin	191
+PL	Piaseczno	190
+PL	Włochy	190
+PL	Kraśnik	189
+PL	Cieszyn	189
+PL	Jarosław	188
+PL	Lębork	188
+PL	Sopot	187
+PL	Police	185
+PL	Czeladź	185
+PL	Oświęcim	185
+PL	Dzierżoniów	185
+PL	Nowy Targ	184
+PL	Ostróda	183
+PL	Myszków	182
+PL	Zgorzelec	182
+PL	Oława	182
+PL	Iława	180
+PL	Żywiec	179
+PL	Ołbin	177
+PL	Łuków	175
+PL	Śrem	174
+PL	Kabaty	173
+PR	San Juan	647
+PR	Bayamón	451
+PR	Carolina	413
+PR	Ponce	371
+PR	Arecibo	296
+PR	Caguas	295
+PR	Guaynabo	285
+PR	Trujillo Alto	274
+PR	Mayagüez	270
+PR	Fajardo	179
+PR	Levittown	173
+PR	Vega Baja	171
+PR	Cataño	168
+PR	Barceloneta	149
+PR	Guayama	147
+PR	Humacao	143
+PR	Yauco	142
+PR	Cayey	136
+PR	Candelaria	133
+PR	Manatí	127
+PR	Aguadilla	127
+PS	East Jerusalem	654
+PS	Gaza	640
+PS	Khān Yūnis	416
+PS	Jabālyā	411
+PS	Hebron	401
+PS	Nablus	361
+PS	Rafaḩ	355
+PS	Bayt Lāhyā	239
+PS	Battir	238
+PS	Ţūlkarm	210
+PS	Ramallah	209
+PS	Qalqīlyah	208
+PS	Yaţţā	204
+PS	Al Bīrah	195
+PS	Bayt Ḩānūn	193
+PS	An Nuşayrāt	190
+PS	Old City	190
+PS	Al Burayj	187
+PS	Janīn	186
+PS	Banī Suhaylā	177
+PS	Bethlehem	170
+PS	Bayt Ḩanīnā	164
+PS	Surif City	159
+PS	Ḩalḩūl	145
+PS	Dūrā	144
+PS	Jericho	141
+PS	Al Qarārah	140
+PS	Qabāţīyah	138
+PS	Idhnā	137
+PS	Balāţah	131
+PS	Az Zuwāydah	129
+PS	Bayt Jālā	127
+PS	Al Yāmūn	127
+PS	Ţūbās	125
+PS	Shokat as-Sufi	122
+PT	Lisbon	720
+PT	Porto	503
+PT	Braga	440
+PT	Amadora	423
+PT	Coimbra	375
+PT	Leiria	359
+PT	Setúbal	344
+PT	Funchal	325
+PT	Viseu	322
+PT	Queluz	322
+PT	Cacém	307
+PT	Aveiro	284
+PT	Faro	265
+PT	Algueirão	257
+PT	Loures	257
+PT	Felgueiras	241
+PT	Odivelas	234
+PT	Évora	231
+PT	Amora	229
+PT	Corroios	229
+PT	Barreiro	226
+PT	Monsanto	224
+PT	Rio Tinto	224
+PT	Lumiar	215
+PT	Paranhos	214
+PT	Olival	207
+PT	Sesimbra	203
+PT	Guimarães	202
+PT	Guarda	200
+PT	Ermesinde	199
+PT	Santo Ovídio	196
+PT	Portimão	196
+PT	Damaia	194
+PT	Benfica	192
+PT	Cascais	191
+PT	Maia	191
+PT	Marvila	188
+PT	Bragança	188
+PT	Oeiras	187
+PT	Beja	186
+PT	Esposende	186
+PT	Almada	184
+PT	Olivais	184
+PT	Lagos	183
+PT	Castelo Branco	183
+PT	Alcabideche	183
+PT	Bairro Novo	181
+PT	Espinho	181
+PT	Alvalade	178
+PT	Arrentela	174
+PT	Montijo	173
+PT	Campanhã	172
+PT	Santarém	171
+PT	Olhão	171
+PT	Aldoar	171
+PT	Marinha Grande	170
+PT	Sequeira	169
+PT	Massamá	168
+PT	Matosinhos	168
+PT	Gondomar	166
+PT	Águas Santas	166
+PT	Alfornelos	165
+PT	São Martinho	163
+PT	Canidelo	163
+PT	Sintra	162
+PT	Santo António	161
+PT	Torres Vedras	156
+PT	Quarteira	156
+PT	Fânzeres	155
+PT	Estoril	154
+PT	Carnaxide	154
+PT	Pinhal Novo	153
+PT	Monte Estoril	153
+PT	Caniço	153
+PT	Sete Rios	153
+PT	Pontinha	152
+PT	Bomfim	152
+PT	Portalegre	150
+PT	Valadares	149
+PT	Lavradio	148
+PT	Bougado	147
+PT	Azambuja	146
+PT	Valongo	146
+PT	Vilar	146
+PT	Caparica	145
+PT	Areeiro	145
+PT	Arouca	145
+PT	Belas	145
+PT	Laranjeiro	145
+PT	Linda-a-Velha	145
+PT	Falagueira	144
+PT	Trofa	144
+PT	Baião	143
+PT	Carcavelos	143
+PT	Alcântara	142
+PT	Camarate	142
+PT	Ponta Delgada	142
+PT	Entroncamento	141
+PT	Paredes	141
+PT	Monção	140
+PT	Piedade	140
+PT	Custoias	139
+PT	Algés	139
+PT	Tomar	138
+PT	Barcelos	138
+PT	Pedroso	138
+PT	Azeitão	137
+PT	Ovar	136
+PT	Carnide	134
+PT	Loulé	134
+PT	Moita	133
+PT	Sacavém	133
+PT	Covilhã	133
+PT	Chaves	132
+PT	Ramada	132
+PT	Pombal	132
+PT	Quelfes	131
+PT	Ílhavo	131
+PT	Parede	131
+PT	Eiras	131
+PT	Alfragide	131
+PT	Vila Real	130
+PT	Palmela	130
+PT	Fafe	130
+PT	Belém	129
+PT	Feira	128
+PT	Vialonga	127
+PT	Buraca	127
+PT	Albufeira	126
+PT	Alcobaça	126
+PT	Vermoim	126
+PT	Peniche	125
+PT	Campo Grande	125
+PT	Alfena	123
+PT	Tavira	123
+PT	Torres Novas	122
+PY	Asunción	1217
+PY	San Lorenzo	477
+PY	Capiatá	446
+PY	Lambaré	355
+PY	Limpio	310
+PY	Nemby	308
+PY	Encarnación	274
+PY	Itauguá	255
+PY	Villa Elisa	253
+PY	Villa Hayes	239
+PY	Caacupé	238
+PY	San Antonio	236
+PY	Caaguazú	234
+PY	Coronel Oviedo	226
+PY	Concepción	219
+PY	Villarrica	203
+PY	Pilar	181
+PY	Yby Yaú	177
+PY	Caazapá	155
+PY	Filadelfia	141
+PY	Itá	136
+QA	Doha	587
+QA	Ar Rayyān	522
+QA	Lusail	446
+QA	Al Manşūrah	256
+QA	An Najmah	209
+QA	As Sadd	190
+QA	Farīj Kulayb	182
+QA	Al Wakrah	163
+QA	Al Ghānim	138
+QA	Al Khawr	138
+QA	Umm Lakhbā	130
+RE	Saint-Denis	393
+RE	Saint-Paul	324
+RE	Saint-Pierre	290
+RE	Le Tampon	286
+RE	Saint-André	239
+RE	Saint-Louis	232
+RE	Saint-Joseph	197
+RE	Saint-Benoît	192
+RE	La Possession	188
+RE	Saint-Leu	187
+RE	Sainte-Marie	185
+RE	Le Port	183
+RE	Sainte-Suzanne	156
+RO	Bucharest	1370
+RO	Sector 3	621
+RO	Iaşi	616
+RO	Sector 6	606
+RO	Constanţa	564
+RO	Sector 2	539
+RO	Sector 4	536
+RO	Cluj-Napoca	535
+RO	Sector 5	521
+RO	Braşov	503
+RO	Timişoara	501
+RO	Craiova	484
+RO	Sector 1	475
+RO	Galaţi	467
+RO	Târgu Mureş	461
+RO	Oradea	428
+RO	Ploieşti	425
+RO	Arad	411
+RO	Brăila	393
+RO	Piteşti	376
+RO	Bacău	369
+RO	Sibiu	366
+RO	Satu Mare	335
+RO	Baia Mare	330
+RO	Buzău	322
+RO	Piatra Neamţ	320
+RO	Râmnicu Vâlcea	305
+RO	Botoşani	300
+RO	Suceava	290
+RO	Reşiţa	285
+RO	Bistriţa	281
+RO	Târgu Jiu	271
+RO	Hunedoara	263
+RO	Roman	260
+RO	Bârlad	260
+RO	Deva	260
+RO	Târgovişte	259
+RO	Focșani	258
+RO	Tulcea	256
+RO	Alba Iulia	253
+RO	Slatina	252
+RO	Vaslui	251
+RO	Giurgiu	234
+RO	Mediaş	230
+RO	Zalău	229
+RO	Paşcani	212
+RO	Petroşani	210
+RO	Turda	208
+RO	Medgidia	208
+RO	Lugoj	208
+RO	Câmpina	204
+RO	Slobozia	204
+RO	Tecuci	203
+RO	Alexandria	201
+RO	Mangalia	199
+RO	Râmnicu Sărat	196
+RO	Dej	195
+RO	Reghin-Sat	188
+RO	Sighișoara	186
+RO	Miercurea-Ciuc	186
+RO	Caracal	184
+RO	Năvodari	182
+RO	Feteşti	181
+RO	Dorohoi	175
+RO	Făgăraș	175
+RO	Lupeni	175
+RO	Voluntari	174
+RO	Săcele	173
+RO	Fălticeni	172
+RO	Huşi	171
+RO	Mioveni	170
+RO	Turnu Măgurele	170
+RO	Târnăveni	169
+RO	Aiud	168
+RO	Caransebeş	166
+RO	Sebeş	165
+RO	Borşa	164
+RO	Câmpia Turzii	163
+RO	Petrila	159
+RO	Zărnești	158
+RO	Cugir	157
+RO	Moineşti	155
+RO	Rădăuți	154
+RO	Fetești-Gară	154
+RO	Gherla	154
+RO	Comăneşti	154
+RO	Olteniţa	150
+RO	Motru	149
+RO	Carei	144
+RO	Orăştie	144
+RO	Buftea	144
+RO	Drăgăşani	144
+RO	Balş	144
+RO	Moreni	144
+RO	Codlea	143
+RO	Târgu Neamţ	143
+RO	Blaj	143
+RO	Târgu Secuiesc	142
+RO	Corabia	142
+RO	Băicoi	141
+RO	Gheorgheni	141
+RO	Vulcan	141
+RO	Băileşti	140
+RO	Filiaşi	138
+RO	Calafat	137
+RO	Cernavodă	136
+RO	Buhuşi	136
+RO	Breaza	134
+RO	Salonta	133
+RO	Luduş	131
+RO	Urziceni	129
+RO	Baia Sprie	129
+RO	Bocşa	128
+RO	Pantelimon	127
+RO	Vatra Dornei	127
+RO	Brad	126
+RO	Gura Humorului	125
+RO	Mizil	125
+RO	Ocna Mureş	124
+RO	Râşnov	124
+RO	Zimnicea	123
+RO	Adjud	123
+RO	Cisnădie	123
+RO	Găeşti	123
+RO	Sânpetru	122
+RS	Belgrade	1129
+RS	Niš	500
+RS	Novi Sad	464
+RS	Zemun	394
+RS	Kragujevac	384
+RS	Čačak	342
+RS	Subotica	316
+RS	Leskovac	308
+RS	Novi Pazar	293
+RS	Kraljevo	288
+RS	Zrenjanin	282
+RS	Pančevo	277
+RS	Kruševac	274
+RS	Užice	252
+RS	Smederevo	249
+RS	Valjevo	247
+RS	Vranje	237
+RS	Šabac	235
+RS	Zaječar	223
+RS	Trstenik	221
+RS	Sombor	220
+RS	Kikinda	205
+RS	Požarevac	204
+RS	Pirot	202
+RS	Bor	198
+RS	Vršac	191
+RS	Jagodina	189
+RS	Ruma	180
+RS	Bačka Palanka	172
+RS	Inđija	169
+RS	Prokuplje	166
+RS	Vrbas	161
+RS	Bečej	161
+RS	Knjazevac	158
+RS	Aranđelovac	156
+RS	Lazarevac	153
+RS	Sremčica	152
+RS	Ćuprija	143
+RS	Senta	142
+RS	Loznica	140
+RS	Apatin	135
+RS	Futog	134
+RS	Negotin	133
+RS	Obrenovac	130
+RS	Stara Pazova	127
+RS	Bačka Topola	127
+RS	Nova Pazova	124
+RU	Moscow	3222
+RU	Novosibirsk	1270
+RU	Yekaterinburg	1223
+RU	Kazan	1115
+RU	Chelyabinsk	1097
+RU	Omsk	1083
+RU	Samara	1079
+RU	Rostov-on-Don	1063
+RU	Ufa	1059
+RU	Krasnoyarsk	1044
+RU	Voronezh	1023
+RU	Volgograd	1007
+RU	Perm	991
+RU	Krasnodar	948
+RU	Saratov	919
+RU	Tyumen	877
+RU	Tolyatti	838
+RU	Izhevsk	805
+RU	Barnaul	795
+RU	Ulyanovsk	792
+RU	Irkutsk	790
+RU	Khabarovsk	786
+RU	Yaroslavl	780
+RU	Vladivostok	778
+RU	Makhachkala	772
+RU	Tomsk	758
+RU	Orenburg	752
+RU	Kemerovo	748
+RU	Novokuznetsk	735
+RU	Astrakhan	731
+RU	Penza	724
+RU	Lipetsk	714
+RU	Kirov	712
+RU	Kalininskiy	710
+RU	Cheboksary	702
+RU	Tula	695
+RU	Kaliningrad	689
+RU	Kursk	670
+RU	Stavropol	659
+RU	Bryansk	654
+RU	Tver	648
+RU	Magnitogorsk	643
+RU	Ivanovo	637
+RU	Nizhny Tagil	617
+RU	Ulan-Ude	600
+RU	Vladimir	598
+RU	Chita	591
+RU	Belgorod	588
+RU	Kaluga	584
+RU	Smolensk	574
+RU	Sochi	572
+RU	Volzhsky	569
+RU	Saransk	565
+RU	Cherepovets	562
+RU	Vologda	559
+RU	Kurgan	556
+RU	Vladikavkaz	553
+RU	Orël	551
+RU	Surgut	548
+RU	Grozny	545
+RU	Murmansk	543
+RU	Tambov	542
+RU	Petrozavodsk	528
+RU	Taganrog	528
+RU	Kostroma	527
+RU	Yoshkar-Ola	518
+RU	Sterlitamak	517
+RU	Bratsk	507
+RU	Orsk	497
+RU	Syktyvkar	495
+RU	Nizhnevartovsk	495
+RU	Angarsk	493
+RU	Novorossiysk	492
+RU	Khimki	490
+RU	Nalchik	489
+RU	Yakutsk	485
+RU	Nizhnekamsk	484
+RU	Dzerzhinsk	483
+RU	Staryy Oskol	476
+RU	Shakhty	470
+RU	Rybinsk	466
+RU	Zelenograd	464
+RU	Biysk	464
+RU	Centralniy	463
+RU	Pskov	459
+RU	Severnyy	447
+RU	Balakovo	447
+RU	Armavir	447
+RU	Engels	443
+RU	Severodvinsk	441
+RU	Zlatoust	437
+RU	Syzran	435
+RU	Abakan	429
+RU	Yasenevo	424
+RU	Podolsk	424
+RU	Lyublino	415
+RU	Berezniki	410
+RU	Volgodonsk	410
+RU	Miass	409
+RU	Novocherkassk	409
+RU	Nazran	405
+RU	Rubtsovsk	401
+RU	Mytishchi	401
+RU	Salavat	400
+RU	Bibirevo	399
+RU	Admiralteisky	397
+RU	Ussuriysk	396
+RU	Lyubertsy	393
+RU	Kovrov	393
+RU	Strogino	390
+RU	Balashikha	387
+RU	Zhulebino	387
+RU	Kolomna	384
+RU	Nakhodka	383
+RU	Biryulëvo	379
+RU	Pyatigorsk	378
+RU	Maykop	377
+RU	Norilsk	375
+RU	Korolev	374
+RU	Kolpino	373
+RU	Odintsovo	370
+RU	Nevinnomyssk	367
+RU	Pervouralsk	366
+RU	Kislovodsk	364
+RU	Dimitrovgrad	364
+RU	Novomoskovsk	362
+RU	Petrogradka	361
+RU	Ramenki	361
+RU	Zyablikovo	359
+RU	Kamyshin	359
+RU	Serpukhov	358
+RU	Ivanovskoye	358
+RU	Murom	356
+RU	Khasavyurt	356
+RU	Neftekamsk	356
+RU	Tyoply Stan	354
+RU	Tsaritsyno	351
+RU	Cherkessk	350
+RU	Presnenskiy	349
+RU	Veshnyaki	349
+RU	Zyuzino	348
+RU	Solntsevo	346
+RU	Troparëvo	344
+RU	Achinsk	343
+RU	Kyzyl	342
+RU	Taganskiy	341
+RU	Noginsk	341
+RU	Yelets	340
+RU	Tobolsk	337
+RU	Shchyolkovo	336
+RW	Kigali	1064
+RW	Gisenyi	415
+RW	Musanze	392
+RW	Nyagatare	316
+RW	Gitarama	296
+RW	Muhanga	288
+RW	Butare	251
+RW	Kibuye	219
+RW	Rwamagana	217
+RW	Kibungo	215
+RW	Cyangugu	209
+RW	Shyorongi	209
+RW	Byumba	208
+RW	Ndera	204
+RW	Kirambo	201
+RW	Kagano	200
+RW	Ngororero	197
+RW	Nzega	184
+RW	Macuba	183
+RW	Karengera	180
+RW	Nyanza	179
+RW	Bugarama	176
+RW	Gihombo	173
+RW	Karambi	172
+RW	Bushekeri	172
+RW	Nyabitekeli	171
+RW	Busogo	168
+RW	Shangi	168
+RW	Kayonza	164
+RW	Cyato	164
+RW	Kirimbi	160
+RW	Gitesi	158
+RW	Bushenge	150
+RW	Nyamata	147
+RW	Ruhango	147
+RW	Gikongoro	145
+RW	Mahembe	142
+RW	Mukamira	138
+RW	Mugina	136
+RW	Umutara	134
+RW	Rangiro	134
+RW	Bugaragara	125
+RW	Mukingo	125
+RW	Kora	123
+SA	Jeddah	2167
+SA	Riyadh	2051
+SA	Makkah	1256
+SA	Madinah	1140
+SA	Dammam	1119
+SA	Sulţānah	973
+SA	Buraydah	863
+SA	Tabuk	817
+SA	Ha'il	778
+SA	Najrān	711
+SA	Al Kharj	652
+SA	Khamis Mushait	623
+SA	Al Hufūf	541
+SA	Al Mubarraz	539
+SA	Hafar Al-Batin	521
+SA	Thuqbah	499
+SA	Al Jubayl	487
+SA	Abha	459
+SA	Yanbu	447
+SA	Unaizah	428
+SA	Khobar	407
+SA	Arar	385
+SA	Sakakah	358
+SA	Az Zulfī	354
+SA	Jizan	324
+SA	Qurayyat	321
+SA	Sabt Alalayah	316
+SA	Dhahran	315
+SA	Al Qaţīf	313
+SA	Al Bahah	297
+SA	Tārūt	292
+SA	Ar Rass	286
+SA	Bariq	275
+SA	Rābigh	270
+SA	Ash Shafā	269
+SA	Al Līth	268
+SA	Sayhāt	258
+SA	Ţurayf	257
+SA	Ras Tanura	250
+SA	Al Khafjī	234
+SA	Ad Dawādimī	233
+SA	Şabyā	233
+SA	Şafwá	214
+SA	Afif	213
+SA	Al Bukayrīyah	208
+SA	Raḩīmah	203
+SA	Turaif	202
+SA	Ţubarjal	200
+SA	Ad Dilam	188
+SA	Umluj	184
+SA	Al Mithnab	183
+SA	Shaqra	179
+SA	Laylá	172
+SA	Abqaiq	172
+SA	Turubah	168
+SA	Badr Ḩunayn	165
+SA	Thuwal	164
+SA	Şāmitah	164
+SA	Al Wajh	163
+SA	Ḩaql	160
+SA	Rumāḩ	158
+SA	An Nimas	155
+SA	As Sulayyil	155
+SA	Turabah	152
+SA	Al Jumūm	149
+SA	Duba	148
+SA	Aţ Ţaraf	146
+SA	Qaisumah	144
+SA	Khulayş	142
+SA	Al Baţţālīyah	129
+SA	Al Munayzilah	128
+SB	Honiara	237
+SB	Panatina	181
+SB	Nggosi	161
+SB	Tandai	157
+SB	Kola'a	144
+SB	Vura	137
+SB	Malango	125
+SC	Victoria	151
+SD	Khartoum	1405
+SD	Omdurman	1360
+SD	Khartoum North	1006
+SD	Nyala	752
+SD	Port Sudan	700
+SD	Kassala	634
+SD	El Obeid	627
+SD	Al Qadarif	603
+SD	Kosti	587
+SD	Wad Medani	577
+SD	El Daein	515
+SD	El Fasher	503
+SD	Singa	500
+SD	Ad-Damazin	431
+SD	Al-Junaynah	404
+SD	Rabak	368
+SD	Sennar	361
+SD	Al Manāqil	358
+SD	Gereida	346
+SD	Atbara	335
+SD	An Nuhūd	329
+SD	Ad-Damir	322
+SD	Kadugli	296
+SD	Ad Douiem	295
+SD	Burām	256
+SD	Shendi	252
+SD	New Halfa	252
+SD	Dilling	243
+SD	Er Roseires	242
+SD	Umm Ruwaba	238
+SD	Dongola	237
+SD	'Ārdamatā	236
+SD	Kas	235
+SD	Mellit	224
+SD	Sh'īarīah	221
+SD	Al Hasaheisa	218
+SD	Abu Jibeha	217
+SD	Suakin	206
+SD	Kabkābīyah	206
+SD	Tullus	204
+SD	Al Mijlad	201
+SD	Tokār	192
+SD	Ar Rahad	191
+SD	Sinkat	189
+SD	Zalinjay	187
+SD	Kutum	186
+SD	As Sūkī	183
+SD	Babanūsah	181
+SD	Tandaltī	177
+SD	Jubayt	176
+SD	Al-Fāw	175
+SD	Al Ḩawātah	174
+SD	Maiurno	169
+SD	Al-Quṭaynah	164
+SD	Kināna	162
+SD	Berber	162
+SD	Al Fūlah	161
+SD	Ad-Dindar	160
+SD	Abū Zabad	153
+SD	Ghubaysh	151
+SD	Al-Fashaqah	145
+SD	Umm Shawkah	142
+SD	Abyei	141
+SD	Doka	141
+SD	Kuraymah	140
+SD	El Bauga	138
+SD	Al Qiţena	135
+SD	Al Hilāliyya	132
+SD	Bārah	130
+SD	Ad Dindar	123
+SE	Stockholm	1231
+SE	Göteborg	780
+SE	Malmö	602
+SE	Uppsala	421
+SE	Linköping	408
+SE	Örebro	395
+SE	Sollentuna	374
+SE	Umeå	361
+SE	Västerås	357
+SE	Södermalm	357
+SE	Jönköping	336
+SE	Helsingborg	323
+SE	Norrköping	306
+SE	Huddinge	300
+SE	Lund	295
+SE	Luleå	279
+SE	Haninge	274
+SE	Gävle	274
+SE	Bromma	268
+SE	Borås	268
+SE	Växjö	267
+SE	Södertälje	266
+SE	Halmstad	265
+SE	Kungsholmen	263
+SE	Eskilstuna	260
+SE	Solna	259
+SE	Karlskrona	258
+SE	Karlstad	248
+SE	Mölndal	244
+SE	Vasastaden	242
+SE	Täby	241
+SE	Sundsvall	240
+SE	Östersund	223
+SE	Trollhättan	220
+SE	Lidingö	206
+SE	Borlänge	205
+SE	Tumba	202
+SE	Kristianstad	199
+SE	Nyköping	197
+SE	Kalmar	196
+SE	Falun	193
+SE	Skövde	192
+SE	Upplands Väsby	191
+SE	Östermalm	191
+SE	Skellefteå	188
+SE	Uddevalla	186
+SE	Sundbyberg	186
+SE	Varberg	185
+SE	Åkersberga	181
+SE	Örnsköldsvik	180
+SE	Danderyd	180
+SE	Landskrona	180
+SE	Vallentuna	179
+SE	Motala	176
+SE	Trelleborg	171
+SE	Majorna	171
+SE	Partille	169
+SE	Karlskoga	166
+SE	Märsta	164
+SE	Lerum	164
+SE	Alingsås	162
+SE	Nacka	159
+SE	Härnösand	158
+SE	Sandviken	157
+SE	Kungälv	155
+SE	Falkenberg	155
+SE	Boo	155
+SE	Jakobsberg	155
+SE	Visby	153
+SE	Katrineholm	153
+SE	Ängelholm	152
+SE	Vänersborg	152
+SE	Björlanda	152
+SE	Piteå	152
+SE	Lidköping	152
+SE	Enköping	150
+SE	Huskvarna	147
+SE	Västervik	146
+SE	Gustavsberg	144
+SE	Karlshamn	142
+SE	Norrtälje	139
+SE	Rinkeby	139
+SE	Hässleholm	139
+SE	Värnamo	138
+SE	Ystad	137
+SE	Kungsbacka	137
+SE	Eslöv	136
+SE	Kristinehamn	136
+SE	Köping	135
+SE	Oskarshamn	135
+SE	Gamla Uppsala	134
+SE	Nässjö	133
+SE	Mölnlycke	133
+SE	Falköping	131
+SE	Tensta	131
+SE	Kiruna	131
+SE	Råsunda	130
+SE	Boden	130
+SE	Årsta	130
+SE	Kumla	129
+SE	Mariestad	127
+SE	Hudiksvall	127
+SE	Tullinge	126
+SE	Ljungby	126
+SE	Staffanstorp	124
+SE	Ludvika	123
+SE	Kinna	123
+SG	Singapore	2375
+SG	Ulu Bedok	526
+SG	Jurong Town	513
+SG	Jurong West	507
+SG	Woodlands	505
+SG	Punggol	447
+SG	Kembangan	361
+SG	Serangoon	342
+SG	Geylang	332
+SG	Kallang	318
+SG	Jurong East	280
+SG	Bukit Timah	279
+SG	Matilda Estate	228
+SG	Novena	222
+SG	Marine Parade	216
+SG	Yew Tee	201
+SG	Peng Siang	184
+SG	Kangkar	180
+SG	Jelebu	173
+SG	Eunos	173
+SG	Thomson	171
+SG	MacPherson	168
+SG	Fajar	163
+SG	Hong Kah	162
+SG	Saujana	158
+SG	Teck Whye	157
+SG	Margaret Drive	155
+SG	Senja	154
+SG	Anak Bukit	152
+SG	Marsiling	148
+SG	Tanglin	148
+SG	Bangkit	145
+SG	Sungai Simpang	141
+SG	Telok Blangah	139
+SG	Boon Lay	138
+SG	Outram Park	135
+SG	Paya Lebar	130
+SG	Kampong Loyang	124
+SG	Loyang	124
+SI	Ljubljana	522
+SI	Maribor	310
+SI	Celje	195
+SI	Kranj	195
+SI	Koper	160
+SI	Novo Mesto	156
+SI	Velenje	156
+SI	Ptuj	134
+SI	Trbovlje	123
+SK	Bratislava	651
+SK	Košice	474
+SK	Petržalka	335
+SK	Nitra	294
+SK	Prešov	288
+SK	Žilina	285
+SK	Trnava	251
+SK	Trenčín	241
+SK	Martin	226
+SK	Poprad	222
+SK	Staré Mesto	215
+SK	Prievidza	209
+SK	Zvolen	200
+SK	Nové Zámky	192
+SK	Michalovce	189
+SK	Karlova Ves	189
+SK	Dúbravka	188
+SK	Komárno	180
+SK	Levice	175
+SK	Humenné	174
+SK	Bardejov	174
+SK	Dlhé diely	173
+SK	Piešťany	164
+SK	Ružomberok	163
+SK	Lučenec	159
+SK	Pezinok	156
+SK	Topoľčany	155
+SK	Trebišov	151
+SK	Čadca	151
+SK	Snina	149
+SK	Partizánske	144
+SK	Vrakuňa	144
+SK	Šaľa	142
+SK	Senec	142
+SK	Hlohovec	141
+SK	Brezno	141
+SK	Senica	139
+SK	Malacky	137
+SK	Dolný Kubín	133
+SK	Rožňava	131
+SK	Púchov	130
+SK	Handlová	125
+SK	Stará Ľubovňa	125
+SK	Skalica	124
+SK	Galanta	124
+SK	Kežmarok	124
+SK	Sereď	123
+SL	Freetown	896
+SL	Bo	418
+SL	Kenema	378
+SL	Koidu	353
+SL	Makeni	296
+SL	Waterloo	235
+SL	Njala	200
+SL	Lunsar	150
+SL	Port Loko	146
+SL	Goderich	139
+SL	Kabala	134
+SL	Segbwema	129
+SL	Bumpe	127
+SL	Mile 91	124
+SN	Dakar	1627
+SN	Touba	1059
+SN	Pikine	935
+SN	Guédiawaye	574
+SN	Thiès	564
+SN	Kaolack	547
+SN	Rufisque	544
+SN	Mbour	533
+SN	Saint-Louis	504
+SN	Thiès Nones	502
+SN	Rufisque est	470
+SN	Ziguinchor	464
+SN	Diourbel	397
+SN	Tambacounda	386
+SN	Louga	337
+SN	Kolda	322
+SN	Tivaouane	320
+SN	Mbaké	319
+SN	Tiébo	317
+SN	Keur Médoune	278
+SN	Richard-Toll	270
+SN	Dougnane	264
+SN	Bargny	263
+SN	Kaffrine	239
+SN	Bargny Guèdj	226
+SN	Bargny Ngoude	226
+SN	Nguékhokh	219
+SN	Diamniadio	219
+SN	Joal	214
+SN	Dara	213
+SN	Vélingara	213
+SN	Sébikhotane	207
+SN	Sali	204
+SN	Niakoul Rab	204
+SN	Mboro	202
+SN	Fatick	198
+SN	Bambey	193
+SN	Médina Gounas	191
+SN	Le Plateau	186
+SN	Ndibène Dahra	181
+SN	Sédhiou	178
+SN	Koungheul	176
+SN	Kédougou	173
+SN	Bignona	169
+SN	Matam	166
+SN	Mékhé	166
+SN	Ouro Sogui	165
+SN	Kahone	162
+SN	Diaoubé	162
+SN	Poukham Un	155
+SN	Pout	154
+SN	Kayar	154
+SN	Dagana	147
+SN	Guinguinéo	143
+SN	Khombole	143
+SN	Ndioum	142
+SN	Thiadiaye	142
+SN	Kébémer	141
+SN	Linguère	139
+SN	Gandiaye	135
+SN	Goudomp	135
+SN	Koumpentoum	125
+SN	Gossas Village	125
+SN	Kbombole	125
+SN	Kanel	123
+SN	Thilogne	123
+SN	Mermoz Boabab	122
+SO	Mogadishu	1608
+SO	Borama	773
+SO	Hargeysa	691
+SO	Berbera	492
+SO	Kismayo	485
+SO	Marka	480
+SO	El Dibir	447
+SO	Ruqi	386
+SO	Baidoa	360
+SO	Cabudwaaq	346
+SO	Burao	315
+SO	Kaambooni	281
+SO	Gebiley	278
+SO	Bosaso	273
+SO	Beled Hawo	270
+SO	Balanbale	261
+SO	Afgooye	256
+SO	Gaalkacyo	247
+SO	Laascaanood	245
+SO	Garoowe	239
+SO	Beledweyne	235
+SO	Qoryooley	227
+SO	Jawhar	217
+SO	Jilib	209
+SO	Jamaame	206
+SO	Baardheere	206
+SO	Dhabad	190
+SO	Ceerigaabo	184
+SO	Luuq	184
+SO	Buurhakaba	167
+SO	Dhamas	164
+SO	Ceeldheer	163
+SO	Saaxo	161
+SO	Tog Wajaale	151
+SO	Wanlaweyn	148
+SO	Baki	141
+SO	Diinsoor	141
+SO	Qandala	139
+SO	Eyl	137
+SO	Saylac	136
+SO	Buulobarde	130
+SR	Paramaribo	473
+SR	Blauwgrond	177
+SR	Latour	172
+SR	Pontbuiten	152
+SR	Rainville	151
+SR	Flora	140
+SR	Welgelegen	139
+SR	Lelydorp	135
+SR	Munder Buiten	131
+SR	Beekhuizen	131
+SR	Tammenga	126
+SS	Juba	671
+SS	Winejok	548
+SS	Yei	511
+SS	Malakal	401
+SS	Wau	357
+SS	Kuacjok	279
+SS	Pajok	221
+SS	Gogrial	211
+SS	Yambio	201
+SS	Aweil	197
+SS	Rumbek	179
+SS	Bor	164
+SS	Torit	142
+SS	Leer	134
+SS	Tonj	132
+SS	Kafia Kingi	126
+ST	São Tomé	231
+SV	San Salvador	725
+SV	Soyapango	574
+SV	San Miguel	497
+SV	Santa Ana	420
+SV	Mejicanos	400
+SV	Santa Tecla	353
+SV	Apopa	335
+SV	Delgado	268
+SV	Sonsonate	244
+SV	San Marcos	234
+SV	Usulután	228
+SV	Cojutepeque	220
+SV	Cuscatancingo	211
+SV	San Vicente	204
+SV	Zacatecoluca	199
+SV	San Martín	198
+SV	Ilopango	197
+SV	Ahuachapán	185
+SV	Chalchuapa	180
+SV	Quezaltepeque	170
+SV	La Unión	164
+SV	Ayutuxtepeque	159
+SV	Acajutla	151
+SV	Aguilares	146
+SV	Sensuntepeque	143
+SV	Chalatenango	139
+SV	Izalco	139
+SV	Metapán	138
+SV	La Libertad	130
+SV	San Francisco	127
+SV	Sonzacate	124
+SY	Aleppo	1449
+SY	Damascus	1253
+SY	Homs	881
+SY	Latakia	842
+SY	Ar Raqqah	729
+SY	Ḩamāh	679
+SY	Ţarţūs	677
+SY	Al Ḩasakah	650
+SY	Deir ez-Zor	521
+SY	Al Bāb	362
+SY	Idlib	359
+SY	Dūmā	334
+SY	Manbij	315
+SY	As Salamīyah	308
+SY	Al-Tabqa	296
+SY	Dārayyā	268
+SY	Jablah	257
+SY	As Safīrah	252
+SY	As-Suwayda	243
+SY	Ālbū Kamāl	240
+SY	At Tall	236
+SY	Al Mayādīn	234
+SY	Ar Rastan	231
+SY	Kabbasin	226
+SY	Tadmur	226
+SY	Al Qāmishlī	224
+SY	An Nabk	222
+SY	Khān Shaykhūn	221
+SY	Nawá	217
+SY	Kafranbel	214
+SY	Al Quşayr	203
+SY	Yabrūd	201
+SY	Bāniyās	198
+SY	Tallbīsah	196
+SY	Ḩarastā	193
+SY	Al Qunayţirah	190
+SY	Tādif	186
+SY	Saraqib	185
+SY	Jayrūd	180
+SY	Maşyāf	180
+SY	Al Qaryatayn	178
+SY	Salqīn	178
+SY	Ţafas	177
+SY	Şūrān	175
+SY	Binnish	174
+SY	Jāsim	174
+SY	Burj Islām	173
+SY	Tallkalakh	172
+SY	Az Zabadānī	172
+SY	Hajīn	171
+SY	Inkhil	171
+SY	Dayr Ḩāfir	170
+SY	Şāfītā	167
+SY	Al Mālikīyah	162
+SY	Shaykh Miskīn	161
+SY	Aş Şanamayn	160
+SY	Batabo	160
+SY	Nubl	160
+SY	Subaykhān	160
+SY	Jarābulus	158
+SY	Al Ḩirāk	154
+SY	Al Kiswah	153
+SY	Ḩalfāyā	153
+SY	Kafr Takhārīm	150
+SY	Ad Dānā	148
+SY	Kafr Zaytā	148
+SY	Kafr Lāhā	148
+SY	Ad Darbāsīyah	147
+SY	Qārah	144
+SY	Zākīyah	136
+SY	Qaţanā	136
+SY	Maharda	133
+SY	Al Quţayfah	127
+SZ	Manzini	332
+SZ	Mbabane	276
+TC	Providenciales	154
+TD	N'Djamena	1166
+TD	Moundou	443
+TD	Abéché	374
+TD	Sarh	373
+TD	Kelo	288
+TD	Am Timan	273
+TD	Doba	266
+TD	Pala	266
+TD	Bongor	252
+TD	Goz Beida	243
+TD	Koumra	233
+TD	Mongo	232
+TD	Bol	227
+TD	Mao	225
+TD	Déressia	224
+TD	Iriba	219
+TD	Faya-Largeau	210
+TD	Bitkine	205
+TD	Bébédja	201
+TD	Massakory	200
+TD	Umm Hājar	195
+TD	Moussoro	187
+TD	Biltine	183
+TD	Léré	181
+TD	Fianga	178
+TD	Goré	176
+TD	Ati	173
+TD	Amdjarass	173
+TD	Gounou Gaya	172
+TD	Massaguet	169
+TD	Laï	165
+TD	Bokoro	162
+TD	Guelendeng	153
+TD	Kyabé	151
+TD	Adré	148
+TD	Maro	146
+TD	Mandelia	139
+TD	Dourbali	136
+TD	Benoy	131
+TD	Moïssala	131
+TD	Fada	131
+TD	Mboursou Léré	131
+TD	Bousso	129
+TD	Mangalmé	126
+TD	Bédiondo	126
+TD	Béré	124
+TG	Lomé	1479
+TG	Sokodé	343
+TG	Kara	323
+TG	Atakpamé	284
+TG	Kpalimé	274
+TG	Bassar	249
+TG	Dapaong	241
+TG	Tsévié	236
+TG	Aného	218
+TG	Mango	194
+TG	Anié	193
+TG	Notsé	187
+TG	Sinkassé	164
+TG	Tchamba	160
+TG	Sotouboua	156
+TG	Badou	155
+TG	Niamtougou	153
+TG	Bafilo	150
+TG	Tabligbo	149
+TG	Vogan	143
+TH	Bangkok	2259
+TH	Samut Prakan	624
+TH	Chon Buri	468
+TH	Phra Pradaeng	443
+TH	Bang Khae	439
+TH	Hat Yai	438
+TH	Pak Kret	436
+TH	Sai Mai	434
+TH	Si Racha	423
+TH	Latkrabang	417
+TH	Watthana	414
+TH	Lat Krabang	404
+TH	Chatuchak	401
+TH	Chom Thong	397
+TH	Nong Chok	396
+TH	Lampang	395
+TH	Nong Khaem	388
+TH	Bang Kapi	384
+TH	Bueng Kum	382
+TH	Kabin Buri	374
+TH	Surat Thani	363
+TH	Udon Thani	361
+TH	Din Daeng	361
+TH	Chiang Mai	357
+TH	Hua Hin	355
+TH	Bang Sue	354
+TH	Lat Phrao	350
+TH	Phasi Charoen	349
+TH	Thon Buri	346
+TH	Khlong Luang	344
+TH	Nakhon Pathom	343
+TH	Bangkok Noi	343
+TH	Thung Khru	341
+TH	Pattaya	341
+TH	Suan Luang	340
+TH	Wang Thonglang	339
+TH	Khon Kaen	338
+TH	Lak Si	331
+TH	Khlong Toei	330
+TH	Dusit	328
+TH	Rayong	327
+TH	Taling Chan	324
+TH	Bang Bon	324
+TH	Chanthaburi	316
+TH	Bang Rak	315
+TH	Tha Raeng	313
+TH	Bang Na	310
+TH	Anusawari	307
+TH	Yala	306
+TH	Ratchaburi	304
+TH	Bang Phlat	304
+TH	Phra Khanong	301
+TH	Saphan Sung	300
+TH	Ban Mai	295
+TH	Rat Burana	294
+TH	Sathon	291
+TH	Nakhon Sawan	287
+TH	Yan Nawa	286
+TH	Sathorn	282
+TH	Phuket	282
+TH	Chiang Rai	281
+TH	Bang Kruai	280
+TH	Huai Khwang	280
+TH	Khlong Chan	277
+TH	Thawi Watthana	276
+TH	Sakon Nakhon	276
+TH	Khlong San	271
+TH	Ratchathewi	270
+TH	Krathum Baen	270
+TH	Bangkok Yai	269
+TH	Phaya Thai	265
+TH	Khlong Kum	263
+TH	Huamak	260
+TH	Saraburi	260
+TH	Trang	258
+TH	Sattahip	256
+TH	Kanchanaburi	252
+TH	Nong Khai	252
+TH	Samut Sakhon	252
+TH	Phitsanulok	250
+TH	Songkhla	249
+TH	Prachantakham	244
+TH	Kamphaeng Phet	242
+TH	Chaiyaphum	242
+TH	Uttaradit	241
+TH	Lop Buri	240
+TH	Ban Pong	240
+TH	Na Di	240
+TH	Chumphon	236
+TH	Klaeng	236
+TH	Kalasin	235
+TH	Suphan Buri	231
+TH	Pathum Wan	231
+TH	Tha Maka	230
+TH	Maha Sarakham	227
+TH	Phra Nakhon	226
+TH	Phetchabun	225
+TH	Ko Samui	224
+TH	Chachoengsao	223
+TH	Cha-am	222
+TH	Pak Chong	221
+TH	Chong Nonsi	220
+TH	Narathiwat	219
+TH	Pran Buri	217
+TH	Surin	216
+TH	Phetchaburi	216
+TH	Chum Phae	215
+TH	Sadao	215
+TH	Mae Sot	211
+TH	Pattani	209
+TH	Phatthalung	209
+TH	Lamphun	208
+TH	Warin Chamrap	208
+TH	Wong Sawang	207
+TH	Su-ngai Kolok	207
+TH	Tha Yang	206
+TH	Ban Phaeo	205
+TH	Lat Yao	203
+TH	Nong Khae	203
+TH	Mukdahan	201
+TH	Bang Phai	201
+TH	Ban Na	200
+TH	Bang Lamung	199
+TH	Roi Et	198
+TH	Wichian Buri	198
+TH	Khao Saming	197
+TH	Wichit	197
+TH	Phrae	196
+TH	Ban Sang	196
+TH	Khetsamsenok	195
+TH	Khlong Yai	195
+TH	Chan Kasem	195
+TH	Mae Chan	194
+TH	Sam Phran	193
+TH	Sukhothai	192
+TH	Kantharalak	191
+TH	Photharam	190
+TH	Bang Khlo	189
+TH	Phichit	189
+TH	Det Udom	189
+TH	Ban Phai	189
+TH	Tha Bo	188
+TH	Loei	188
+TH	Kathu	187
+TH	Amnat Charoen	186
+TH	Nakhon Phanom	186
+TH	Satun	186
+TH	Ban Ratsada	183
+TH	Chomphon	182
+TH	San Kamphaeng	182
+TJ	Dushanbe	824
+TJ	Isfara	523
+TJ	Istaravshan	523
+TJ	Kŭlob	463
+TJ	Konibodom	459
+TJ	Khujand	437
+TJ	Bokhtar	333
+TJ	Qayroqqum	222
+TJ	Vahdat	214
+TJ	Tursunzoda	192
+TJ	Buston	192
+TJ	Panjakent	187
+TJ	Zarhalol	175
+TJ	Khorugh	175
+TJ	Muchun	167
+TJ	Ishqoshim	161
+TJ	Hisor	155
+TJ	Boshkengash	154
+TJ	Dalyoni Bolo	154
+TJ	Shahriston	151
+TJ	Danghara	151
+TJ	Moskovskiy	149
+TJ	Farkhor	147
+TJ	Hulbuk	147
+TJ	Chubek	140
+TJ	Kolkhozobod	136
+TJ	Norak	135
+TJ	Istiqlol	133
+TJ	Yovon	132
+TJ	Proletar	128
+TJ	Vakhsh	123
+TL	Dili	387
+TL	Maliana	148
+TL	Suai	147
+TL	Likisá	138
+TL	Aileu	132
+TL	Lospalos	131
+TL	Maubara	128
+TL	Baukau	126
+TL	Venilale	126
+TM	Ashgabat	853
+TM	Türkmenabat	485
+TM	Daşoguz	408
+TM	Mary	339
+TM	Türkmenbaşy	303
+TM	Balkanabat	296
+TM	Bayramaly	265
+TM	Tejen	260
+TM	Arkadag	201
+TM	Abadan	199
+TM	Yolöten	194
+TM	Bäherden	194
+TM	Köneürgench	192
+TM	Yylanly	191
+TM	Gowurdak	186
+TM	Gökdepe	183
+TM	Kaka	183
+TM	Kerki	182
+TM	Sarahs	177
+TM	Gumdag	176
+TM	Änew	169
+TM	Görogly	164
+TM	Bereket	157
+TM	Hojambaz	146
+TM	Oýrat	145
+TM	Boldumsaz	145
+TM	Gazojak	145
+TM	Saýat	133
+TM	Seydi	133
+TM	Gubadag	131
+TM	Türkmengala	129
+TM	Magtymguly	124
+TM	Jebel	123
+TN	Tunis	833
+TN	Sfax	530
+TN	Sousse	471
+TN	Kairouan	373
+TN	Bizerte	372
+TN	Sukrah	360
+TN	Aryanah	338
+TN	Gabès	332
+TN	Sejoumi	331
+TN	El Mourouj	323
+TN	Hammamet	312
+TN	Gafsa	309
+TN	La Gazelle	308
+TN	Monastir	305
+TN	La Marsa	305
+TN	Ben Arous	297
+TN	Kasserine	290
+TN	Ettadhamen	290
+TN	Douar Hicher	287
+TN	La Goulette	282
+TN	Zarzis	282
+TN	Houmt Souk	276
+TN	Le Kram	272
+TN	El Hamma	271
+TN	Msaken	270
+TN	Le Bardo	268
+TN	Medenine	267
+TN	Nabeul	265
+TN	Tataouine	259
+TN	La Mohammedia	258
+TN	Ben Gardane	258
+TN	Skanes	253
+TN	El Mgarsa	252
+TN	Béja	248
+TN	Douane	245
+TN	Radès	245
+TN	Mnihla	242
+TN	Kélibia	242
+TN	Oued Lill	241
+TN	Moknine	239
+TN	El Kef	232
+TN	Kelaa Kebira	231
+TN	Mahdia	228
+TN	Jendouba	227
+TN	Djemmal	224
+TN	Ksar Hellal	222
+TN	Hammam-Lif	219
+TN	Sidi Bouzid	218
+TN	Fouchana	212
+TN	Zouila	211
+TN	El Ain	208
+TN	Hammam Sousse	207
+TN	Dar Chabanne	205
+TN	Gremda	202
+TN	Menzel Temime	197
+TN	Korba	197
+TN	Metlaoui	197
+TN	Soliman	194
+TN	Teboulba	194
+TN	Tozeur	193
+TN	Ksour Essaf	190
+TN	Ez Zahra	187
+TN	Kalaa Srira	186
+TN	El Ksar	184
+TN	Sidi Abid	183
+TN	Mateur	180
+TN	Manouba	179
+TN	Midoun	179
+TN	Borj Cedria	178
+TN	Siliana	177
+TN	Douz	174
+TN	Feriana	172
+TN	Jedeïda	169
+TN	Rhennouch	167
+TN	Tebourba	166
+TN	Akouda	165
+TN	Ar Rudayyif	164
+TN	Den Den	164
+TN	Mégrine	163
+TN	Kebili	162
+TN	Ajim	156
+TN	Grombalia	155
+TN	Sbeitla	154
+TN	El Fahs	153
+TN	Menzel Jemil	149
+TN	Chebba	149
+TN	Takelsa	149
+TN	Ouerdanine	148
+TN	Nefta	147
+TN	Beni Khiar	147
+TN	El Jem	147
+TN	Moularès	146
+TN	Tinja	145
+TN	Zaouiet Sousse	145
+TN	Bou Salem	144
+TN	Zaghouan	144
+TN	La Mornaghia	141
+TN	Tabarka	141
+TN	Ghardimaou	140
+TN	Tajerouine	139
+TN	Maatmeur	138
+TN	Douar Tindja	136
+TN	El Alia	135
+TN	Ouardenine	135
+TN	Thala	135
+TN	Bekalta	134
+TN	Ezzouhour	132
+TN	Chenini Nahal	131
+TN	Carthage	130
+TN	Teboulbou	130
+TN	Zeramedine	130
+TN	Mahires	126
+TN	Kellabine	125
+TN	Beni Khalled	124
+TR	Istanbul	3963
+TR	Ankara	1875
+TR	Bursa	1761
+TR	İzmir	1714
+TR	Gaziantep	1460
+TR	Adana	1348
+TR	Diyarbakır	1338
+TR	Kayseri	1198
+TR	Konya	1197
+TR	Antalya	1159
+TR	Malatya	898
+TR	Çankaya	890
+TR	Eskişehir	888
+TR	Erzurum	876
+TR	Bağcılar	865
+TR	Bahçelievler	759
+TR	Umraniye	757
+TR	Mersin	733
+TR	Van	725
+TR	Üsküdar	724
+TR	Esenler	721
+TR	Karabağlar	677
+TR	Batman	672
+TR	Muratpaşa	671
+TR	Şanlıurfa	670
+TR	Elazığ	666
+TR	Sultangazi	661
+TR	Maltepe	653
+TR	Samsun	628
+TR	Kahramanmaraş	620
+TR	Uşak	608
+TR	Alanya	603
+TR	Ataşehir	601
+TR	Tarsus	592
+TR	Karşıyaka	583
+TR	Konak	576
+TR	Şişli	561
+TR	Denizli	560
+TR	Batikent	548
+TR	Zeytinburnu	537
+TR	Adapazarı	536
+TR	Sultanbeyli	535
+TR	Gebze	531
+TR	Merkezefendi	529
+TR	Çorum	519
+TR	Adıyaman	517
+TR	Sivas	514
+TR	Afyonkarahisar	502
+TR	İskenderun	502
+TR	Aksaray	497
+TR	Trabzon	494
+TR	Manisa	494
+TR	Sancaktepe	491
+TR	Balıkesir	488
+TR	Ordu	479
+TR	Esenyurt	460
+TR	Antakya	458
+TR	Osmaniye	450
+TR	Çorlu	450
+TR	Arnavutköy	445
+TR	İzmit	443
+TR	Çiğli	441
+TR	Düzce	441
+TR	Başakşehir	440
+TR	Kırıkkale	432
+TR	Kütahya	430
+TR	Bolu	430
+TR	Edirne	424
+TR	Karaman	419
+TR	Siverek	419
+TR	Isparta	415
+TR	Gölbaşı	406
+TR	Büyükçekmece	404
+TR	Aydın	404
+TR	Viranşehir	393
+TR	Erzincan	388
+TR	Kırşehir	388
+TR	Kızıltepe	388
+TR	Çanakkale	379
+TR	Cizre	366
+TR	İnegol	366
+TR	Silifke	364
+TR	Mardin	360
+TR	Tokat	360
+TR	Bingöl	359
+TR	Giresun	355
+TR	Kastamonu	354
+TR	Derince	354
+TR	Karabük	354
+TR	Ağrı	353
+TR	Samandağ	351
+TR	Beylikdüzü	350
+TR	Tekirdağ	350
+TR	Rize	346
+TR	Nazilli	345
+TR	Salihli	345
+TR	Amasya	339
+TR	Silopi	339
+TR	Siirt	338
+TR	Kilis	334
+TR	Turhal	333
+TR	Arsuz	331
+TR	Bandırma	328
+TR	Turgutlu	321
+TR	Zonguldak	319
+TR	Iğdır	319
+TR	Suruç	318
+TR	Manavgat	315
+TR	Kâhta	313
+TR	Ceyhan	310
+TR	Burdur	309
+TR	Polatlı	305
+TR	Bafra	305
+TR	Muğla	304
+TR	Ereğli	304
+TR	Erciş	303
+TR	Kars	302
+TR	Niğde	302
+TR	Lüleburgaz	301
+TR	Körfez	301
+TR	Çankırı	301
+TR	Nusaybin	298
+TR	Kozan	297
+TR	Yozgat	296
+TR	Patnos	296
+TR	Akhisar	291
+TR	Akçapınar	290
+TR	Çerkezköy	290
+TR	Muş	287
+TR	Nizip	287
+TR	Fatsa	287
+TR	Bartın	286
+TR	Elbistan	284
+TR	Hakkâri	279
+TR	Ünye	279
+TR	Midyat	276
+TR	Nevşehir	275
+TR	Bismil	273
+TR	Bilecik	273
+TR	Belek	271
+TR	Tatvan	271
+TR	Yüksekova	268
+TR	Yalova	267
+TR	Gemlik	267
+TR	Kadirli	265
+TR	Doğubayazıt	265
+TR	Ayvalık	265
+TR	Söke	261
+TR	Ardeşen	261
+TR	Şırnak	260
+TT	Chaguanas	260
+TT	Mon Repos	237
+TT	San Fernando	235
+TT	Rio Claro	189
+TT	Arima	187
+TT	Marabella	163
+TT	Diego Martin	159
+TT	Laventille	145
+TT	Point Fortin	138
+TT	Tunapuna	133
+TT	Scarborough	130
+TT	Sangre Grande	126
+TT	Paradise	123
+TW	Taipei	2806
+TW	Taichung	1688
+TW	Kaohsiung	1655
+TW	Tainan	1363
+TW	Banqiao	742
+TW	Taoyuan	690
+TW	Hsinchu	673
+TW	Taoyuan City	634
+TW	Keelung	602
+TW	Fengshan	597
+TW	Neihu	524
+TW	Chiayi City	513
+TW	Yongkang	483
+TW	Chang-hua	476
+TW	Changhua	476
+TW	Zhubei	461
+TW	Bade	457
+TW	Xizhi	452
+TW	Danshui	435
+TW	Shulin	424
+TW	Yuanlin	353
+TW	Sanxia	339
+TW	Neili	336
+TW	Douliu	329
+TW	Toufen	326
+TW	Nantou	325
+TW	Taitung	321
+TW	Hualien City	315
+TW	Caotun	311
+TW	Zhudong	311
+TW	Daxi	307
+TW	Yilan	307
+TW	Yingge	297
+TW	Puli	294
+TW	Miaoli	294
+TW	Xinying	274
+TW	Wufeng	256
+TW	Magong	252
+TW	Xihu	232
+TW	Chaozhou	231
+TW	Donggang	219
+TW	Zhushan	210
+TW	Erlin	209
+TW	Buzi	201
+TW	Taibao	197
+TW	Jincheng	194
+TW	Xiluo	193
+TW	Shetou	191
+TW	Yongjing	188
+TW	Tianzhong	187
+TW	Beigang	182
+TW	Beidou	182
+TW	Jinhu	176
+TW	Xingang	175
+TW	Hengchun	172
+TW	Pitou	171
+TW	Xizhou	169
+TW	Tianwei	161
+TW	Citong	158
+TW	Sanzhi	153
+TW	Budai	139
+TW	Lugu	133
+TW	Xiulin	131
+TW	Linnei	130
+TW	Yujing	129
+TZ	Mwanza	1051
+TZ	Dodoma	875
+TZ	Zanzibar	843
+TZ	Arusha	786
+TZ	Mbeya	736
+TZ	Morogoro	687
+TZ	Kahama	674
+TZ	Tanga	627
+TZ	Geita	564
+TZ	Tabora	556
+TZ	Sumbawanga	551
+TZ	Songea	535
+TZ	Kibaha	515
+TZ	Bariadi	511
+TZ	Kasulu	488
+TZ	Singida	482
+TZ	Kigoma	482
+TZ	Moshi	471
+TZ	Tunduma	468
+TZ	Ifakara	454
+TZ	Mpanda	452
+TZ	Iringa	450
+TZ	Bunda	428
+TZ	Musoma	405
+TZ	Bukoba	381
+TZ	Mtwara	375
+TZ	Shinyanga	374
+TZ	Tarime	365
+TZ	Nzega	354
+TZ	Makumbako	341
+TZ	Sengerema	332
+TZ	Handeni	330
+TZ	Katumba	329
+TZ	Mafinga	315
+TZ	Lindi	308
+TZ	Ushirombo	308
+TZ	Njombe	304
+TZ	Kilosa	303
+TZ	Masasi	299
+TZ	Vwawa	292
+TZ	Bagamoyo	287
+TZ	Kondoa	284
+TZ	Katoro	274
+TZ	Vikindu	265
+TZ	Babati	260
+TZ	Korogwe	249
+TZ	Mbinga	247
+TZ	Uyovu	247
+TZ	Buseresere	230
+TZ	Chake Chake	228
+TZ	Kibaigwa	224
+TZ	Masumbwe	224
+TZ	Merelani	224
+TZ	Tukuyu	224
+TZ	Utengule	224
+TZ	Mbuguni	223
+TZ	Tunduru	219
+TZ	Kyela	217
+TZ	Mbulu	213
+TZ	Diobahika	212
+TZ	Igunga	212
+TZ	Ikwiriri	212
+TZ	Mwandege	212
+TZ	Nansio	210
+TZ	Rujewa	205
+TZ	Dumila	200
+TZ	Geiro	200
+TZ	Mapinga	200
+TZ	Mlowo	200
+TZ	Namanyere	200
+TZ	Nguruka	198
+TZ	Kidatu	194
+TZ	Kidodi	190
+TZ	Wete	190
+TZ	Misungwi	188
+TZ	Magu	187
+TZ	Mlimba	187
+TZ	Newala	187
+TZ	Chalinze	185
+TZ	Same	185
+TZ	Biharamulo	184
+TZ	Lushoto	184
+TZ	Somanda	184
+TZ	Kirando	182
+TZ	Tumbi	181
+TZ	Bugarama	180
+TZ	Ngudu	180
+TZ	Urambo	178
+TZ	Mvomero	177
+TZ	Chanika	176
+TZ	Nungwi	175
+TZ	Kibiti	174
+TZ	Chato	173
+TZ	Kisesa	173
+TZ	Mpwapwa	173
+TZ	Lukuledi	172
+TZ	Mlandizi	171
+TZ	Ilula	171
+TZ	Mugumu	170
+TZ	Kibondo	169
+TZ	Mkuranga	167
+TZ	Shanwa	167
+TZ	Bungu	167
+TZ	Kasamwa	166
+TZ	Sikonge	165
+TZ	Malinyi	164
+TZ	Mtinko	163
+TZ	Maramba	163
+TZ	Magugu	162
+TZ	Matundasi	161
+TZ	Sokoni	161
+TZ	Sepuka	160
+TZ	Luchingu	159
+TZ	Igurusi	158
+TZ	Liwale	158
+TZ	Manyoni	158
+TZ	Mhalamba	158
+TZ	Sirari	158
+TZ	Chimala	158
+TZ	Shelui	158
+TZ	Kakonko	157
+TZ	Uvinza	157
+TZ	Nyalikungu	157
+TZ	Matai	155
+TZ	Itigi	155
+TZ	Ruaha	155
+TZ	Makongolosi	154
+TZ	Old Shinyanga	154
+TZ	Mkoani	154
+TZ	Mgandu	154
+TZ	Songwa	154
+TZ	Kiomboi	153
+TZ	Kilindoni	153
+TZ	Mwadui	153
+TZ	Nangomba	152
+TZ	Urunda	152
+TZ	Kingori	151
+TZ	Igugunu	151
+TZ	Chala	150
+TZ	Lalago	150
+TZ	Kigonsera	149
+TZ	Tinde	149
+TZ	Rulenge	149
+TZ	Maswa	148
+TZ	Mwanhuzi	147
+TZ	Mhango	147
+TZ	Kilwa Masoko	147
+TZ	Katesh	146
+TZ	Kiwira	146
+TZ	Isaka	145
+UA	Kyiv	1718
+UA	Kharkiv	1197
+UA	Odesa	1008
+UA	Dnipro	984
+UA	Donetsk	950
+UA	Lviv	847
+UA	Zaporizhzhya	843
+UA	Kryvyy Rih	777
+UA	Sevastopol	740
+UA	Mykolayiv	686
+UA	Saltivka	632
+UA	Luhansk	631
+UA	Vinnytsya	608
+UA	Desna	607
+UA	Dniprovskyi	598
+UA	Darnytsya	586
+UA	Svyatoshyn	583
+UA	Makiyivka	582
+UA	Simferopol	580
+UA	Obolon	563
+UA	Chernihiv	534
+UA	Kherson	533
+UA	Poltava	532
+UA	Solomyansk	530
+UA	Khmelnytskyi	524
+UA	Cherkasy	522
+UA	Chernivtsi	515
+UA	Zhytomyr	511
+UA	Sumy	510
+UA	Holosiyiv	501
+UA	Rivne	495
+UA	Horlivka	490
+UA	Kamyanske	476
+UA	Ternopil	475
+UA	Kropyvnytskyy	469
+UA	Kremenchuk	467
+UA	Lutsk	465
+UA	Bila Tserkva	455
+UA	Rayon KTZ	447
+UA	Podil	445
+UA	Verhunskyi	431
+UA	Tsentralnyi	424
+UA	Rutchenkivskyi	410
+UA	Fortechnyi	409
+UA	Pechersk	407
+UA	Avtozavodskyi	397
+UA	Sykhiv	389
+UA	Zarichnyi	388
+UA	Kerch	386
+UA	Melitopol	386
+UA	Shevchenko	384
+UA	Kramatorsk	384
+UA	Kovpakivskyi	377
+UA	Kyivskyi	373
+UA	Vilkhivskyi	355
+UA	Livoberezhnyi	350
+UA	Cheremushky	346
+UA	Mariupol	346
+UA	Smolyanskyi	342
+UA	Uzhhorod	340
+UA	Brovary	331
+UA	Hirnytskyi	327
+UA	Berdyansk	326
+UA	Yevpatoriya	326
+UA	Alchevsk	326
+UA	Nikopol	324
+UA	Slovyansk	324
+UA	Pozniaky	323
+UA	Kalynivskyi	321
+UA	Chumakivskyi	321
+UA	Kindrativskyi	319
+UA	Kalmiuskyi	319
+UA	Pavlohrad	318
+UA	Oleksiyivka	317
+UA	Shulyavka	316
+UA	Yuzivskyi	307
+UA	Lysychansk	306
+UA	Bohodukhivskyi	301
+UA	Lukyanivka	300
+UA	Tatarka	300
+UA	Podilskyi	294
+UA	Mukachevo	293
+UA	Voznesenskyi	292
+UA	Konotop	291
+UA	Voskresenka	290
+UA	Uman	286
+UA	Berestovskyi	284
+UA	Bakhmut	284
+UA	Khrustalnyi	282
+UA	Yalta	277
+UA	Yenakiyeve	277
+UA	Oleksandriya	276
+UA	Kryukiv	275
+UA	Tekstylnyk	274
+UA	Drohobych	271
+UA	Kadiyivka	271
+UA	Shostka	271
+UA	Berdychiv	270
+UA	Nyvky	268
+UA	Shakhtarsk	268
+UA	Prymorskyi	266
+UA	Samar	266
+UA	Mykytivskyi	265
+UA	Izmayil	264
+UA	Feodosiya	262
+UA	Kovel	260
+UA	Kostyantynivka	260
+UA	Nizhyn	259
+UA	Smila	258
+UA	Irpin	255
+UA	Kalush	255
+UA	Borshchahivka	255
+UA	Chokolivka	255
+UA	Vynohradar	255
+UA	Sheptytskyi	254
+UA	Boryspil	253
+UA	Dovzhansk	250
+UA	Pervomaysk	250
+UA	Inhulets	249
+UA	Korosten	248
+UA	Stryi	248
+UA	Kolomyia	247
+UA	Pokrovsk	245
+UA	Khartsyzk	237
+UA	Zvyahel	236
+UA	Snizhne	236
+UA	Rubizhne	235
+UA	Lozova	232
+UA	Druzhkivka	232
+UA	Chystyakove	231
+UA	Sotsmisto	231
+UA	Enerhodar	230
+UA	Pryluky	229
+UA	Hruzkyi	229
+UA	Antratsyt	228
+UA	Bosse	224
+UA	Novovolynsk	223
+UA	Sorokyne	222
+UA	Okhtyrka	217
+UA	Myrnohrad	215
+UA	Berezniaky	214
+UA	Izyum	214
+UA	Nova Darnytsya	214
+UA	Rovenky	213
+UA	Marhanets	212
+UA	Bryanka	212
+UA	Lubny	211
+UA	Nova Kakhovka	211
+UA	Fastiv	210
+UA	Molodizhnyi	210
+UG	Kampala	1296
+UG	Nansana	730
+UG	Kira	680
+UG	Bunamwaya	643
+UG	Kyengera	534
+UG	Mbarara	470
+UG	Kasangati	456
+UG	Mukono	437
+UG	Njeru	423
+UG	Gulu	421
+UG	Katabi	393
+UG	Kajansi	368
+UG	Lugazi	358
+UG	Hoima	350
+UG	Mubende	349
+UG	Lira	345
+UG	Ibanda	343
+UG	Masaka	341
+UG	Kasese	340
+UG	Mbale	334
+UG	Masindi	332
+UG	Mityana	324
+UG	Entebbe	320
+UG	Jinja	305
+UG	Wakiso	296
+UG	Rutoma	293
+UG	Bwizibwera	281
+UG	Kotido	275
+UG	Arua	269
+UG	Kamuli	260
+UG	Apac	260
+UG	Iganga	256
+UG	Busia	255
+UG	Koboko	254
+UG	Soroti	247
+UG	Fort Portal	247
+UG	Mpondwe	242
+UG	Kitgum	239
+UG	Kabale	231
+UG	Kapchorwa	226
+UG	Mpigi	222
+UG	Luwero	222
+UG	Tororo	220
+UG	Yumbe	218
+UG	Bugembe	214
+UG	Ishaka	209
+UG	Kumi	209
+UG	Kasanje	206
+UG	Pallisa	206
+UG	Nebbi	203
+UG	Paidha	194
+UG	Rukungiri	193
+UG	Adjumani	193
+UG	Buyale	192
+UG	Bugiri	190
+UG	Kakira	189
+UG	Isingiro	185
+UG	Nakaloke	184
+UG	Busesa	181
+UG	Wobulenzi	176
+UG	Nyachera	175
+UG	Kayunga	173
+UG	Buyende	172
+UG	Bombo	172
+UG	Kyegegwa	171
+UG	Budaka	171
+UG	Kasaali	170
+UG	Pakwach	169
+UG	Kyenjojo	169
+UG	Kakiri	168
+UG	Kagadi	167
+UG	Muhorro	166
+UG	Bukuya	164
+UG	Lukaya	160
+UG	Kasozi	157
+UG	Abim	156
+UG	Buwenge	156
+UG	Anaka	155
+UG	Butaleja	155
+UG	Kamwenge	155
+UG	Dokolo	154
+UG	Opit	152
+UG	Rubanda	151
+UG	Namutumba	150
+UG	Namasuba	150
+UG	Kiboga	150
+UG	Bundibugyo	149
+UG	Namayumba	149
+UG	Kigumba	148
+UG	Kihihi	148
+UG	Kiziba	146
+UG	Ntungamo	145
+UG	Malaba	144
+UG	Mayuge	144
+UG	Kaliro	143
+UG	Lwakyomba	143
+UG	Mabare	142
+UG	Iryango	141
+UG	Nyahuka	140
+UG	Buhimba	140
+UG	Magamaga	140
+UG	Kinoni	139
+UG	Sironko	139
+UG	Budadiri	139
+UG	Butemba	137
+UG	Moyo	137
+UG	Rwiimi	136
+UG	Buikwe	136
+UG	Kisinga	135
+UG	Katoke	135
+UG	Kikube	135
+UG	Kireka	134
+UG	Kisoro	133
+UG	Ngora	133
+UG	Butunduzi	133
+UG	Namavundu	132
+UG	Kasanda	130
+UG	Busolwe	130
+UG	Nyamunuka	130
+UG	Gombe	129
+UG	Kanungu	129
+UG	Bukomero	128
+UG	Kyarusozi	128
+UG	Lyantonde	128
+UG	Moroto	128
+UG	Buhesi	126
+UG	Kyazanga	126
+UG	Manafwa	126
+UG	Kakumiro	126
+UG	Kazo	126
+UG	Busembatia	126
+UG	Kyamahungu	126
+UG	Kasambya	125
+UG	Kalisizo	123
+UG	Lwengo	123
+UG	Amudat	122
+UG	Hima	122
+UG	Kebisoni	122
+US	Los Angeles	1955
+US	Brooklyn	1654
+US	Chicago	1632
+US	Queens	1522
+US	Houston	1521
+US	Phoenix	1285
+US	Philadelphia	1255
+US	San Antonio	1236
+US	Manhattan	1220
+US	San Diego	1185
+US	The Bronx	1177
+US	Dallas	1152
+US	Jacksonville	1005
+US	Fort Worth	1004
+US	San Jose	999
+US	Austin	987
+US	Columbus	956
+US	Charlotte	955
+US	Indianapolis	942
+US	San Francisco	910
+US	Seattle	884
+US	Denver	854
+US	Washington	830
+US	Nashville	830
+US	Oklahoma City	825
+US	El Paso	824
+US	Boston	809
+US	Portland	808
+US	Detroit	804
+US	Las Vegas	801
+US	Memphis	796
+US	Louisville	790
+US	Baltimore	765
+US	South Boston	756
+US	Albuquerque	751
+US	Milwaukee	751
+US	Tucson	737
+US	Fresno	736
+US	Sacramento	725
+US	Atlanta	715
+US	Miami	698
+US	Omaha	697
+US	Raleigh	694
+US	Kansas City	689
+US	Long Beach	689
+US	Mesa	687
+US	Staten Island	685
+US	Virginia Beach	674
+US	Oakland	648
+US	Tampa	644
+US	Tulsa	643
+US	Minneapolis	641
+US	Wichita	629
+US	Arlington	623
+US	Bakersfield	611
+US	Cleveland	604
+US	New Orleans	602
+US	Aurora	600
+US	Honolulu	592
+US	Anaheim	592
+US	West Raleigh	582
+US	Orlando	579
+US	Lexington	566
+US	Riverside	563
+US	Corpus Christi	562
+US	Cincinnati	558
+US	Santa Ana	557
+US	Stockton	553
+US	Pittsburgh	552
+US	Saint Paul	551
+US	Lincoln	543
+US	Anchorage	538
+US	Meads	537
+US	Henderson	534
+US	Greensboro	534
+US	Plano	533
+US	Newark	531
+US	Madison	529
+US	St. Louis	529
+US	Chula Vista	516
+US	Toledo	515
+US	Jersey City	514
+US	Reno	514
+US	Chandler	511
+US	Fort Wayne	510
+US	Buffalo	508
+US	Durham	508
+US	St. Petersburg	507
+US	Irvine	507
+US	Laredo	506
+US	Lubbock	499
+US	Gilbert	498
+US	Tri-Cities	494
+US	Winston-Salem	491
+US	Glendale	490
+US	Norfolk	488
+US	Hialeah	487
+US	Garland	487
+US	Scottsdale	487
+US	Irving	486
+US	Boise	485
+US	Chesapeake	485
+US	Fremont	482
+US	Spokane	479
+US	Baton Rouge	477
+US	Richmond	476
+US	Paradise	472
+US	Tacoma	472
+US	Jamaica	466
+US	San Bernardino	465
+US	Huntsville	464
+US	Des Moines	463
+US	Fontana	461
+US	Modesto	460
+US	Rochester	458
+US	Maryvale	456
+US	Oxnard	455
+US	Worcester	454
+US	Moreno Valley	452
+US	Little Rock	450
+US	Fayetteville	449
+US	Tallahassee	449
+US	Yonkers	448
+US	Cypress	448
+US	Amarillo	446
+US	Akron	444
+US	Vancouver	443
+US	Birmingham	443
+US	Montgomery	442
+US	Grand Rapids	442
+US	Peoria	437
+US	Providence	437
+US	Knoxville	437
+US	Sunrise Manor	435
+US	Grand Prairie	433
+US	Shreveport	433
+US	Brownsville	432
+US	Overland Park	432
+US	Newport News	432
+US	Mobile	428
+US	Santa Clarita	427
+US	Chattanooga	426
+US	East Flatbush	422
+US	Spring Valley	422
+US	Santa Rosa	422
+US	Eugene	420
+US	Tempe	419
+US	Oceanside	419
+US	Salem	419
+US	Garden Grove	419
+UY	Montevideo	1127
+UY	Salto	316
+UY	Paysandú	271
+UY	Las Piedras	264
+UY	Rivera	254
+UY	Maldonado	236
+UY	Tacuarembó	228
+UY	Melo	226
+UY	Mercedes	206
+UY	Artigas	205
+UY	Minas	195
+UY	Durazno	184
+UY	Florida	180
+UY	Barros Blancos	178
+UY	San Carlos	166
+UY	Rocha	160
+UY	Pando	155
+UY	Fray Bentos	153
+UY	Trinidad	146
+UY	La Paz	141
+UY	Canelones	140
+UY	Carmelo	134
+UY	Dolores	131
+UY	Young	129
+UY	Santa Lucía	128
+UY	Progreso	127
+UZ	Tashkent	1406
+UZ	Andijon	865
+UZ	Namangan	845
+UZ	Samarkand	771
+UZ	Yunusobod	593
+UZ	Nukus	577
+UZ	Fergana	547
+UZ	Bukhara	529
+UZ	Qarshi	528
+UZ	Chilanzar	511
+UZ	Angren	437
+UZ	Tirmiz	428
+UZ	Jizzax	423
+UZ	Chirchiq	403
+UZ	Urganch	381
+UZ	Navoiy	380
+UZ	Shahrisabz	378
+UZ	Olmaliq	365
+UZ	Xiva	339
+UZ	Sergeli	325
+UZ	Chust	317
+UZ	Bekobod	311
+UZ	Beshariq	311
+UZ	Quvasoy	311
+UZ	Guliston	301
+UZ	Qŭnghirot	283
+UZ	Denov	280
+UZ	Shahrixon	267
+UZ	Koson	262
+UZ	Beruniy	257
+UZ	Urgut Shahri	256
+UZ	Kogon Shahri	250
+UZ	Asaka	249
+UZ	Yangiyŭl	248
+UZ	Parkent	245
+UZ	Chortoq	231
+UZ	Tŭytepa	227
+UZ	Gurlan	226
+UZ	Kosonsoy	226
+UZ	Quva	215
+UZ	Yangiyer	210
+UZ	Xonobod	210
+UZ	Kitob	202
+UZ	Oqtosh	196
+UZ	Ohangaron	194
+UZ	Dashtobod	191
+UZ	Piskent	187
+UZ	Rishton	187
+UZ	Paxtaobod	185
+UZ	Manghit	182
+UZ	Qorasuv	182
+UZ	Oyim	181
+UZ	Nurota	180
+UZ	Bektemir	177
+UZ	Muborak	173
+UZ	Uychi	172
+UZ	Sirdaryo	170
+UZ	Toshbuloq	169
+UZ	Pop	167
+UZ	Qibray	167
+UZ	Iskandar	166
+UZ	Shovot	164
+UZ	Boysun	164
+UZ	Uchkuduk	164
+UZ	Salor	163
+UZ	Haqqulobod	162
+UZ	Dardoq	161
+UZ	Oltiariq	160
+UZ	Yangiobod	158
+UZ	Yaypan	158
+UZ	Gagarin Shahri	158
+UZ	Zafar	157
+UZ	Chinobod	155
+UZ	Jalolquduq	155
+UZ	Chinoz	154
+UZ	Juma Shahri	147
+UZ	Kirguli	143
+UZ	Sultonobod	141
+UZ	Chiroqchi	139
+UZ	Beshkent	137
+UZ	Toshloq	136
+UZ	Vobkent Shahri	133
+UZ	Hazorasp	133
+UZ	Yangirabot	130
+UZ	Druzhba	130
+UZ	Chelak	129
+VC	Kingstown	157
+VC	Calliaqua	156
+VE	Caracas	1732
+VE	Maracaibo	1324
+VE	Valencia	1273
+VE	Barquisimeto	1114
+VE	Ciudad Guayana	989
+VE	Barcelona	903
+VE	Maturín	805
+VE	Maracay	682
+VE	Ciudad Bolívar	642
+VE	Cumaná	637
+VE	Barinas	630
+VE	Petare	604
+VE	Cabimas	593
+VE	Turmero	587
+VE	Mérida	548
+VE	San Cristóbal	538
+VE	Alto Barinas	533
+VE	Los Teques	502
+VE	Guarenas	499
+VE	Coro	497
+VE	Valera	495
+VE	Baruta	494
+VE	Ciudad Ojeda	490
+VE	Guatire	477
+VE	El Tigre	472
+VE	Porlamar	465
+VE	San Felipe	454
+VE	Guacara	446
+VE	Acarigua	434
+VE	Cúa	427
+VE	Araure	426
+VE	Lander	420
+VE	Puerto Cabello	417
+VE	Calabozo	411
+VE	Carúpano	409
+VE	El Vigía	403
+VE	El Limón	385
+VE	Punto Fijo	376
+VE	Anaco	373
+VE	Táriba	372
+VE	Machiques	364
+VE	Charallave	359
+VE	Palo Negro	359
+VE	La Victoria	356
+VE	Carora	349
+VE	Ejido	348
+VE	La Concepción	347
+VE	San Carlos	347
+VE	Cagua	345
+VE	Mariara	341
+VE	Tinaquillo	340
+VE	Punta Cardón	338
+VE	Yaritagua	337
+VE	Upata	336
+VE	Guanare	335
+VE	Cabudare	320
+VE	Los Rastrojos	317
+VE	Tucupita	316
+VE	Rubio	305
+VE	Concepción	304
+VE	San Timoteo	285
+VE	Güigüe	284
+VE	El Cafetal	283
+VE	Biruaca	277
+VE	El Tocuyo	274
+VE	Zaraza	272
+VE	Socopó	269
+VE	Trujillo	267
+VE	Chivacoa	265
+VE	San Joaquín	264
+VE	Tacarigua	264
+VE	Boconó	263
+VE	Cantaura	262
+VE	Morón	261
+VE	Pampatar	255
+VE	Chacao	254
+VE	Guasdualito	254
+VE	Colón	250
+VE	La Fría	248
+VE	Mene Grande	246
+VE	Pampán	244
+VE	El Hatillo	240
+VE	La Dolorita	238
+VE	Ureña	238
+VE	San Rafael	236
+VE	Villa Bruzual	235
+VE	San Josecito	234
+VE	Nirgua	233
+VE	Cocorote	230
+VE	Maiquetía	229
+VE	Caucagüito	229
+VE	Ciudad Bolivia	229
+VE	Ciudad Piar	228
+VE	Barinitas	227
+VE	Quíbor	227
+VE	San Mateo	225
+VE	Tovar	220
+VE	Palmira	219
+VE	Lecherías	219
+VE	Santa Bárbara	214
+VE	Achaguas	213
+VE	Lagunillas	210
+VE	Píritu	209
+VE	Caripito	208
+VE	Las Tejerías	208
+VE	Tucupido	206
+VE	Cariaco	204
+VE	Higuerote	203
+VE	Pariaguán	202
+VE	Carrizal	202
+VE	Capacho Nuevo	200
+VE	Güiria	200
+VE	Duaca	199
+VE	Sabaneta	199
+VE	Tinaco	195
+VE	Caraballeda	194
+VE	Puerto Píritu	194
+VE	Tumeremo	194
+VE	La Grita	194
+VE	Guanarito	193
+VE	Temblador	191
+VE	Sanare	189
+VE	Pampanito	189
+VE	Aroa	188
+VE	Santa Ana	188
+VE	La Asunción	187
+VE	La Guardia	186
+VE	Bejuma	186
+VE	Tucacas	185
+VE	Caja Seca	185
+VE	Ospino	183
+VE	Miranda	181
+VE	Santa Rita	178
+VE	Caucagua	178
+VE	El Sombrero	178
+VE	Mamporal	176
+VE	Soledad	173
+VE	Montalbán	172
+VE	Juan Griego	168
+VE	Dabajuro	168
+VE	Guasipati	167
+VE	Elorza	167
+VE	Urachiche	164
+VE	Encontrados	162
+VE	Cumanacoa	161
+VE	Motatán	159
+VE	Coloncito	159
+VE	La Guaira	159
+VE	Guama	157
+VE	Barrancas	156
+VI	Saint Croix	225
+VN	Hanoi	2838
+VN	Haiphong	1620
+VN	Cần Thơ	1228
+VN	Huế	1175
+VN	Da Nang	1130
+VN	Biên Hòa	1128
+VN	Thanh Hóa	922
+VN	Vinh	889
+VN	Thuận An	767
+VN	Nha Trang	761
+VN	Chợ Lớn	749
+VN	Bình Thạnh	743
+VN	Thủ Đức	724
+VN	Qui Nhon	721
+VN	Vũng Tàu	682
+VN	Dĩ An	680
+VN	Rạch Giá	678
+VN	Bắc Giang	671
+VN	Nam Định	669
+VN	Thái Nguyên	648
+VN	Việt Trì	644
+VN	Quận Mười	632
+VN	Đống Đa	610
+VN	Bến Cát	604
+VN	Long Bien	590
+VN	Gia Lâm	556
+VN	An Nhơn	555
+VN	Nghi Sơn	550
+VN	Phu Quoc	543
+VN	Thanh Xuân	542
+VN	Cầu Giấy	541
+VN	Bắc Ninh	536
+VN	Phú Mỹ	536
+VN	Long Xuyên	535
+VN	Ba Vì	532
+VN	Quảng Ngãi	528
+VN	Quận Sáu	521
+VN	Mỹ Tho	520
+VN	Hạ Long	520
+VN	Hà Tĩnh	516
+VN	Ðà Lạt	508
+VN	Xuân Lộc	503
+VN	Hải Dương	491
+VN	Phổ Yên	481
+VN	Sơn Tây	480
+VN	Ninh Hòa	480
+VN	Phan Thiết	478
+VN	Điện Bàn	476
+VN	Cà Mau	476
+VN	Ba Dinh	471
+VN	Sóc Trăng	471
+VN	Chí Linh	469
+VN	Quận Ba	469
+VN	Tân An	464
+VN	Sa Dec	463
+VN	Cao Lãnh	460
+VN	Việt Yên	454
+VN	Kon Tum	454
+VN	Thanh Khê	449
+VN	Lạng Sơn	447
+VN	Thuận Thanh	447
+VN	Quận Bốn	446
+VN	Cẩm Phả	436
+VN	Quận Năm	433
+VN	Vĩnh Châu	429
+VN	Phúc Yên	424
+VN	Phú Quốc	424
+VN	Tân Châu	419
+VN	Long Khánh	414
+VN	Bảo Lộc	413
+VN	Tây Hồ	410
+VN	Đồng Xoài	410
+VN	Tam Kỳ	406
+VN	Ðông Hà	405
+VN	Trảng Bàng	402
+VN	Đưc Trọng	402
+VN	La Gi	401
+VN	Trà Vinh	400
+VN	Thốt Nốt	398
+VN	Bạc Liêu	395
+VN	Tuy Hòa	395
+VN	Đức Phổ	395
+VN	Cần Giuộc	390
+VN	Kỳ Anh	388
+VN	Hòa Thành	384
+VN	Cam Ranh	383
+VN	Giá Rai	381
+VN	Tịnh Biên	378
+VN	Cai Lậy	378
+VN	Vĩnh Long	371
+VN	Phủ Lý	370
+VN	Hoàn Kiếm	368
+VN	Tây Ninh	368
+VN	Đồng Hới	366
+VN	Hải Châu	363
+VN	Lào Cai	361
+VN	Sầm Sơn	360
+VN	Ô Môn	360
+VN	Buôn Hồ	358
+VN	Chũ	358
+VN	Bến Tre	353
+VN	Chơn Thành	348
+VN	Bồ Đề	346
+VN	Hòa Cường	345
+VN	Vĩnh Yên	345
+VN	Bắc Quang	345
+VN	Hưng Yên	344
+VN	Kiến An	344
+VN	Nghi Xuân	344
+VN	Cờ Đỏ	341
+VN	Mỹ Hào	340
+VN	Phong Điền	339
+VN	Pleiku	338
+VN	Bình Thủy	337
+VN	Hoàng Mai	337
+VN	Gò Vấp	333
+VN	Thới Lai	331
+VN	Móng Cái	329
+VN	Yên Vinh	327
+VN	Ba Đồn	326
+VN	Sơn La	326
+VN	Hòa Bình	324
+VN	Tuyên Quang	323
+VN	Ngã Bảy	318
+VN	Hồng Ngự	318
+VN	Yên Bái	317
+VN	Hà Tiên	317
+VN	Vĩnh Thạnh	314
+VN	Gò Công	313
+VN	Nghĩa Đô	311
+VN	Hương Thủy	309
+VN	Bình Minh	308
+VN	Sông Cầu	307
+VN	Phú Thọ	303
+VN	Bạch Mai	302
+VN	Tân Bình	299
+VN	Thượng Cát	296
+VN	Sơn Trà	295
+VN	Vĩnh Tuy	294
+VN	Cái Răng	294
+VN	Sóc Sơn	292
+VN	Gia Nghĩa	292
+VN	Cam Lộ	289
+VN	An Hải	287
+VN	An Khê	286
+VN	Lai Vung	284
+VN	Cung Kiệm	283
+VN	Cẩm Lệ	281
+VN	Yên Hòa	278
+VN	Thanh Liệt	276
+VU	Port-Vila	189
+WS	Apia	201
+XK	Pristina	742
+XK	Prizren	414
+XK	Mitrovicë	327
+XK	Gjakovë	307
+XK	Suva Reka	269
+XK	Ferizaj	244
+XK	Glogovac	242
+XK	Gjilan	228
+XK	Deçan	225
+XK	Pejë	221
+XK	Vitina	217
+XK	Istok	200
+XK	Dragash	187
+XK	Podujeva	187
+XK	Shtime	187
+XK	Vushtrri	175
+XK	Orahovac	148
+XK	Llazicë	141
+XK	Leposaviq	138
+XK	Zvečan	130
+XK	Kosovo Polje	127
+YE	Sanaa	1392
+YE	Aden	1039
+YE	Taiz	970
+YE	Ibb	878
+YE	Al Ḩudaydah	857
+YE	Mukalla	771
+YE	Dhamār	400
+YE	Sayyān	263
+YE	Zabīd	229
+YE	Sa'dah	228
+YE	Bājil	220
+YE	Ḩajjah	209
+YE	Al Bayda	194
+YE	Ataq	193
+YE	Yarīm	182
+YE	Saḩar	178
+YE	Laḩij	153
+YE	Zinjibār	141
+YE	Al Ḩazm	135
+YE	Ma'rib	130
+YE	Mocha	130
+YT	Mamoudzou	234
+YT	Koungou	135
+YT	Labattoir	133
+YT	Kaouéni	131
+YT	Mtsapéré	126
+YT	Dzaoudzi	124
+ZA	Johannesburg	3069
+ZA	Cape Town	2185
+ZA	Durban	1827
+ZA	Pretoria	1454
+ZA	Soweto	1302
+ZA	Gqeberha	1025
+ZA	Soshanguve	934
+ZA	Evaton	852
+ZA	Benoni	778
+ZA	Bloemfontein	746
+ZA	Thembisa	715
+ZA	East London	692
+ZA	Vereeniging	689
+ZA	Boksburg	667
+ZA	Welkom	657
+ZA	Newcastle	636
+ZA	Krugersdorp	615
+ZA	Rustenburg	611
+ZA	Emalahleni	611
+ZA	Diepsloot	592
+ZA	Randburg	581
+ZA	Roodepoort	571
+ZA	Botshabelo	557
+ZA	Brakpan	553
+ZA	Kariega	539
+ZA	Polokwane	522
+ZA	Germiston	506
+ZA	Richards Bay	503
+ZA	Vanderbijlpark	497
+ZA	Athlone	487
+ZA	Paarl	487
+ZA	Centurion	486
+ZA	Klerksdorp	476
+ZA	Somerset West	475
+ZA	Mdantsane	453
+ZA	Middelburg	443
+ZA	George	434
+ZA	Springs	432
+ZA	Ivory Park	429
+ZA	Carletonville	427
+ZA	Alexandra	424
+ZA	Potchefstroom	422
+ZA	Mthatha	406
+ZA	KwaDukuza	401
+ZA	Westonaria	396
+ZA	Etwatwa	390
+ZA	Vryheid	387
+ZA	Pinetown	380
+ZA	Ladysmith	379
+ZA	eMbalenhle	377
+ZA	Kimberley	377
+ZA	Nigel	375
+ZA	Mpumalanga	374
+ZA	Bhisho	371
+ZA	Sasolburg	369
+ZA	Randfontein	366
+ZA	Worcester	357
+ZA	Ntuzuma	354
+ZA	Virginia	350
+ZA	Brits	350
+ZA	Alberton	349
+ZA	Queenstown	344
+ZA	Kroonstad	342
+ZA	Somaroboro	338
+ZA	Hammanskraal	336
+ZA	Mabopane	333
+ZA	Mbombela	332
+ZA	Orkney	332
+ZA	Phalaborwa	331
+ZA	Thohoyandou	327
+ZA	Tokoza	326
+ZA	Standerton	318
+ZA	Mokopane	318
+ZA	Ermelo	317
+ZA	Stellenbosch	310
+ZA	Kutloanong	308
+ZA	Stilfontein	305
+ZA	Qonce	305
+ZA	Delmas	303
+ZA	Grahamstown	303
+ZA	Bethlehem	302
+ZA	Ga-Rankuwa	302
+ZA	Bela Bela	300
+ZA	Midrand	296
+ZA	Heidelberg	293
+ZA	Dundee	291
+ZA	Piet Retief	290
+ZA	Phuthaditjhaba	290
+ZA	Atlantis	288
+ZA	Mossel Bay	281
+ZA	Mafikeng	278
+ZA	Mmabatho	277
+ZA	Odendaalsrus	276
+ZA	Oudtshoorn	271
+ZA	Bethal	270
+ZA	Thaba Nchu	270
+ZA	Bothaville	268
+ZA	Upington	267
+ZA	Parys	267
+ZA	Knysna	262
+ZA	Saldanha	261
+ZA	Barberton	261
+ZA	Lichtenburg	257
+ZA	Tongaat	255
+ZA	Graaff Reinet	251
+ZA	Fochville	250
+ZA	Kokstad	248
+ZA	Fort Beaufort	242
+ZA	Ekangala	241
+ZA	Kraaifontein	241
+ZA	Hermanus	237
+ZA	Vryburg	236
+ZA	Wellington	236
+ZA	Viljoenskroon	234
+ZA	Durbanville	233
+ZA	Kwaggafontein	232
+ZA	Mondlo	232
+ZA	Butterworth	230
+ZA	Port Shepstone	230
+ZA	Trichardt	230
+ZA	Nkowakowa	227
+ZA	Musina	226
+ZA	Modimolle	224
+ZA	Letlhabile	223
+ZA	Lydenburg	223
+ZA	Mankweng	222
+ZA	Ficksburg	222
+ZA	Wolmaransstad	222
+ZA	Edenvale	222
+ZA	eSikhaleni	222
+ZA	Matsulu	217
+ZA	Kuils River	216
+ZA	Balfour	214
+ZA	Vredenburg	214
+ZA	Beaufort West	212
+ZA	Aliwal North	211
+ZA	Siyabuswa	210
+ZA	Cradock	210
+ZA	Volksrust	208
+ZA	Malmesbury	207
+ZA	Mkhuhlu	207
+ZA	Wesselsbron	206
+ZA	Lebowakgomo	205
+ZA	Ceres	204
+ZA	Senekal	199
+ZA	Leslie	199
+ZA	Phola	195
+ZA	Mandeni	194
+ZA	Grabouw	194
+ZA	Lukwatini	193
+ZM	Lusaka	1487
+ZM	Kitwe	816
+ZM	Ndola	792
+ZM	Chipata	572
+ZM	Solwezi	549
+ZM	Kabwe	537
+ZM	Chingola	507
+ZM	Luanshya	440
+ZM	Kasama	424
+ZM	Livingstone	422
+ZM	Mansa	413
+ZM	Mufulira	411
+ZM	Chunga	340
+ZM	Chililabombwe	337
+ZM	Mongu	334
+ZM	Mazabuka	323
+ZM	Kafue	323
+ZM	Kalulushi	323
+ZM	Choma	315
+ZM	Namalombwe	313
+ZM	Nakonde	302
+ZM	Kapiri Mposhi	288
+ZM	Madido	284
+ZM	Nchelenge	279
+ZM	Mpika	252
+ZM	Monze	246
+ZM	Petauke	241
+ZM	Chongwe	240
+ZM	Mpulungu	235
+ZM	Samfya	227
+ZM	Mumbwa	222
+ZM	Mkushi	214
+ZM	Katete	213
+ZM	Lundazi	212
+ZM	Mbala	206
+ZM	Chisankane	203
+ZM	Kansanshi	202
+ZM	Chinsali	197
+ZM	Kaputa	189
+ZM	Chirundu	188
+ZM	Chambishi	187
+ZM	Kaoma	185
+ZM	Isoka	178
+ZM	Kawambwa	177
+ZM	Kalomo	175
+ZM	Mporokoso	174
+ZM	Serenje	174
+ZM	Sesheke	173
+ZM	Kasempa	170
+ZM	Manyama	170
+ZM	Luwingu	169
+ZM	Mapalo	164
+ZM	Siavonga	164
+ZM	Zambezi	164
+ZM	Mufumbwe	160
+ZM	Mwinilunga	159
+ZM	Mpongwe	159
+ZM	Itezhi-Tezhi	150
+ZM	Maamba	147
+ZM	Lusaka West	147
+ZM	Senanga	144
+ZM	Ntandabale	142
+ZM	Palabana	141
+ZM	Lukulu	139
+ZM	Manyinga	139
+ZM	Nyimba	139
+ZM	Chavuma	137
+ZM	Sinda	137
+ZM	Kalabo	136
+ZM	Chisasa	131
+ZM	Nampundwe	128
+ZM	Mwansabombwe	127
+ZM	Namwala	125
+ZM	Sinazongwe	123
+ZM	Chiengi	123
+ZM	Kabompo	123
+ZW	Harare	1242
+ZW	Bulawayo	816
+ZW	Chitungwiza	609
+ZW	Mutare	474
+ZW	Epworth	454
+ZW	Gweru	398
+ZW	Kwekwe	346
+ZW	Kadoma	343
+ZW	Ruwa	307
+ZW	Chinhoyi	301
+ZW	Masvingo	300
+ZW	Norton	295
+ZW	Marondera	257
+ZW	Chegutu	257
+ZW	Zvishavane	244
+ZW	Beitbridge	242
+ZW	Bindura	224
+ZW	Redcliff	204
+ZW	Chiredzi	200
+ZW	Hwange	199
+ZW	Rusape	195
+ZW	Karoi	194
+ZW	Victoria Falls	188
+ZW	Chipinge	187
+ZW	Gokwe	182
+ZW	Kariba	166
+ZW	Gwanda	163
+ZW	Shurugwi	153
+ZW	Mvurwi	125

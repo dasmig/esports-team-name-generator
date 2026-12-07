@@ -1,0 +1,10 @@
+# Full-name forms (design section 5.5). weight: the share among the 234 organisations named on the 25 Majors' Wikipedia pages (Milestone 1, measured), 'alone' an upper bound; '{} Club' and '{}.gg' from Wikidata's esports teams of all games (Club and FC 1%, .GG under 1%). Shapes that are already full (club, phrase, joke, latin, the_group, sponsor) take only 'alone'; an acronym takes its expansion.
+form	weight	shapes
+{}	0.65	*
+{} Gaming	0.13	word,compound,coined,alphanumeric,heritage,local
+Team {}	0.1	word,compound,coined,alphanumeric,heritage,local
+{} Esports	0.08	word,compound,coined,alphanumeric,heritage,local
+{} Team	0.03	coined,alphanumeric,local
+{} Clan	0.01	word,compound,coined,alphanumeric
+{} Club	0.005	word,coined,alphanumeric
+{}.gg	0.005	word,coined,alphanumeric

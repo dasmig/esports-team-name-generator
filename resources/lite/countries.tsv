@@ -1,0 +1,252 @@
+# Countries (design 3): Valve's region (model/util/region.js; an African country draws from Asia, the lowest-priority region, as an all-African roster would), else the continent; the local language of 1.0 spoken by 20% or more (country-generator's language shares)
+country	region	language	evidence
+AF	asia		valve
+AL	europe		valve
+DZ	europe		valve
+AS	asia		valve
+AD	europe	es	valve
+AO	asia	pt	valve_africa
+AI	americas		valve
+AQ	asia		valve
+AG	americas		valve
+AR	americas	es	valve
+AM	europe	ru	valve
+AW	americas		valve
+AU	asia		valve
+AT	europe		valve
+AZ	europe		valve
+BS	americas		valve
+BH	europe		valve
+BD	asia		valve
+BB	americas		valve
+BY	europe	ru	valve
+BE	europe		valve
+BZ	americas	es	valve
+BJ	asia		valve_africa
+BM	americas		valve
+BT	asia		valve
+BO	americas	es	valve
+BA	europe		valve
+BW	asia		valve_africa
+BV	asia		valve
+BR	americas	pt	valve
+IO	asia		valve
+VG	americas		valve
+BN	asia		valve
+BG	europe	ru	valve
+BF	asia		valve_africa
+BI	asia		valve_africa
+KH	asia		valve
+CM	asia		valve_africa
+CA	americas		valve
+CV	asia	pt	valve_africa
+BQ	americas		valve
+KY	americas		valve
+CF	asia		valve_africa
+TD	asia		valve_africa
+CL	americas	es	valve
+CN	asia	zh	valve
+CX	asia		valve
+CC	asia		valve
+CO	americas	es	valve
+KM	asia		valve_africa
+CG	asia		valve_africa
+CK	asia		valve
+CR	americas	es	valve
+HR	europe		valve
+CU	americas	es	valve
+CW	americas		valve
+CY	europe		valve
+CZ	europe		valve
+CD	asia		valve_africa
+DK	europe		valve
+DJ	asia		valve_africa
+DM	americas		valve
+DO	americas	es	valve
+EC	americas	es	valve
+EG	europe		valve
+SV	americas	es	valve
+GQ	asia	es	valve_africa
+ER	asia		valve_africa
+EE	europe	ru	valve
+SZ	asia		valve_africa
+ET	asia		valve_africa
+FK	americas		valve
+FO	europe		valve
+FJ	asia		valve
+FI	europe		valve
+FR	europe		valve
+GF	americas		valve
+PF	asia		valve
+TF	asia		valve
+GA	asia		valve_africa
+GM	asia		valve_africa
+GE	europe		valve
+DE	europe		valve
+GH	asia		valve_africa
+GI	europe	es	valve
+GR	europe		valve
+GL	americas		valve
+GD	americas		valve
+GP	americas		valve
+GU	asia		valve
+GT	americas	es	valve
+GG	europe		valve
+GN	asia		valve_africa
+GW	asia	pt	valve_africa
+GY	americas		valve
+HT	americas		valve
+HM	asia		valve
+HN	americas	es	valve
+HK	asia	zh	valve
+HU	europe		valve
+IS	europe		valve
+IN	asia		valve
+ID	asia		valve
+IR	asia		valve
+IQ	europe		valve
+IE	europe		valve
+IM	europe		valve
+IL	europe		valve
+IT	europe		valve
+CI	asia		valve_africa
+JM	americas		valve
+JP	asia	ja	valve
+JE	europe		valve
+JO	europe		valve
+KZ	europe	ru	valve
+KE	asia		valve_africa
+KI	asia		valve
+XK	europe		valve
+KW	europe		valve
+KG	asia	ru	valve
+LA	asia		valve
+LV	europe	ru	valve
+LB	europe		valve
+LS	asia		valve_africa
+LR	asia		valve_africa
+LY	europe		valve
+LI	europe		valve
+LT	europe	ru	valve
+LU	europe		valve
+MO	asia	zh	valve
+MG	asia		valve_africa
+MW	asia		valve_africa
+MY	asia		valve
+MV	asia		valve
+ML	asia		valve_africa
+MT	europe		valve
+MH	asia		valve
+MQ	americas		valve
+MR	asia		valve_africa
+MU	asia		valve_africa
+YT	asia		valve_africa
+MX	americas	es	valve
+FM	asia		valve
+MD	europe		valve
+MC	europe		valve
+MN	asia		valve
+ME	europe		valve
+MS	americas		valve
+MA	europe		valve
+MZ	asia	pt	valve_africa
+MM	asia		valve
+NA	asia		valve_africa
+NR	asia		valve
+NP	asia		valve
+NL	europe		valve
+NC	asia		valve
+NZ	asia		valve
+NI	americas	es	valve
+NE	asia		valve_africa
+NG	asia		valve_africa
+NU	asia		valve
+NF	asia		valve
+KP	asia		valve
+MK	europe		valve
+MP	asia		valve
+NO	europe		valve
+OM	europe		valve
+PK	asia		valve
+PW	asia		valve
+PS	europe		valve
+PA	americas	es	valve
+PG	asia		valve
+PY	americas		valve
+PE	americas	es	valve
+PH	asia	es	valve
+PN	asia		valve
+PL	europe	pl	valve
+PT	europe	pt	valve
+PR	americas	es	valve
+QA	europe		valve
+RO	europe		valve
+RU	europe	ru	valve
+RW	asia		valve_africa
+RE	asia		valve_africa
+BL	americas		valve
+SH	asia		valve_africa
+KN	americas		valve
+LC	americas		valve
+MF	americas		valve
+PM	americas		valve
+VC	americas		valve
+WS	asia		valve
+SM	europe		valve
+SA	europe		valve
+SN	asia		valve_africa
+RS	europe		valve
+SC	asia		valve_africa
+SL	asia		valve_africa
+SG	asia	zh	valve
+SX	americas		valve
+SK	europe		valve
+SI	europe		valve
+SB	asia		valve
+SO	asia		valve_africa
+ZA	asia		valve_africa
+GS	asia		valve
+KR	asia		valve
+SS	asia		valve_africa
+ES	europe	es	valve
+LK	asia		valve
+SD	asia		valve_africa
+SR	americas		valve
+SJ	europe	ru	valve
+SE	europe		valve
+CH	europe		valve
+SY	europe		valve
+ST	asia	pt	valve_africa
+TW	asia	zh	valve
+TJ	asia		valve
+TZ	asia		valve_africa
+TH	asia		valve
+TL	asia	pt	valve
+TG	asia		valve_africa
+TK	asia		valve
+TO	asia		valve
+TT	americas		valve
+TN	europe		valve
+TM	asia		valve
+TC	americas		valve
+TV	asia		valve
+TR	europe		valve
+UG	asia		valve_africa
+UA	europe	ru	valve
+AE	europe		valve
+GB	europe		valve
+US	americas		valve
+UM	asia		valve
+VI	americas		valve
+UY	americas	es	valve
+UZ	asia		valve
+VU	asia		valve
+VA	europe		valve
+VE	americas	es	valve
+VN	asia		valve
+WF	asia		valve
+EH	asia		valve_africa
+YE	europe		valve
+ZM	asia		valve_africa
+ZW	asia		valve_africa
+AX	europe		valve

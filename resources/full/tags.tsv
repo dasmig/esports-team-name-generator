@@ -1,0 +1,10 @@
+# Tag rules and lengths (design 5.4): the 99 bracket codes of the Majors' Wikipedia pages, a proxy for the teams' own tags; 11 codes that follow no rule left out
+kind	value	weight
+rule	prefix	32
+rule	initials	22
+rule	whole	19
+rule	consonants	12
+rule	syllables	3
+length	2	35
+length	3	54
+length	4	10

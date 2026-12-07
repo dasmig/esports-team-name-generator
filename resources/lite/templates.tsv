@@ -1,0 +1,78 @@
+# Curated: scripts/curated/templates.tsv (see its first line for the sources)
+shape	language	scope	template	full	weight
+word	en	*	{noun}		0.6
+word	en	*	{creature}		0.4
+compound	en	*	{adjective} {noun}		0.35
+compound	en	*	{adjective} {creature}		0.25
+compound	en	*	{noun}{noun}		0.15
+compound	en	*	{noun} {creature}		0.15
+compound	en	*	{cs_word} {creature}		0.1
+coined	en	*	{coined}		1
+acronym	en	*	{adjective} {noun}		0.25
+acronym	en	*	{adjective} {creature} {acronym_tail}		0.35
+acronym	en	*	{heritage_adj} {creature} {acronym_tail}		0.25
+acronym	en	*	{noun} {creature} {acronym_tail}		0.15
+alphanumeric	en	*	{L}{d}		0.25
+alphanumeric	en	*	{d}{l}		0.08
+alphanumeric	en	*	{L}{d}{d}		0.12
+alphanumeric	en	*	{L}{d}{L}		0.05
+alphanumeric	en	*	{d}{noun}		0.12
+alphanumeric	en	*	{n} {creature}		0.12
+alphanumeric	en	*	{noun}{d}		0.12
+alphanumeric	en	*	{n}		0.08
+alphanumeric	en	*	{d}{coined}		0.06
+latin	la	*	{latin_motto}		0.5
+latin	la	*	{latin_noun} {latin_adj}		0.5
+the_group	en	*	The {group}		0.6
+the_group	en	*	The {creature}		0.4
+heritage	en	*	{heritage_adj} {noun}		0.45
+heritage	en	*	{heritage_people}		0.3
+heritage	en	*	{heritage_adj} {creature}		0.25
+local	pt	*	{local}		1
+local	es	*	{local}		1
+local	ja	*	{local}		1
+local	ru	*	{local}		1
+local	pl	*	{local}		1
+local	zh	*	{local}		1
+sponsor	en	*	{sponsor_head}{sponsor_tail}		0.6
+sponsor	en	*	{sponsor_head}{sponsor_domain}		0.2
+sponsor	en	*	{d}{sponsor_tail}		0.2
+club	pt	*	EC {place}	Esporte Clube {place}	0.3
+club	pt	*	{place} EC	{place} Esporte Clube	0.15
+club	pt	*	Atlético {place}	Clube Atlético {place}	0.2
+club	pt	*	{place} FC	{place} Futebol Clube	0.2
+club	pt	*	SC {place}	Sport Club {place}	0.15
+club	es	*	Atlético {place}	Club Atlético {place}	0.25
+club	es	*	Deportivo {place}	Club Deportivo {place}	0.25
+club	es	*	Racing {place}	Racing Club {place}	0.1
+club	es	*	{place} CF	{place} Club de Fútbol	0.2
+club	es	*	Real {place}	Real Club {place}	0.2
+club	ru	*	FK {place}	Futbolny Klub {place}	0.4
+club	ru	*	Dinamo {place}		0.3
+club	ru	*	{place} Sport		0.3
+club	pl	*	KS {place}	Klub Sportowy {place}	0.4
+club	pl	*	{place} Sport		0.3
+club	pl	*	Stal {place}		0.3
+club	en	*	{place} FC	{place} Football Club	0.35
+club	en	*	{place} United		0.2
+club	en	*	{place} City		0.15
+club	en	*	{place} Athletic		0.1
+club	en	*	Sporting {place}		0.2
+club	*	*	FC {place}		0.4
+club	*	*	SK {place}		0.2
+club	*	*	{place} FC		0.4
+phrase	en	*	{phrase_fixed}		0.6
+phrase	en	*	Into the {phrase_noun}		0.15
+phrase	en	*	Beyond the {phrase_noun}		0.1
+phrase	en	*	Sons of {noun}		0.08
+phrase	en	*	Children of the {phrase_noun}		0.07
+joke	en	*	{joke_fixed}		0.4
+joke	en	*	{joke_adj} {joke_noun}		0.35
+joke	en	*	Bad News {joke_noun}		0.1
+joke	en	*	{cs_word} {joke_noun}		0.15
+joke	pt	*	{joke_fixed}		1
+joke	es	*	{joke_fixed}		1
+joke	pl	*	{joke_fixed}		1
+joke	ru	*	{joke_fixed}		1
+joke	ja	*	{joke_fixed}		1
+joke	zh	*	{joke_fixed}		1
