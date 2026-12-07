@@ -17,13 +17,13 @@ using dasmig::team_shape;
 using dasmig::team_tier;
 
 // Known answers (rule 2), recorded on clang 22 and checked on gcc and MSVC.
-#define KAT_DATA_HASH 0x5fb621b42739b4f1ULL
-#define KAT_1 R"({"short_name":"Kodira","full_name":"Kodira Esports","tag":"KD","shape":"coined","region":"europe","language":"en","tier":"challenger","division":"main","parent":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000001","data":"5fb621b42739b4f1"}})"
-#define KAT_3 R"({"short_name":"COMANDO","full_name":"COMANDO","tag":"COM","shape":"local","region":"americas","language":"pt","tier":"elite","division":"main","parent":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000003","data":"5fb621b42739b4f1"}})"
-#define KAT_5 R"({"short_name":"Seedlings","full_name":"Seedlings","tag":"TERA","shape":"word","region":"europe","language":"en","tier":"challenger","division":"academy","parent":"TERION","evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000005","data":"5fb621b42739b4f1"}})"
-#define KAT_10000 0xd2feae1bdc2ee2f1ULL
-#define KAT_LEAGUE 0xe08a8092e9260c7eULL
-#define KAT_BATCH 0x81a01946ae49a785ULL
+#define KAT_DATA_HASH 0x3b351db6e76eab86ULL
+#define KAT_1 R"({"short_name":"Kodira","full_name":"Kodira Esports","tag":"KD","shape":"coined","region":"europe","language":"en","tier":"challenger","division":"main","parent":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000001","data":"3b351db6e76eab86"}})"
+#define KAT_3 R"({"short_name":"COMANDO","full_name":"COMANDO","tag":"COM","shape":"local","region":"americas","language":"pt","tier":"elite","division":"main","parent":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000003","data":"3b351db6e76eab86"}})"
+#define KAT_5 R"({"short_name":"Seedlings","full_name":"Seedlings","tag":"TERA","shape":"word","region":"europe","language":"en","tier":"challenger","division":"academy","parent":"TERION","evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000005","data":"3b351db6e76eab86"}})"
+#define KAT_10000 0x886b2ad82ae5696fULL
+#define KAT_LEAGUE 0x8b260b9d371b6b19ULL
+#define KAT_BATCH 0xb189be5a2b6701b2ULL
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -249,6 +249,56 @@ TEST_CASE("country and region", "[generation][country]")
     for (std::uint64_t s = 0; s < 30; ++s) REQUIRE(gen.get_team(br, s).language == "pt");
 }
 
+TEST_CASE("club words are the town's country's, and its towns those of countries that play",
+          "[generation][club]")
+{
+    const auto& gen = shared_generator();
+    esports_team_request r;
+    r.shape = team_shape::club;
+    // Estonia's teams speak Russian, but its clubs' words are not Russian.
+    r.country = "EE";
+    for (std::uint64_t s = 0; s < 40; ++s)
+    {
+        const auto t = gen.get_team(r, s);
+        INFO(t.full_name);
+        REQUIRE(t.language == "en");
+        REQUIRE(t.full_name.find("Klub") == std::string::npos);
+    }
+    r.country = "RU";
+    for (std::uint64_t s = 0; s < 40; ++s) REQUIRE(gen.get_team(r, s).language == "ru");
+
+    // A town of a country with no players in Valve's sample is never drawn.
+    auto layered = make_loaded_generator();
+    layered.extend_from_string(dasmig::esports_team_table::places,
+                               "country\tplace\tweight\nGW\tZzbissau\t100000000\nAU\tZzsydney\t100000000\n",
+                               "towns.tsv");
+    esports_team_request asia;
+    asia.shape = team_shape::club;
+    asia.region = team_region::asia;
+    int sydney = 0;
+    for (std::uint64_t s = 0; s < 300; ++s)
+    {
+        const auto t = layered.get_team(asia, s);
+        REQUIRE(t.full_name.find("Zzbissau") == std::string::npos);
+        if (t.full_name.find("Zzsydney") != std::string::npos) ++sydney;
+    }
+    REQUIRE(sydney > 0);
+}
+
+TEST_CASE("a region draws no language it has no names in", "[generation][language]")
+{
+    const auto& gen = shared_generator();
+    esports_team_request r;
+    r.region = team_region::asia;
+    for (std::uint64_t s = 0; s < 3000; ++s)
+    {
+        const auto lang = gen.get_team(r, s).language;
+        REQUIRE(lang != "pl");
+        REQUIRE(lang != "pt");
+        REQUIRE(lang != "es");
+    }
+}
+
 TEST_CASE("a forced language", "[generation][language]")
 {
     const auto& gen = shared_generator();
@@ -321,7 +371,10 @@ TEST_CASE("real teams are refused in any spelling", "[real]")
                              "paiN", "Imperial", "9z", "Virtus.pro", "1win", "BetBoom", "100 Thieves", "TYLOO",
                              "Rare Atom", "Lynn Vision", "GamerLegion", "FlyQuest", "Monte", "Falcons", "Aurora",
                              "Betway", "Parimatch", "Red Bull", "Logitech", "SK Gaming", "iBUYPOWER", "Titan",
-                             "Team Dignitas", "Copenhagen Flames", "Flipsid3 Tactics", "Gambit Esports"})
+                             "Team Dignitas", "Copenhagen Flames", "Flipsid3 Tactics", "Gambit Esports",
+                             // Clubs the club templates make, and bookmakers.
+                             "FC Haskovo", "Melbourne Football Club", "Manaus Futebol Clube", "Winbet", "7bet",
+                             "Megabet"})
     {
         INFO(name);
         REQUIRE(gen.is_real(name));
@@ -391,6 +444,7 @@ TEST_CASE("get_tag applies the rules", "[tag]")
 TEST_CASE("divisions of a drawn team", "[division]")
 {
     const auto& gen = shared_generator();
+    bool cut = false;
     for (std::uint64_t s = 0; s < 300; ++s)
     {
         const auto main = gen.get_team({}, s);
@@ -409,11 +463,21 @@ TEST_CASE("divisions of a drawn team", "[division]")
             }
             else
             {
-                REQUIRE(t.tag.starts_with(main.tag));
-                REQUIRE(t.tag.size() > main.tag.size());
+                // The parent's tag, cut to leave room for the mark within 5.
+                INFO(main.tag << " -> " << t.tag);
+                REQUIRE(t.tag.size() <= 5);
+                const auto keep = std::min(main.tag.size(), std::size_t{2});
+                REQUIRE(t.tag.starts_with(main.tag.substr(0, keep)));
+                REQUIRE(t.tag.size() > keep);
+                if (main.tag.size() == 4 && t.tag.ends_with("fe"))
+                {
+                    REQUIRE(t.tag == main.tag.substr(0, 3) + "fe"); // "SHAM" -> "SHAfe"
+                    cut = true;
+                }
             }
         }
     }
+    REQUIRE(cut);
 }
 
 TEST_CASE("divisions of a given parent", "[division]")
@@ -687,6 +751,11 @@ TEST_CASE("a bad layer is rejected and leaves the data unchanged", "[extend][err
     REQUIRE_THROWS_AS(gen.extend_from_string(T::shapes, "region\ttier\tshape\tweight\nmars\telite\tword\t1\n", "c"),
                       dasmig::core::tsv_error);
     REQUIRE_THROWS_AS(gen.extend_from_string(T::real, "kind\thash\nname\tnothex\n", "d"), dasmig::core::tsv_error);
+    // A tag mark that would take a division's tag past 5 characters; a club language that is not one of ours.
+    REQUIRE_THROWS_AS(gen.extend_from_string(T::divisions, "division\tsuffix\ttag_mark\tweight\nfemale\tfe\tFEMS\t1\n", "g"),
+                      dasmig::core::tsv_error);
+    REQUIRE_THROWS_AS(gen.extend_from_string(T::countries, "country\tregion\tclub_language\nEE\teurope\tet\n", "h"),
+                      dasmig::core::tsv_error);
     REQUIRE_THROWS_AS(gen.extend_from_string(T::templates, "shape\tlanguage\tscope\ttemplate\tweight\nword\ten\t*\t{noun\t1\n", "e"),
                       dasmig::core::tsv_error);
     // A template whose words do not exist does not fit the tables.

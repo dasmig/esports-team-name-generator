@@ -21,7 +21,7 @@ COLUMNS = {
     "casing.tsv": ["shape", "tier", "casing", "weight"],
     "digits.tsv": ["kind", "value", "weight"],
     "regions.tsv": ["region", "key", "value"],
-    "countries.tsv": ["country", "region", "language", "evidence"],
+    "countries.tsv": ["country", "region", "language", "club_language", "players", "evidence"],
     "places.tsv": ["country", "place", "weight"],
     "tags.tsv": ["kind", "value", "weight"],
     "words.tsv": ["language", "kind", "scope", "word", "weight", "flags"],

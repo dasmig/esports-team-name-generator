@@ -21,6 +21,10 @@ SHORT_COPIES = {"noun": 5, "adjective": 5, "creature": 6}
 LANGUAGE_NAMES = {"Portuguese": "pt", "Spanish": "es", "Castilian": "es", "Japanese": "ja", "Russian": "ru",
                   "Polish": "pl", "Chinese": "zh", "Mandarin": "zh", "Mandarin Chinese": "zh", "Cantonese": "zh"}
 PLACES = {"lite": 25, "full": 150}
+# Valve's sample codes Wales apart from the United Kingdom.
+PLAYER_COUNTRIES = {"WLS": "GB"}
+# Sources of real clubs, refused only as the club templates can make them (design 6).
+CLUB_SOURCES = ("wikidata_clubs", "curated-club")
 
 
 def classified():
@@ -102,15 +106,21 @@ def regions_table(rows, region_shares):
         out.append({"region": reg, "key": "weight", "value": region_shares[reg]})
         out.append({"region": reg, "key": "local_rate", "value": len(local) / len(rs)})
         langs = Counter(r["language"] for r in local)
+        # 0.5 added to the languages the region has names in; one it has none in stays at 0.
+        total = sum(n + 0.5 for n in langs.values())
         for lang in LOCAL_LANGUAGES:
-            out.append({"region": reg, "key": lang, "value": (langs[lang] + 0.5) / (len(local) + 3)})
+            out.append({"region": reg, "key": lang, "value": (langs[lang] + 0.5) / total if langs[lang] else 0})
     write_all_tiers("regions.tsv", "Regions (design 3): each one's share of the standings' teams; local_rate, the share "
-                    "of word, local, club and joke names in a local language; and that language's shares (0.5 added)",
+                    "of word, local, club and joke names in a local language; and that language's shares (0.5 added "
+                    "to each language the region has names in)",
                     ["region", "key", "value"], out)
 
 
 def countries_table():
     valve = {r["country"]: r for r in read_tsv(DERIVED / "region_map.tsv")}
+    players = Counter()
+    for r in read_tsv(DERIVED / "players.tsv"):
+        players[PLAYER_COUNTRIES.get(r["country"], r["country"])] += int(r["players"])
     out = []
     for c in read_tsv(sibling("country-generator", "full", "countries.tsv")):
         code = c["cca2"]
@@ -120,7 +130,7 @@ def countries_table():
         else:
             region = {"Europe": "europe", "Americas": "americas"}.get(c["region"], "asia")
             region, evidence = region, "continent"
-        best, share = "", 0.0
+        best, share, main, top = "", 0.0, "", 0.0
         for part in c["language_shares"].split(";"):
             if ":" not in part:
                 continue
@@ -128,13 +138,19 @@ def countries_table():
             lang = LANGUAGE_NAMES.get(name.strip())
             if lang and float(pct) > share:
                 best, share = lang, float(pct)
+            if float(pct) > top:
+                main, top = lang or "", float(pct)
         if share < 20:
             best = ""
-        out.append({"country": code, "region": region, "language": best, "evidence": evidence})
+        out.append({"country": code, "region": region, "language": best, "club_language": main,
+                     "players": players[code], "evidence": evidence})
     write_all_tiers("countries.tsv", "Countries (design 3): Valve's region (model/util/region.js; an African country "
                     "draws from Asia, the lowest-priority region, as an all-African roster would), else the continent; "
-                    "the local language of 1.0 spoken by 20% or more (country-generator's language shares)",
-                    ["country", "region", "language", "evidence"], out)
+                    "the local language of 1.0 spoken by 20% or more, and club_language, the country's most spoken "
+                    "language when it is one of them (country-generator's language shares); players, the distinct "
+                    "players of the country in Valve's sample of match data (data/matchdata_sample_20230829.json), "
+                    "the weight of its towns in club names",
+                    ["country", "region", "language", "club_language", "players", "evidence"], out)
     return {r["country"] for r in out}
 
 
@@ -160,10 +176,12 @@ def places_table(countries):
                 ranked.append((pop, name))
         for tier, n in PLACES.items():
             rows[tier] += [{"country": code, "place": name, "weight": round(math.sqrt(pop))} for pop, name in ranked[:n]]
+    full_places = {r["place"] for r in rows["full"]}
     write_all_tiers("places.tsv", "Places for club names (design 5.3): city-generator's cities of 15,000 people or more "
                     "with a name of up to 14 characters and two words, the largest 25 per country (lite) or 150 (full), "
                     "weighted by the square root of the population", ["country", "place", "weight"], rows["full"],
                     rows["lite"])
+    return full_places
 
 
 def tag_rule(name, tag):
@@ -232,10 +250,25 @@ def copy_curated():
     return words
 
 
-def real_table():
+def club_names(places):
+    """The folds of every name the club templates make of the places, short and full."""
+    out = set()
+    for t in read_tsv(CURATED / "templates.tsv"):
+        if t["shape"] != "club":
+            continue
+        for text in (t["template"], t["full"]):
+            if text and re.fullmatch(r"[^{}]*\{place\}[^{}]*", text):
+                out |= {fold(text.replace("{place}", p)) for p in places}
+    return out
+
+
+def real_table(places):
     names = read_tsv(DERIVED / "real_names.tsv")
-    folded = {fold(r["name"]) for r in names} - {""}
-    hashes = {("name", fnv1a64(f)) for f in folded}
+    # Clubs: only those the club templates can make, and only themselves, not one letter away.
+    producible = club_names(places)
+    clubs = {fold(r["name"]) for r in names if r["source"] in CLUB_SOURCES} & producible
+    folded = {fold(r["name"]) for r in names if r["source"] not in CLUB_SOURCES} - {""}
+    hashes = {("name", fnv1a64(f)) for f in folded | clubs}
     for f in folded:
         if len(f) >= NEAR_MIN:
             hashes |= {("deletion", fnv1a64(d)) for d in deletions(f)}
@@ -244,10 +277,12 @@ def real_table():
              if len(fold_tag(r["name"])) <= 4 and " " not in r["name"].strip()}
     hashes |= {("tag", fnv1a64(t)) for t in tags if 2 <= len(t) <= 5}
     out = [{"kind": k, "hash": f"{h:016x}"} for k, h in sorted(hashes)]
-    write_all_tiers("real.tsv", f"Real names refused (design 6): fnv1a64 of {len(folded)} folded real names from "
-                    f"{len({r['source'] for r in names})} sources, of their one-letter deletions from {NEAR_MIN} letters, "
-                    f"and of {len(tags)} real tags; never the names", ["kind", "hash"], out)
-    return len(folded), len(out)
+    sources = {r["source"] for r in names} - set(CLUB_SOURCES)
+    write_all_tiers("real.tsv", f"Real names refused (design 6): fnv1a64 of {len(folded)} folded real team and "
+                    f"brand names from {len(sources)} sources and their one-letter deletions "
+                    f"from {NEAR_MIN} letters, of {len(clubs - folded)} more real clubs that the club templates make "
+                    f"(Wikidata's sports clubs), and of {len(tags)} real tags; never the names", ["kind", "hash"], out)
+    return len(folded), len(clubs - folded), len(out)
 
 
 def main():
@@ -257,11 +292,12 @@ def main():
     digits_table(rows)
     regions_table(rows, region_shares)
     countries = countries_table()
-    places_table(countries)
+    places = places_table(countries)
     tags_table()
     words = copy_curated()
-    n_real, n_hashes = real_table()
-    print(f"{len(words)} words, {len(countries)} countries, {n_real} real names in {n_hashes} hashes")
+    n_real, n_clubs, n_hashes = real_table(places)
+    print(f"{len(words)} words, {len(countries)} countries, {n_real} real names and {n_clubs} clubs "
+          f"in {n_hashes} hashes")
 
 
 if __name__ == "__main__":

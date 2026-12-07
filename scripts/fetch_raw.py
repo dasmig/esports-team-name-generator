@@ -4,9 +4,13 @@ file (or folder) to refresh it. `fetch_raw.py NAME...` fetches only the sources 
 contains a NAME. Exits non-zero if anything could not be fetched.
 
 Sources (design section 4):
-- vrs: Valve's counter-strike_regional_standings, a sparse clone of its standings files and its
-  region map (model/util/region.js).
+- vrs: Valve's counter-strike_regional_standings, a sparse clone of its standings files, its
+  region map (model/util/region.js) and its sample of match data (the players' countries).
 - wikidata: every item of class "esports team" (Q61974339), with its English label (CC0).
+- wikidata_clubs: the labels and aliases of Wikidata's sports clubs and teams (CLUB_CLASSES), in
+  the languages of LABEL_LANGUAGES (CC0), for the refuse list.
+- wikidata_gambling: the English labels and aliases of Wikidata's bookmakers, online casinos and
+  companies in gambling and betting (CC0), for the refuse list.
 - wikipedia_categories: the pages under English Wikipedia's "Category:Esports teams", three
   levels down (titles only).
 - wikipedia_majors: the wikitext of the Counter-Strike Major pages (MAJORS below).
@@ -18,6 +22,7 @@ import json
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -37,6 +42,23 @@ MAJORS = (
     "StarLadder Budapest Major 2025", "PGL Major Singapore 2026", "IEM Cologne Major 2026",
     "Counter-Strike Major Championships",
 )
+# Association football, Australian rules, rugby union and rugby league clubs, sports clubs, sports
+# teams.
+CLUB_CLASSES = ("Q476028", "Q17374546", "Q43009164", "Q15221215", "Q847017", "Q12973014")
+LABEL_LANGUAGES = ("en", "pt", "es", "pl", "de", "fr", "it", "nl")
+CLUB_QUERY = """SELECT DISTINCT ?label WHERE {
+  ?c wdt:P31 wd:%s .
+  { ?c rdfs:label ?label } UNION { ?c skos:altLabel ?label }
+  FILTER(LANG(?label) = "%s")
+}"""
+# Instances of bookmaker and online casino; companies whose industry is gambling, sports betting,
+# betting, online gambling or casinos.
+GAMBLING_QUERY = """SELECT DISTINCT ?label WHERE {
+  { VALUES ?k { wd:Q664702 wd:Q770881 } ?c wdt:P31 ?k . }
+  UNION { VALUES ?i { wd:Q11416 wd:Q1506462 wd:Q65496063 wd:Q3550859 wd:Q133215 } ?c wdt:P452 ?i . }
+  { ?c rdfs:label ?label } UNION { ?c skos:altLabel ?label }
+  FILTER(LANG(?label) = "en")
+}"""
 WIKIDATA_QUERY = """SELECT ?t ?label WHERE {
   ?t wdt:P31/wdt:P279* wd:Q61974339 .
   ?t rdfs:label ?label . FILTER(LANG(?label) = "en")
@@ -61,11 +83,17 @@ def wikipedia(params):
 def fetch_vrs():
     target = RAW / "vrs"
     if target.exists():
+        if not list((target / "data").glob("matchdata_sample_*.json")):
+            subprocess.run(["git", "-C", str(target), "sparse-checkout", "set", "--no-cone", *VRS_FILES],
+                           check=True, capture_output=True)
         return
     run = lambda *a: subprocess.run(["git", *a], check=True, capture_output=True)
     run("clone", "--depth", "1", "--filter=blob:none", "--sparse", VRS_URL, str(target))
-    run("-C", str(target), "sparse-checkout", "set", "--no-cone", "/live/*/standings_*.md",
-        "/invitation/*/standings_*.md", "/model/util/region.js")
+    run("-C", str(target), "sparse-checkout", "set", "--no-cone", *VRS_FILES)
+
+
+VRS_FILES = ("/live/*/standings_*.md", "/invitation/*/standings_*.md", "/model/util/region.js",
+             "/data/matchdata_sample_*.json")
 
 
 def fetch_wikidata():
@@ -73,6 +101,34 @@ def fetch_wikidata():
     if target.exists():
         return
     target.write_bytes(get(WIKIDATA, {"query": WIKIDATA_QUERY}, "text/tab-separated-values"))
+
+
+def fetch_wikidata_clubs():
+    target = RAW / "wikidata_clubs.tsv"
+    if target.exists():
+        return
+    labels = set()
+    for cls in CLUB_CLASSES:
+        for lang in LABEL_LANGUAGES:
+            for attempt in range(4):  # the query service times out now and then
+                time.sleep(1 + 10 * attempt)
+                try:
+                    text = get(WIKIDATA, {"query": CLUB_QUERY % (cls, lang)}, "text/tab-separated-values")
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code < 500 or attempt == 3:
+                        raise
+            labels |= set(text.decode("utf-8").splitlines()[1:])
+    with open(target, "w", encoding="utf-8", newline="\n") as f:
+        f.write("?label\n")
+        f.writelines(f"{label}\n" for label in sorted(labels))
+
+
+def fetch_wikidata_gambling():
+    target = RAW / "wikidata_gambling.tsv"
+    if target.exists():
+        return
+    target.write_bytes(get(WIKIDATA, {"query": GAMBLING_QUERY}, "text/tab-separated-values"))
 
 
 def fetch_wikipedia_categories():
@@ -125,7 +181,8 @@ def safe(title):
     return "".join(c if c.isalnum() else "_" for c in title)
 
 
-SOURCES = {"vrs": fetch_vrs, "wikidata": fetch_wikidata,
+SOURCES = {"vrs": fetch_vrs, "wikidata": fetch_wikidata, "wikidata_clubs": fetch_wikidata_clubs,
+           "wikidata_gambling": fetch_wikidata_gambling,
            "wikipedia_categories": fetch_wikipedia_categories, "wikipedia_majors": fetch_wikipedia_majors}
 
 

@@ -1,4 +1,4 @@
-# Real team names added by hand to the refuse list (design section 6): teams read from the older Major pages of Wikipedia (wikipedia-majors), aliases of teams already listed (curated-alias), and well-known older teams (curated-older). Never shipped: only their hashes are.
+# Real team names added by hand to the refuse list (design section 6): teams read from the older Major pages of Wikipedia (wikipedia-majors), aliases of teams already listed (curated-alias), well-known older teams (curated-older), sponsor and organiser brands (curated-sponsor), and clubs a reading drew (curated-club). Never shipped: only their hashes are.
 name	source	note
 FlipSid3 Tactics	wikipedia-majors	
 Immortals	wikipedia-majors	
@@ -321,3 +321,8 @@ Bovada	curated-sponsor	esports sponsor or organiser brand (survey)
 BetMGM	curated-sponsor	esports sponsor or organiser brand (survey)
 DraftKings	curated-sponsor	esports sponsor or organiser brand (survey)
 FanDuel	curated-sponsor	esports sponsor or organiser brand (survey)
+Manaus Futebol Clube	curated-club	a club the club shape drew (Milestone 5 reading)
+Manaus FC	curated-club	a club the club shape drew (Milestone 5 reading)
+7bet	curated-sponsor	a bookmaker the sponsor shape drew (Milestone 5 reading)
+Megabet	curated-sponsor	a bookmaker the sponsor shape drew (Milestone 5 reading)
+Winbet	curated-sponsor	a bookmaker the sponsor shape drew (Milestone 5 reading)

@@ -90,7 +90,7 @@ enum class esports_team_table : std::uint8_t
     casing,    ///< `casing.tsv`: casing shares by shape and tier.
     digits,    ///< `digits.tsv`: digits, letters and numbers of alphanumeric names.
     regions,   ///< `regions.tsv`: region shares and their local languages.
-    countries, ///< `countries.tsv`: each country's region and local language.
+    countries, ///< `countries.tsv`: each country's region, languages and players.
     places,    ///< `places.tsv`: places for club names.
     tags,      ///< `tags.tsv`: tag rules and lengths.
     words,     ///< `words.tsv`: the word lists.
@@ -474,7 +474,9 @@ struct division_suffix
 struct country
 {
     std::size_t region{0};
-    std::string language;
+    std::string language;      // the local language of its teams
+    std::string club_language; // the language of its clubs' words; empty: the generic ones
+    double players{1.0};       // its weight for club towns; 0 leaves it out
 };
 
 struct model
@@ -491,7 +493,7 @@ struct model
     std::array<std::array<double, 6>, 3> local_share{};
     std::map<std::string, country, std::less<>> countries;
     std::map<std::string, core::weighted_table<std::string>, std::less<>> places;
-    std::array<std::vector<std::string>, 3> club_countries; // with places, by region
+    std::array<std::vector<std::string>, 3> club_countries; // with places and players, by region
     std::array<double, 5> tag_rule_weight{};
     core::weighted_table<std::size_t> tag_lengths;
     std::unordered_set<std::string> tag_block; // folded tags never drawn
@@ -835,7 +837,8 @@ template <typename Accept>
 struct esports_team_request
 {
     /// ISO 3166-1 alpha-2 code, any case: sets the region (Valve's rule; an
-    /// African country draws from Asia) and the local language.
+    /// African country draws from Asia), the local language and the towns of
+    /// club names.
     std::optional<std::string> country{};
     /// The region; unset: the country's, else drawn by the standings' shares.
     std::optional<team_region> region{};
@@ -880,7 +883,7 @@ class esports_team
   public:
     std::string short_name;                     ///< As a scoreboard shows it: "Kestrel".
     std::string full_name;                      ///< The organisation's name: "Kestrel Esports".
-    std::string tag;                            ///< Two to five characters: "KST".
+    std::string tag;                            ///< Two to five characters ("KST"); a former roster's adds "ex-".
     team_shape shape{team_shape::word};         ///< The short name's shape (of the main team for a division).
     team_region region{team_region::europe};    ///< The region the team plays in.
     std::string language;                       ///< Of the words used: "en", "la", "pt", ...
@@ -1102,8 +1105,9 @@ class estg
     ///         name has no letters or digits.
     [[nodiscard]] std::string get_tag(std::string_view name, std::uint8_t length = 3) const;
 
-    /// @brief Whether a name is a real team's or sponsor's, or one letter from
-    ///        one (from six letters, once folded), by the list of section 6.
+    /// @brief Whether a name is a real team's, sponsor's or bookmaker's, or one
+    ///        letter from one (from six letters, once folded), or a real sports
+    ///        club's that the club shape makes, by the list of section 6.
     /// @param name The name, in any case and spelling.
     /// @return True when the library would refuse it.
     [[nodiscard]] bool is_real(std::string_view name) const
@@ -1361,7 +1365,9 @@ class estg
         case table::regions:
             return {.key = {"region", "key"}, .required = {"value"}, .optional = {}};
         case table::countries:
-            return {.key = {"country"}, .required = {"region"}, .optional = {"language", "evidence"}};
+            return {.key = {"country"},
+                    .required = {"region"},
+                    .optional = {"language", "club_language", "players", "evidence"}};
         case table::places:
             return {.key = {"country", "place"}, .required = {"weight"}, .optional = {}};
         case table::tags:
@@ -1501,10 +1507,14 @@ class estg
         case table::countries:
             if (!core::is_alpha2(row["country"])) throw row.error("country", "must be an ISO alpha-2 code");
             (void)key_index_(row, "region", d::region_names);
-            if (row.has("language") && !row["language"].empty() && !d::index_of(d::local_languages, row["language"]))
+            for (const auto* col : {"language", "club_language"})
             {
-                throw row.error("language", "must be empty or a local language");
+                if (row.has(col) && !row[col].empty() && !d::index_of(d::local_languages, row[col]))
+                {
+                    throw row.error(col, "must be empty or a local language");
+                }
             }
+            if (row.has("players") && !row["players"].empty()) (void)weight_(row, "players");
             break;
         case table::places:
             if (row["place"].empty()) throw row.error("place", "must not be empty");
@@ -1576,6 +1586,10 @@ class estg
             const auto div = key_index_(row, "division", d::division_names);
             if (div == 0) throw row.error("division", "must be academy, female or former");
             if (row["suffix"].empty()) throw row.error("suffix", "must not be empty");
+            if (row["tag_mark"].size() > 3)
+            {
+                throw row.error("tag_mark", "must be at most 3 characters");
+            }
             (void)weight_(row, "weight");
             break;
         }
@@ -1659,7 +1673,9 @@ class estg
         {
             m.countries[std::string{row["country"]}] = {
                 .region = *d::index_of(d::region_names, row["region"]),
-                .language = row.has("language") ? std::string{row["language"]} : std::string{}};
+                .language = row.has("language") ? std::string{row["language"]} : std::string{},
+                .club_language = row.has("club_language") ? std::string{row["club_language"]} : std::string{},
+                .players = row.has("players") && !row["players"].empty() ? row.get<double>("players") : 1.0};
         }
         for (const auto& row : at(table::places).rows())
         {
@@ -1668,7 +1684,10 @@ class estg
         for (const auto& [code, places] : m.places)
         {
             const auto it = m.countries.find(code);
-            if (it != m.countries.end() && places.total_weight() > 0.0) m.club_countries[it->second.region].push_back(code);
+            if (it != m.countries.end() && it->second.players > 0.0 && places.total_weight() > 0.0)
+            {
+                m.club_countries[it->second.region].push_back(code);
+            }
         }
 
         for (const auto& row : at(table::tags).rows())
@@ -2011,20 +2030,37 @@ class estg
         }
     }
 
-    // A country for a club's place: the team's, else one of the region with the language.
-    std::string club_country_(const context& ctx, std::size_t region, std::string_view lang, core::rng& r) const
+    bool has_club_forms_(std::string_view lang) const
+    {
+        return std::ranges::any_of(_model.templates[static_cast<std::size_t>(team_shape::club)].items,
+                                   [&](const auto& t) { return t.language == lang; });
+    }
+
+    // The language of a country's club words: its club language when that has
+    // club forms of its own, else "*", the generic forms ("FC {place}").
+    std::string club_words_(std::string_view code) const
+    {
+        const auto it = _model.countries.find(code);
+        if (it == _model.countries.end() || it->second.club_language.empty()) return "*";
+        return has_club_forms_(it->second.club_language) ? it->second.club_language : std::string{"*"};
+    }
+
+    // A country for a club's place: the team's, else one of the region's by its
+    // players, whose club words are in the language the team's names are in.
+    std::string club_country_(const context& ctx, std::size_t region, std::string_view words, core::rng& r) const
     {
         if (ctx.has_country) return _model.places.contains(ctx.country) ? ctx.country : std::string{};
         const auto& pool = _model.club_countries[region];
         if (pool.empty()) return {};
         core::weighted_table<std::size_t> choice;
+        core::weighted_table<std::size_t> any;
         for (std::size_t i = 0; i < pool.size(); ++i)
         {
-            const auto& c = _model.countries.find(pool[i])->second;
-            choice.add(i, (lang == "*" || lang == "en") ? 1.0 : (c.language == lang ? 1.0 : 0.0));
+            const auto players = _model.countries.find(pool[i])->second.players;
+            any.add(i, players);
+            choice.add(i, club_words_(pool[i]) == words ? players : 0.0);
         }
-        const auto i = choice.total_weight() > 0.0 ? choice.pick(r) : core::bounded(r, pool.size());
-        return pool[i];
+        return pool[choice.total_weight() > 0.0 ? choice.pick(r) : any.pick(r)];
     }
 
     std::optional<draft> draw_name_(team_shape s, const context& ctx, std::string_view local, std::size_t region,
@@ -2038,17 +2074,15 @@ class estg
         std::string place;
         if (s == team_shape::club)
         {
-            // A language without club forms of its own takes the generic ones
-            // ("FC {place}"), in English unless the language is forced.
-            const bool own = std::ranges::any_of(list.items, [&](const auto& t) { return t.language == lang; });
-            if (!own)
-            {
-                lang = "*";
-                spoken = ctx.language ? *ctx.language : std::string{"en"};
-            }
+            // The club words are the town's country's ("FK Kazan", "FC Tallinn"),
+            // or the forced language's. A language without club forms of its own
+            // takes the generic ones ("FC {place}"), in English unless forced.
+            if (!has_club_forms_(lang)) lang = "*";
             const auto code = club_country_(ctx, region, lang, r);
             if (code.empty()) return std::nullopt;
             place = _model.places.find(code)->second.pick(r);
+            if (!ctx.language) lang = club_words_(code);
+            spoken = ctx.language ? *ctx.language : (lang == "*" ? std::string{"en"} : lang);
         }
         const auto accepts = [&](const d::name_template& t)
         {
@@ -2368,6 +2402,15 @@ class estg
         return t;
     }
 
+    // A division's tag: the parent's, cut to leave room for the mark within 5
+    // characters ("SHAM" + "fe" -> "SHAfe"). A former roster's "ex-" is not
+    // counted.
+    static std::string division_tag_(std::string_view parent, std::string_view mark)
+    {
+        const auto room = mark.size() < 5 ? 5 - mark.size() : std::size_t{1};
+        return std::string{parent.substr(0, std::max<std::size_t>(room, 1))} + std::string{mark};
+    }
+
     esports_team make_division_(const esports_team& main, team_division division, core::rng& r, const refuse_set& taken,
                                 const std::unordered_set<std::string>* league_names, std::uint64_t seed) const
     {
@@ -2394,7 +2437,7 @@ class estg
                 if (w == nullptr) continue;
                 t.short_name = w->text;
                 t.full_name = w->text;
-                t.tag = main.tag + sfx.tag_mark;
+                t.tag = division_tag_(main.tag, sfx.tag_mark);
                 t.shape = team_shape::word;
                 t.language = "en";
             }
@@ -2408,7 +2451,7 @@ class estg
             {
                 t.short_name = main.short_name + " " + sfx.suffix;
                 t.full_name = main.full_name + " " + sfx.suffix;
-                t.tag = main.tag + sfx.tag_mark;
+                t.tag = division_tag_(main.tag, sfx.tag_mark);
             }
             if (refused_(t.short_name, ctx)) continue;
             const auto folded_tag = d::fold_tag(t.tag);

@@ -9,13 +9,19 @@ are the owner's to settle before the first release (design section 14).
 
 Team names (measured shares and the refuse list)
 - Valve, counter-strike_regional_standings (https://github.com/ValveSoftware/counter-strike_regional_standings):
-  the team names of its live and invitation standings files and its region map
-  (model/util/region.js). The repository carries no licence file; its readme invites others to
-  use the code and data ("feel free to tinker and make something new"). Used for the shapes,
-  casing, digits and regions tables (shares of 905 names classified by hand) and the refuse
-  list (hashes only). No standings row is shipped.
+  the team names of its live and invitation standings files, its region map
+  (model/util/region.js) and its sample of match data (data/matchdata_sample_20230829.json).
+  The repository carries no licence file; its readme invites others to use the code and data
+  ("feel free to tinker and make something new"). Used for the shapes, casing, digits and
+  regions tables (shares of 905 names classified by hand), the refuse list (hashes only), and
+  the players column of countries.tsv (how many distinct players of each country the sample
+  has). No standings row and no player is shipped.
 - Wikidata (https://www.wikidata.org/), the English labels of items of class "esports team"
-  (Q61974339). CC0 1.0. Refuse list only (hashes).
+  (Q61974339); the labels and aliases, in eight languages, of its sports clubs and teams
+  (association football, Australian rules and rugby clubs, sports clubs, sports teams); and
+  the English labels and aliases of its bookmakers, online casinos and gambling and betting
+  companies. CC0 1.0. Refuse list only (hashes; of the clubs, only those the club templates
+  make of the shipped places).
 - English Wikipedia (https://en.wikipedia.org/), the page titles under "Category:Esports teams"
   and the bracket templates of the 25 Counter-Strike Major pages (team names and their bracket
   codes). CC BY-SA 4.0. Used for the refuse list (hashes of names and codes) and for the counts
@@ -31,7 +37,7 @@ Countries
 - Unicode CLDR (https://cldr.unicode.org/), supplemental territoryInfo, through
   country-generator's language_shares. Copyright (c) Unicode, Inc. Unicode License v3
   (https://www.unicode.org/license.txt). Used for the local language of each country in
-  countries.tsv.
+  countries.tsv and the language of its clubs' words.
 
 Curated tables
 - words.tsv, coined.tsv, templates.tsv, forms.tsv and divisions.tsv are written for this

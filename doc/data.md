@@ -10,7 +10,7 @@ Every part of a result carries an evidence level (`esports_team::evidence`). **M
 
 | Tier | What it holds |
 | --- | --- |
-| `lite` | Every table; places for club names: the 25 largest towns of each country. 0.5 MB, and the compiled-in header |
+| `lite` | Every table; places for club names: the 25 largest towns of each country. 0.7 MB, and the compiled-in header |
 | `full` | The same, with the 150 largest towns of each country |
 
 Both tiers have the same shapes, words, templates and real-name hashes, and pass the validation below the same way.
@@ -24,8 +24,8 @@ All TSV with a first-line `#` comment naming the source, keyed and layerable (`e
 | `shapes.tsv` | `region`, `tier`, `shape` | `weight`, `evidence` | **measured**: 761 names of Valve's standings classified by hand into 13 shapes; the region and tier margins multiplied and renormalised, with 0.5 added to each count, since the cells of the full cross are small |
 | `casing.tsv` | `shape`, `tier`, `casing` | `weight` | **measured**: as written, all capitals, all lower case or internal capitals ("stylised"), from 656 of the classified names, the product of the shape and tier margins |
 | `digits.tsv` | `kind`, `value` | `weight` | **measured**: the digits, letters and numbers of the 42 alphanumeric names of the standings |
-| `regions.tsv` | `region`, `key` | `value` | **measured**: each region's share of the standings' teams; the share of its word, local, club and joke names in a local language; and the shares of those languages |
-| `countries.tsv` | `country` | `region`, `language`, `evidence` | Valve's region map (`model/util/region.js`, folded into its three regions; an African country to Asia, as the standings count an African player toward the lowest-priority region); the local language from Unicode CLDR through country-generator |
+| `regions.tsv` | `region`, `key` | `value` | **measured**: each region's share of the standings' teams; the share of its word, local, club and joke names in a local language; and the shares of those languages, with 0.5 added to each language the region has names in (one it has none in is never drawn there) |
+| `countries.tsv` | `country` | `region`, `language`, `club_language`, `players`, `evidence` | Valve's region map (`model/util/region.js`, folded into its three regions; an African country to Asia, as the standings count an African player toward the lowest-priority region); the local language (spoken by 20% or more) and the club language (the most spoken, when it is one of the library's) from Unicode CLDR through country-generator; **measured**: `players`, the distinct players of the country in Valve's sample of match data (2023), the weight of its towns in club names (89 countries; one with none has no clubs unless the request names it) |
 | `places.tsv` | `country`, `place` | `weight` | GeoNames through city-generator: towns of 15,000 people or more with a name of up to 14 characters and two words, weighted by the square root of the population |
 | `tags.tsv` | `kind`, `value` | `weight` | **measured**: the tag rules and lengths of the 99 bracket codes of the 25 Majors' Wikipedia pages (a proxy for the teams' own tags; 11 codes that follow no rule left out); `block`: 43 tags never drawn (curated) |
 | `words.tsv` | `language`, `kind`, `scope`, `word` | `weight`, `flags`, `note` | **curated**: 2,223 words in 25 kinds and eight languages (English, Latin, Portuguese, Spanish, Japanese, Russian and Polish in Latin script, Chinese in pinyin), some chosen from nickname-generator's lists; English words over 6 characters weighted down by (6 / length)³, since real names are short; words naming living peoples are left out |
@@ -33,7 +33,7 @@ All TSV with a first-line `#` comment naming the source, keyed and layerable (`e
 | `templates.tsv` | `shape`, `language`, `scope`, `template` | `full`, `weight` | **curated**: 87 templates over the word kinds, with a full name for the shapes whose full name is not a suffix (an acronym's expansion, a club's full title) |
 | `forms.tsv` | `form` | `weight`, `shapes` | **measured**: the full-name forms of the 234 organisations on the 25 Majors' pages: the short name alone 65% (an upper bound, as the pages often shorten), "{} Gaming" 13%, "Team {}" 10%, "{} Esports" 8%, "{} Team" 3%, "{} Clan" 1%; "{} Club" and "{}.gg" from Wikidata's esports teams |
 | `divisions.tsv` | `division`, `suffix` | `tag_mark`, `weight` | **measured**: the suffixes of the standings' 43 academy, 36 women's and 34 former rosters ("Academy" 49%, "fe" 72%, "ex-" always) |
-| `real.tsv` | `kind`, `hash` | | the refuse list (below): 1,604 folded real names, 11,521 one-letter deletions and 221 real tags, as 64-bit FNV-1a hashes |
+| `real.tsv` | `kind`, `hash` | | the refuse list (below): 2,115 folded real names and 17,178 one-letter deletions of them, 3,521 real clubs and 221 real tags, as 64-bit FNV-1a hashes |
 
 ## Generation Model
 
@@ -41,11 +41,11 @@ One team, in this order, each draw from its own labelled stream of the call seed
 
 1. **Region and language.** The region from the request, the country, or the standings' shares (Europe 58%, Americas 28%, Asia 14%). The local language from the country, or by the region's shares (Portuguese and Spanish in the Americas; Polish and Russian in Europe; Japanese, Chinese and Russian in Asia; Japanese loanwords everywhere).
 2. **Shape** from `shapes.tsv` by region and tier, within what the request allows. The shape is kept while its names are refused, so refusals do not move the shape shares; the last eight of the 32 attempts draw it again.
-3. **Short name** from one of the shape's templates and its words, then its **casing** by shape and tier. A word, local, club or joke name is in the local language at the region's measured rate, else in English.
+3. **Short name** from one of the shape's templates and its words, then its **casing** by shape and tier. A word, local or joke name is in the local language at the region's measured rate, else in English. A club's town is of a country of the region, by its players, whose club words are in that language ("FK Kazan" in Russian, "FC Tallinn" in English, as Estonian has no club words here), or of the request's country.
 4. **Real-name check** (below) of the short name; on a match, or if it is longer than `max_length`, the next attempt.
 5. **Full name**: a template's own (an acronym's expansion, a club's title), or the short name in a form from `forms.tsv`; checked the same way.
 6. **Tag** by the rules of `tags.tsv`, at a drawn length: the first letters ("Kestrel" → KES), the initials ("Cold Gust" → CG), the name itself when short ("L7"), the consonants ("Kestrel" → KST) or the first syllables. A tag that is a real team's tag (of the 221 listed), a blocked word, or the caller's is refused and the next rule tried.
-7. A **division** takes its parent's short name with a suffix from `divisions.tsv` ("Academy", "fe", "ex-"), or a name of its own, and the parent's tag with the division's mark.
+7. A **division** takes its parent's short name with a suffix from `divisions.tsv` ("Academy", "fe", "ex-"), or a name of its own, and the parent's tag with the division's mark, the parent's part cut to keep the tag within 5 characters (SHAM + fe: SHAfe; "ex-" is not counted).
 
 A **league** sets each team's tier by the tier shares (largest remainder), draws main teams until the count is filled with no two folded short names, full names or tags alike (each team on its own attempt seed, so it replays with `get_team`), then the academies.
 
@@ -55,7 +55,8 @@ Every short name, full name and tag is checked, always (design decision 1):
 
 - **Folding.** Case, spaces, punctuation and accents removed, digits kept, leet digits mapped ("0" o, "1" i, "3" e, "4" a, "5" s, "7" t), a final "z" read as "s", and the suffix words "Team", "Esports", "Gaming", "Clan", "Club" and "gg" stripped. "FaZe Clan", "FAZE" and "faze" fold the same.
 - **Near names.** A folded name of six letters or more one letter (a deletion, insertion or substitution) from a real one is refused, by a symmetric-deletion index of hashes.
-- **The list.** The 905 team names of Valve's standings (2024 to November 2026); the English labels of Wikidata's 350 esports teams (all games); the 338 pages of Wikipedia's esports team categories; the teams of the 25 Counter-Strike Majors, from their Wikipedia pages; and 198 curated older names and aliases ("mousesports", "Na'Vi") with 110 real sponsor and organiser brands. Folded, 1,604 names.
+- **The list.** The 905 team names of Valve's standings (2024 to November 2026); the English labels of Wikidata's 350 esports teams (all games); the 338 pages of Wikipedia's esports team categories; the teams of the 25 Counter-Strike Majors, from their Wikipedia pages; 208 curated older names and aliases ("mousesports", "Na'Vi") with 116 real sponsor and organiser brands; and the 583 English labels and aliases of Wikidata's bookmakers, online casinos and gambling companies. Folded, 2,115 names.
+- **Clubs.** The labels and aliases, in eight languages, of Wikidata's 82,000 sports clubs and teams, kept when a club template makes them of a shipped place: 3,521 clubs ("FC Haskovo", "Melbourne Football Club"), refused as they are, not one letter away.
 - **Shipped as hashes**, not names: the library carries no list of trademarks and no text of the share-alike sources. `fold` in the header and `scripts/esportsteamgen_data.py` agree, which the tests check.
 
 ## Validation
@@ -67,7 +68,7 @@ Every short name, full name and tag is checked, always (design decision 1):
 | elite (71) | all capitals 32% / 35%, word 27% / 28% |
 | pro (184) | 5 to 8 characters 51% / 45%, 13 or more 7% / 11% |
 | challenger (370) | 13 characters or more 13% / 17%, three words or more 3% / 7% |
-| amateur (119) | one word 71% / 79%, two words 26% / 20% |
+| amateur (119) | one word 70% / 79%, two words 26% / 20% |
 | Europe (431) | two words 20% / 16%, all capitals 30% / 33% |
 | Americas (207) | 5 to 8 characters 47% / 39%, 13 or more 14% / 18% |
 | Asia (106) | 9 to 12 characters 33% / 27%, 13 or more 10% / 14% |
@@ -81,7 +82,8 @@ Whether the names *sound* like real teams is read by hand: 200 per region, read 
 ## Known Limitations
 
 - **The list is not complete.** A drawn name can still be a team that never ranked and has no page, a company, a product or a word with a meaning somewhere. The list is refreshed with each data release; `taken` and a `real.tsv` layer add names.
-- **Club names use real towns**, so a club name can coincide with a real football or sports club of that town. Use `clubs = false` to leave the shape out.
+- **Club names use real towns**, so a club name can coincide with a real sports club of that town that Wikidata does not list. Use `clubs = false` to leave the shape out.
+- **Club towns follow players.** Valve's sample of match data is from 2023 and has no Japanese player, so Japanese towns make clubs only for a team whose country is Japan.
 - **Tags are rules.** No open source lists the teams' own tags (Liquipedia does, but its terms do not allow this use, design decision 7); the shares of the rules come from Wikipedia's bracket codes, which are a proxy.
 - **Counter-Strike only.** The regions, shares and slang are Counter-Strike's. Other games' teams are shaped alike, mostly.
 - **Each classification is one reading.** The 761 shapes were classified by one person; a second reader would move single names, not the shares.
@@ -97,4 +99,4 @@ python scripts/validate_team.py      # the validation above (needs clang++)
 make embed                           # regenerates dasmig/esportsteamgen_data.hpp from resources/lite
 ```
 
-`fetch_raw.py` reads Valve's standings repository (a sparse clone), Wikidata's query service, and Wikipedia's API (the esports team categories and the Majors' pages). The hand classification of the corpus is `scripts/curated/classified.tsv`; the curated words, templates and lists are in `scripts/curated/`.
+`fetch_raw.py` reads Valve's standings repository (a sparse clone), Wikidata's query service (esports teams, sports clubs, gambling companies), and Wikipedia's API (the esports team categories and the Majors' pages). The hand classification of the corpus is `scripts/curated/classified.tsv`; the curated words, templates and lists are in `scripts/curated/`.

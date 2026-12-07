@@ -78,7 +78,7 @@ Every field of `esports_team_request` is optional:
 | --- | --- | --- |
 | `country` | no country | ISO alpha-2, any case: sets the region by Valve's rule (an African country draws from Asia) and the local language |
 | `region` | the country's, else drawn: Europe 58%, Americas 28%, Asia 14% | `europe`, `americas` or `asia` |
-| `language` | English, with the region's (or country's) local language for some local, club and joke names | forces the words: `en`, `la`, `pt`, `es`, `ja`, `ru`, `pl`, `zh`; only shapes with words in it are drawn |
+| `language` | English, with the region's (or country's) local language for some local and joke names; a club's words are those of its town's country | forces the words: `en`, `la`, `pt`, `es`, `ja`, `ru`, `pl`, `zh`; only shapes with words in it are drawn |
 | `tier` | `challenger` | `elite` (top 30), `pro` (31 to 100), `challenger` (101 to 250), `amateur` |
 | `shape` | drawn by region and tier | forces one of the 13 shapes |
 | `sponsors`, `clubs` | `true` | `false` leaves the sponsor or club shape out |
@@ -146,7 +146,7 @@ a.division = dasmig::team_division::former;
 auto ex = gen.get_team(a);               // "ex-Kestrel" [ex-KES]
 ```
 
-The suffixes have the standings' shares: an academy is "Academy" about half the time, else "Junior", "NXT", "Talent", "Young" and the like, or a name of its own; a women's team is "fe" most of the time, else "W", "Impact" or a name of its own; a former roster is always "ex-". The division's tag is a tag of the parent's name with the division's mark. A `parent` must not be a real team's name.
+The suffixes have the standings' shares: an academy is "Academy" about half the time, else "Junior", "NXT", "Talent", "Young" and the like, or a name of its own; a women's team is "fe" most of the time, else "W", "Impact" or a name of its own; a former roster is always "ex-". The division's tag is the parent's tag with the division's mark, the parent's part cut to keep it within 5 characters ("SHAMANS fe" [SHAfe]); a former roster's "ex-" comes on top. A division with a name of its own keeps the parent's tag. A `parent` must not be a real team's name.
 
 ## A League
 
@@ -168,7 +168,7 @@ The main teams come in tier order (elite first), then the academies. Each main t
 
 ## Real Names, is_real and get_tag
 
-No result is a real team's name: every short name, full name and tag is checked against about 1,600 real names (the Counter-Strike standings, the Majors, Wikidata's and Wikipedia's esports teams, older teams and aliases, real sponsor brands) and redrawn on a match. The check folds case, spaces, punctuation and accents, maps leet digits ("0" to "o", "1" to "i", "3" to "e", ...), strips "Team", "Esports", "Gaming", "Clan", "Club" and "gg", and from six letters refuses a name one letter from a real one. The library ships hashes of the names, not the names.
+No result is a real team's name: every short name, full name and tag is checked against about 2,100 real names (the Counter-Strike standings, the Majors, Wikidata's and Wikipedia's esports teams, older teams and aliases, real sponsor brands, Wikidata's bookmakers and gambling companies) and 3,500 real sports clubs that the club shape could make ("FC Haskovo", "Melbourne Football Club"), and redrawn on a match. The check folds case, spaces, punctuation and accents, maps leet digits ("0" to "o", "1" to "i", "3" to "e", ...), strips "Team", "Esports", "Gaming", "Clan", "Club" and "gg", and from six letters refuses a name one letter from a real one (a club only as it is). The library ships hashes of the names, not the names.
 
 ```cpp
 gen.is_real("Natus Vincere"); // true

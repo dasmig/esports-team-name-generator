@@ -6,13 +6,16 @@
 - region_map.tsv: Valve's country to sub-region to region map, read from model/util/region.js;
 - majors.tsv: the teams of the Majors' bracket templates, with their codes (`|name_ABC=`) and
   the organisation's page title;
+- players.tsv: the distinct players of each country in Valve's sample of match data;
 - real_names.tsv: every real name for the refuse list, with its source.
 
 Fails if a corpus name is missing from curated/classified.tsv, so a refreshed clone cannot add
 names without a hand reading.
 """
+import json
 import re
 import sys
+from collections import Counter
 
 from esportsteamgen_data import CURATED, DERIVED, RAW, read_tsv, write_tsv
 
@@ -57,6 +60,28 @@ def region_map():
     return rows
 
 
+def players():
+    """The players' countries of Valve's sample of match data: how many distinct players each
+    country has, the measure of which countries play (only the counts are kept)."""
+    seen = {}
+    for path in sorted((RAW / "vrs" / "data").glob("matchdata_sample_*.json")):
+        for m in json.loads(path.read_text(encoding="utf-8"))["matches"]:
+            for p in m["team1Players"] + m["team2Players"]:
+                if p.get("countryIso"):
+                    seen[p["playerId"]] = p["countryIso"].upper()
+    counts = Counter(seen.values())
+    rows = [{"country": c, "players": n} for c, n in sorted(counts.items())]
+    write_tsv(DERIVED / "players.tsv", "Valve counter-strike_regional_standings, data/matchdata_sample_*.json: "
+              "distinct players by country", ["country", "players"], rows)
+    return rows
+
+
+def wikidata_label(text):
+    """A label of a Wikidata TSV result, without its quotes, language and a final "(...)"."""
+    text = re.sub(r'^"(.*)"@[\w-]+$', r"\1", text)
+    return re.sub(r"\s*\(.*?\)$", "", text)
+
+
 def clean_link(text):
     text = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|\{\{[Ee]fn.*", "", text, flags=re.S)
     m = re.search(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", text)
@@ -97,6 +122,10 @@ def real_names(corpus_rows, majors_rows):
         add(r["name"], "vrs")
     for r in read_tsv(RAW / "wikidata_teams.tsv"):
         add(re.sub(r'^"|"@en$', "", r["?label"]), "wikidata")
+    for r in read_tsv(RAW / "wikidata_clubs.tsv"):
+        add(wikidata_label(r["?label"]), "wikidata_clubs")
+    for r in read_tsv(RAW / "wikidata_gambling.tsv"):
+        add(wikidata_label(r["?label"]), "wikidata_gambling")
     for r in read_tsv(RAW / "wikipedia_categories.tsv"):
         if not any(w in r["category"].lower() for w in WIKI_PEOPLE):
             add(re.sub(r"\s*\(.*?\)$", "", r["title"]), "wikipedia_categories")
@@ -118,8 +147,9 @@ def main():
     new = [r["name"] for r in rows if r["name"] not in classified]
     region_map()
     m = majors()
+    p = players()
     real = real_names(rows, m)
-    print(f"{len(rows)} corpus names, {len(m)} Majors' teams, {len(real)} real names")
+    print(f"{len(rows)} corpus names, {len(m)} Majors' teams, {len(p)} players' countries, {len(real)} real names")
     if new:
         sys.exit(f"{len(new)} corpus names not in curated/classified.tsv (read them by hand): {new[:20]}")
 

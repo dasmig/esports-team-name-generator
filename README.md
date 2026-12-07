@@ -19,13 +19,13 @@ Fictional esports team names, tags and leagues in the shapes of real Counter-Str
 
 - **Full Names and Tags**. "Cold Gust Gaming", "Team 9Stratiq", "Royal Shoguns Legion" with the Majors' full-name forms, and a 2 to 5 character tag ("CG", "9STR", "RSL") by the rules broadcasts use.
 
-- **Never a Real Team**. Every name and tag is checked against about 1,600 real teams, aliases and sponsor brands, in any spelling ("FaZe", "faze", "Team F4ze") and one letter away, and redrawn. `is_real()` checks a name a player types; `get_tag()` tags it. Only hashes are shipped, never the names.
+- **Never a Real Team**. Every name and tag is checked against about 2,100 real teams, aliases, sponsor brands and bookmakers, in any spelling ("FaZe", "faze", "Team F4ze") and one letter away, and 3,500 real sports clubs, and redrawn. `is_real()` checks a name a player types; `get_tag()` tags it. Only hashes are shipped, never the names.
 
 - **Leagues**. `get_league()` fills a ranking of any size with no two names or tags alike, tiers in one ranking's proportions, regions by the standings' shares, and optional academies.
 
 - **Divisions**. Academies ("Kestrel Academy"), women's rosters ("Kestrel fe") and former rosters ("ex-Kestrel") of a drawn team or one of yours.
 
-- **Regions and Languages**. Valve's three regions; local words in Portuguese, Spanish, Japanese, Russian, Polish and Chinese; club names with real towns of the team's country.
+- **Regions and Languages**. Valve's three regions; local words in Portuguese, Spanish, Japanese, Russian, Polish and Chinese; club names with real towns of the countries that play in the region, in their own club words.
 
 - **Deterministic Seeding**. `get_team(request, seed)` gives the same team everywhere, and a forced field leaves the other draws alone.
 
