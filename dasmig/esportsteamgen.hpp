@@ -59,9 +59,9 @@ enum class team_tier : std::uint8_t
 /// @brief The shape of a team's short name (design section 5.2).
 enum class team_shape : std::uint8_t
 {
-    word,         ///< A common word: "Legacy", "Falcons".
+    word,         ///< A common word: "Crown", "Haven".
     compound,     ///< Two words, or one made of two: "Rare Copper", "IronForge".
-    coined,       ///< An invented word: "Vexora".
+    coined,       ///< An invented word: "Belnyx".
     acronym,      ///< Letters, with an expansion as the full name: "IWG".
     alphanumeric, ///< Letters and digits: "K7", "9 Ravens".
     latin,        ///< A Latin phrase: "Lupus Invictus".
@@ -101,6 +101,7 @@ enum class esports_team_table : std::uint8_t
     real       ///< `real.tsv`: hashes of the real names and tags refused.
 };
 
+/// @cond INTERNAL
 namespace esportsteamgen_detail
 {
 
@@ -756,6 +757,7 @@ template <typename Accept>
 }
 
 } // namespace esportsteamgen_detail
+/// @endcond
 
 /// @brief The lower-case name of a region, as in the data and JSON.
 /// @param r Region.

@@ -451,8 +451,8 @@ TEST_CASE("invalid requests", "[errors]")
     };
     bad([](esports_team_request& r) { r.country = "XX"; });
     bad([](esports_team_request& r) { r.language = "tr"; });
-    bad([](esports_team_request& r) { r.tag_length = 1; });
-    bad([](esports_team_request& r) { r.tag_length = 6; });
+    bad([](esports_team_request& r) { r.tag_length = std::uint8_t{1}; });
+    bad([](esports_team_request& r) { r.tag_length = std::uint8_t{6}; });
     bad([](esports_team_request& r) { r.max_length = 2; });
     bad([](esports_team_request& r) { r.parent = "Kestrel"; }); // a parent needs a division
     bad([](esports_team_request& r) { r.shape = team_shape::sponsor; r.sponsors = false; });
@@ -576,7 +576,8 @@ TEST_CASE("to_json and signature", "[json]")
     REQUIRE(w.str() == "[" + json + "]");
     esports_team_request r;
     r.division = team_division::former;
-    REQUIRE(gen.get_team(r, 99).to_json().find(R"("parent":")" + v.short_name + "\"") != std::string::npos);
+    const std::string parent_field = std::string{R"("parent":")"} + v.short_name + '"';
+    REQUIRE(gen.get_team(r, 99).to_json().find(parent_field) != std::string::npos);
 }
 
 TEST_CASE("enum names read back", "[conversion]")

@@ -679,22 +679,8 @@ inline constexpr std::array<std::string_view, 1> file_4{
         , 422},
 };
 
-// lite/esports_team.tsv
-inline constexpr std::array<std::string_view, 1> file_5{
-    std::string_view{
-        "# Sample catalogue written by tools/new-library.py. Replace it with the\n"
-        "# library's data and describe the data in doc/data.md (rule 6).\n"
-        "key\tlabel\tweight\n"
-        "alpha\tAlpha\t5\n"
-        "bravo\tBravo\t3\n"
-        "charlie\tCharlie\t1.5\n"
-        "delta\tDelta\t0.5\n"
-        "echo\tEcho\t0\n"
-        , 229},
-};
-
 // lite/forms.tsv
-inline constexpr std::array<std::string_view, 1> file_6{
+inline constexpr std::array<std::string_view, 1> file_5{
     std::string_view{
         "# Curated: scripts/curated/forms.tsv (see its first line for the sources)\n"
         "form\tweight\tshapes\n"
@@ -710,7 +696,7 @@ inline constexpr std::array<std::string_view, 1> file_6{
 };
 
 // lite/places.tsv
-inline constexpr std::array<std::string_view, 4> file_7{
+inline constexpr std::array<std::string_view, 4> file_6{
     std::string_view{
         "# Places for club names (design 5.3): city-generator's cities of 15,000 people or more with a name of up to 14 characters and two words, the largest 25 per country (lite) or 150 (full), weighted by the square root of the population\n"
         "country\tplace\tweight\n"
@@ -4500,7 +4486,7 @@ inline constexpr std::array<std::string_view, 4> file_7{
 };
 
 // lite/real.tsv
-inline constexpr std::array<std::string_view, 22> file_8{
+inline constexpr std::array<std::string_view, 22> file_7{
     std::string_view{
         "# Real names refused (design 6): fnv1a64 of 1604 folded real names from 8 sources, of their one-letter deletions from 6 letters, and of 221 real tags; never the names\n"
         "kind\thash\n"
@@ -17896,7 +17882,7 @@ inline constexpr std::array<std::string_view, 22> file_8{
 };
 
 // lite/regions.tsv
-inline constexpr std::array<std::string_view, 1> file_9{
+inline constexpr std::array<std::string_view, 1> file_8{
     std::string_view{
         "# Regions (design 3): each one's share of the standings' teams; local_rate, the share of word, local, club and joke names in a local language; and that language's shares (0.5 added)\n"
         "region\tkey\tvalue\n"
@@ -17928,7 +17914,7 @@ inline constexpr std::array<std::string_view, 1> file_9{
 };
 
 // lite/shapes.tsv
-inline constexpr std::array<std::string_view, 1> file_10{
+inline constexpr std::array<std::string_view, 1> file_9{
     std::string_view{
         "# Shapes by region and tier (design 5.2): the product of the region and tier margins of 761 hand-classified names of Valve's standings, 0.5 added to each count\n"
         "region\ttier\tshape\tweight\tevidence\n"
@@ -18092,7 +18078,7 @@ inline constexpr std::array<std::string_view, 1> file_10{
 };
 
 // lite/tags.tsv
-inline constexpr std::array<std::string_view, 1> file_11{
+inline constexpr std::array<std::string_view, 1> file_10{
     std::string_view{
         "# Tag rules and lengths (design 5.4): the 99 bracket codes of the Majors' Wikipedia pages, a proxy for the teams' own tags; 11 codes that follow no rule left out. block: 43 tags never drawn (curated/tag_block.tsv)\n"
         "kind\tvalue\tweight\n"
@@ -18151,7 +18137,7 @@ inline constexpr std::array<std::string_view, 1> file_11{
 };
 
 // lite/templates.tsv
-inline constexpr std::array<std::string_view, 1> file_12{
+inline constexpr std::array<std::string_view, 1> file_11{
     std::string_view{
         "# Curated: scripts/curated/templates.tsv (see its first line for the sources)\n"
         "shape\tlanguage\tscope\ttemplate\tfull\tweight\n"
@@ -18246,7 +18232,7 @@ inline constexpr std::array<std::string_view, 1> file_12{
 };
 
 // lite/words.tsv
-inline constexpr std::array<std::string_view, 4> file_13{
+inline constexpr std::array<std::string_view, 4> file_12{
     std::string_view{
         "# Word lists (design 5.3), curated: scripts/curated/words.tsv without the words set aside; English nouns, creatures, adjectives, groups and heritage words over 6 characters weighted by (6 / length)^3, as real names are short; noun_short, adjective_short and creature_short: the words of up to 5, 5 and 6 characters, for compounds\n"
         "language\tkind\tscope\tword\tweight\tflags\n"
@@ -20482,21 +20468,20 @@ inline constexpr std::array<std::string_view, 4> file_13{
         , 11426},
 };
 
-inline constexpr std::array<core::embedded_file, 14> files{{
+inline constexpr std::array<core::embedded_file, 13> files{{
     core::embedded_file{"lite/casing.tsv", file_0},
     core::embedded_file{"lite/coined.tsv", file_1},
     core::embedded_file{"lite/countries.tsv", file_2},
     core::embedded_file{"lite/digits.tsv", file_3},
     core::embedded_file{"lite/divisions.tsv", file_4},
-    core::embedded_file{"lite/esports_team.tsv", file_5},
-    core::embedded_file{"lite/forms.tsv", file_6},
-    core::embedded_file{"lite/places.tsv", file_7},
-    core::embedded_file{"lite/real.tsv", file_8},
-    core::embedded_file{"lite/regions.tsv", file_9},
-    core::embedded_file{"lite/shapes.tsv", file_10},
-    core::embedded_file{"lite/tags.tsv", file_11},
-    core::embedded_file{"lite/templates.tsv", file_12},
-    core::embedded_file{"lite/words.tsv", file_13},
+    core::embedded_file{"lite/forms.tsv", file_5},
+    core::embedded_file{"lite/places.tsv", file_6},
+    core::embedded_file{"lite/real.tsv", file_7},
+    core::embedded_file{"lite/regions.tsv", file_8},
+    core::embedded_file{"lite/shapes.tsv", file_9},
+    core::embedded_file{"lite/tags.tsv", file_10},
+    core::embedded_file{"lite/templates.tsv", file_11},
+    core::embedded_file{"lite/words.tsv", file_12},
 }};
 // clang-format on
 
