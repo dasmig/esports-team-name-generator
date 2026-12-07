@@ -10,7 +10,14 @@ from esportsteamgen_data import (CASINGS, CURATED, DERIVED, LOCAL_LANGUAGES, NEA
                                  sibling, write_all_tiers)
 
 TIER_NAMES = [t for t, _, _ in TIERS_OF_TEAMS]
-CASED_SHAPES = ("word", "compound", "coined", "heritage", "local", "the_group", "phrase", "joke", "sponsor")
+CASED_SHAPES = ("word", "compound", "coined", "heritage", "local", "the_group", "phrase", "joke", "sponsor", "club")
+# English kinds whose words are drawn shorter: real names are short (median 6 characters for a word,
+# 10 for a compound), so a word longer than SHORT characters has its weight times (SHORT / length)^3.
+SHORTENED_KINDS = ("noun", "creature", "adjective", "group", "heritage_adj", "heritage_people")
+SHORT = 6
+# Short copies of three kinds for compounds ("Rare Atom", "Fire Flux", "DragonClaw"): kind_short holds
+# the kind's words of up to this many characters.
+SHORT_COPIES = {"noun": 5, "adjective": 5, "creature": 6}
 LANGUAGE_NAMES = {"Portuguese": "pt", "Spanish": "es", "Castilian": "es", "Japanese": "ja", "Russian": "ru",
                   "Polish": "pl", "Chinese": "zh", "Mandarin": "zh", "Mandarin Chinese": "zh", "Cantonese": "zh"}
 PLACES = {"lite": 25, "full": 150}
@@ -194,14 +201,27 @@ def tags_table():
     out = [{"kind": "rule", "value": k, "weight": rules[k]} for k in
            ("prefix", "initials", "whole", "consonants", "syllables") if rules[k]]
     out += [{"kind": "length", "value": str(k), "weight": lengths[k]} for k in sorted(lengths) if 2 <= k <= 5]
+    block = sorted({fold_tag(r["tag"]) for r in read_tsv(CURATED / "tag_block.tsv")})
+    out += [{"kind": "block", "value": t, "weight": 0} for t in block]
     write_all_tiers("tags.tsv", f"Tag rules and lengths (design 5.4): the {len(majors)} bracket codes of the Majors' "
-                    f"Wikipedia pages, a proxy for the teams' own tags; {rules['other']} codes that follow no rule left out",
+                    f"Wikipedia pages, a proxy for the teams' own tags; {rules['other']} codes that follow no rule left out. "
+                    f"block: {len(block)} tags never drawn (curated/tag_block.tsv)",
                     ["kind", "value", "weight"], out)
 
 
 def copy_curated():
     words = [r for r in read_tsv(CURATED / "words.tsv") if float(r["weight"]) > 0]
-    write_all_tiers("words.tsv", "Word lists (design 5.3), curated: scripts/curated/words.tsv without the words set aside",
+    short = [dict(r, kind=r["kind"] + "_short") for r in words
+             if r["language"] == "en" and r["kind"] in SHORT_COPIES and len(r["word"]) <= SHORT_COPIES[r["kind"]]]
+    for r in words:
+        if r["language"] == "en" and r["kind"] in SHORTENED_KINDS and len(r["word"]) > SHORT:
+            r["weight"] = float(r["weight"]) * (SHORT / len(r["word"])) ** 3
+    words += short
+    write_all_tiers("words.tsv", "Word lists (design 5.3), curated: scripts/curated/words.tsv without the words set aside; "
+                    f"English nouns, creatures, adjectives, groups and heritage words over {SHORT} characters weighted by "
+                    f"({SHORT} / length)^3, as real names are short; noun_short, adjective_short and creature_short: the words "
+                    f"of up to {SHORT_COPIES['noun']}, {SHORT_COPIES['adjective']} and {SHORT_COPIES['creature']} characters, "
+                    "for compounds",
                     ["language", "kind", "scope", "word", "weight", "flags"], words)
     for name, cols in (("coined.tsv", ["language", "part", "text", "weight"]),
                        ("templates.tsv", ["shape", "language", "scope", "template", "full", "weight"]),

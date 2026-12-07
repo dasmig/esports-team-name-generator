@@ -1,4 +1,4 @@
-# Word lists (design 5.3), curated: scripts/curated/words.tsv without the words set aside
+# Word lists (design 5.3), curated: scripts/curated/words.tsv without the words set aside; English nouns, creatures, adjectives, groups and heritage words over 6 characters weighted by (6 / length)^3, as real names are short; noun_short, adjective_short and creature_short: the words of up to 5, 5 and 6 characters, for compounds
 language	kind	scope	word	weight	flags
 en	acronym_tail	*	Gaming	3	
 en	acronym_tail	*	Esports	2	
@@ -18,7 +18,7 @@ en	acronym_tail	*	Legion	0.3
 en	acronym_tail	*	Alliance	0.3	
 en	acronym_tail	*	Dynasty	0.3	
 en	acronym_tail	*	Federation	0.2	
-en	adjective	*	Eternal	1	
+en	adjective	*	Eternal	0.6297	
 en	adjective	*	Rare	1	
 en	adjective	*	Inner	1	
 en	adjective	*	Gentle	1	
@@ -30,13 +30,13 @@ en	adjective	*	Black	1
 en	adjective	*	Red	1	
 en	adjective	*	Blue	1	
 en	adjective	*	White	1	
-en	adjective	*	Crimson	1	
-en	adjective	*	Scarlet	1	
+en	adjective	*	Crimson	0.6297	
+en	adjective	*	Scarlet	0.6297	
 en	adjective	*	Azure	1	
 en	adjective	*	Cobalt	1	
-en	adjective	*	Emerald	1	
+en	adjective	*	Emerald	0.6297	
 en	adjective	*	Amber	1	
-en	adjective	*	Obsidian	1	
+en	adjective	*	Obsidian	0.4219	
 en	adjective	*	Ivory	1	
 en	adjective	*	Onyx	1	
 en	adjective	*	Silver	1	
@@ -44,46 +44,46 @@ en	adjective	*	Bronze	1
 en	adjective	*	Copper	1	
 en	adjective	*	Rusty	0.5	
 en	adjective	*	Frozen	1	
-en	adjective	*	Burning	1	
-en	adjective	*	Blazing	1	
+en	adjective	*	Burning	0.6297	
+en	adjective	*	Blazing	0.6297	
 en	adjective	*	Molten	1	
-en	adjective	*	Electric	1	
+en	adjective	*	Electric	0.4219	
 en	adjective	*	Static	1	
 en	adjective	*	Atomic	1	
-en	adjective	*	Nuclear	1	
+en	adjective	*	Nuclear	0.6297	
 en	adjective	*	Cosmic	1	
 en	adjective	*	Solar	1	
 en	adjective	*	Lunar	1	
-en	adjective	*	Stellar	1	
+en	adjective	*	Stellar	0.6297	
 en	adjective	*	Astral	1	
-en	adjective	*	Celestial	1	
-en	adjective	*	Infernal	1	
+en	adjective	*	Celestial	0.2963	
+en	adjective	*	Infernal	0.4219	
 en	adjective	*	Savage	1	
 en	adjective	*	Wild	1	
 en	adjective	*	Feral	1	
 en	adjective	*	Fierce	1	
 en	adjective	*	Brutal	1	
-en	adjective	*	Ruthless	1	
-en	adjective	*	Relentless	1	
-en	adjective	*	Fearless	1	
-en	adjective	*	Reckless	1	
-en	adjective	*	Restless	1	
-en	adjective	*	Endless	1	
-en	adjective	*	Boundless	1	
-en	adjective	*	Limitless	1	
-en	adjective	*	Timeless	1	
-en	adjective	*	Nameless	1	
-en	adjective	*	Faceless	1	
+en	adjective	*	Ruthless	0.4219	
+en	adjective	*	Relentless	0.216	
+en	adjective	*	Fearless	0.4219	
+en	adjective	*	Reckless	0.4219	
+en	adjective	*	Restless	0.4219	
+en	adjective	*	Endless	0.6297	
+en	adjective	*	Boundless	0.2963	
+en	adjective	*	Limitless	0.2963	
+en	adjective	*	Timeless	0.4219	
+en	adjective	*	Nameless	0.4219	
+en	adjective	*	Faceless	0.4219	
 en	adjective	*	Hidden	1	
 en	adjective	*	Secret	1	
 en	adjective	*	Lost	1	
 en	adjective	*	Fallen	1	
 en	adjective	*	Rising	1	
 en	adjective	*	Risen	1	
-en	adjective	*	Ascended	1	
-en	adjective	*	Awakened	1	
-en	adjective	*	Forgotten	1	
-en	adjective	*	Ancient	1	
+en	adjective	*	Ascended	0.4219	
+en	adjective	*	Awakened	0.4219	
+en	adjective	*	Forgotten	0.2963	
+en	adjective	*	Ancient	0.6297	
 en	adjective	*	Elder	1	
 en	adjective	*	Young	1	
 en	adjective	*	New	1	
@@ -92,43 +92,43 @@ en	adjective	*	First	1
 en	adjective	*	Final	1	
 en	adjective	*	Prime	1	
 en	adjective	*	Royal	1	
-en	adjective	*	Imperial	1	
+en	adjective	*	Imperial	0.4219	
 en	adjective	*	Noble	1	
 en	adjective	*	Grand	1	
-en	adjective	*	Supreme	1	
-en	adjective	*	Absolute	1	
+en	adjective	*	Supreme	0.6297	
+en	adjective	*	Absolute	0.4219	
 en	adjective	*	Total	1	
 en	adjective	*	Pure	1	
 en	adjective	*	True	1	
-en	adjective	*	Vicious	1	
+en	adjective	*	Vicious	0.6297	
 en	adjective	*	Wicked	1	
 en	adjective	*	Rogue	1	
 en	adjective	*	Dark	1	
 en	adjective	*	Bright	1	
-en	adjective	*	Shining	1	
-en	adjective	*	Radiant	1	
+en	adjective	*	Shining	0.6297	
+en	adjective	*	Radiant	0.6297	
 en	adjective	*	Hollow	1	
 en	adjective	*	Broken	1	
-en	adjective	*	Shattered	1	
-en	adjective	*	Twisted	1	
+en	adjective	*	Shattered	0.2963	
+en	adjective	*	Twisted	0.6297	
 en	adjective	*	Toxic	1	
-en	adjective	*	Venomous	1	
+en	adjective	*	Venomous	0.4219	
 en	adjective	*	Lethal	1	
 en	adjective	*	Deadly	1	
 en	adjective	*	Mortal	1	
-en	adjective	*	Immortal	1	
+en	adjective	*	Immortal	0.4219	
 en	adjective	*	Divine	1	
 en	adjective	*	Sacred	0.5	
 en	adjective	*	Primal	1	
-en	adjective	*	Northern	1	
-en	adjective	*	Southern	1	
-en	adjective	*	Eastern	1	
-en	adjective	*	Western	1	
+en	adjective	*	Northern	0.4219	
+en	adjective	*	Southern	0.4219	
+en	adjective	*	Eastern	0.6297	
+en	adjective	*	Western	0.6297	
 en	adjective	*	Arctic	1	
 en	adjective	*	Polar	1	
-en	adjective	*	Tropical	1	
+en	adjective	*	Tropical	0.4219	
 en	adjective	*	Desert	1	
-en	adjective	*	Thunder	1	
+en	adjective	*	Thunder	0.6297	
 en	adjective	*	Storm	1	
 en	adjective	*	Shadow	1	
 en	adjective	*	Ghost	1	
@@ -142,20 +142,20 @@ en	adjective	*	Mighty	1
 en	adjective	*	Strong	1	
 en	adjective	*	Bold	1	
 en	adjective	*	Brave	1	
-en	adjective	*	Valiant	1	
+en	adjective	*	Valiant	0.6297	
 en	adjective	*	Loyal	1	
 en	adjective	*	Proud	1	
-en	adjective	*	Stubborn	1	
+en	adjective	*	Stubborn	0.4219	
 en	adjective	*	Lucky	1	
 en	adjective	*	Cursed	1	
-en	adjective	*	Blessed	0.5	
-en	adjective	*	Crowned	1	
+en	adjective	*	Blessed	0.3149	
+en	adjective	*	Crowned	0.6297	
 en	adjective	*	Masked	1	
-en	adjective	*	Armored	1	
+en	adjective	*	Armored	0.6297	
 en	adjective	*	Hooded	1	
-en	adjective	*	Smoking	1	
+en	adjective	*	Smoking	0.6297	
 en	adjective	*	Loaded	1	
-en	adjective	*	Charged	1	
+en	adjective	*	Charged	0.6297	
 en	adjective	*	Wired	1	
 en	adjective	*	Sharp	1	
 en	adjective	*	Keen	1	
@@ -167,185 +167,185 @@ en	adjective	*	Low	1
 en	adjective	*	Raw	1	
 en	adjective	*	Vital	1	
 en	adjective	*	Neon	1	
-en	adjective	*	Digital	1	
-en	adjective	*	Virtual	1	
+en	adjective	*	Digital	0.6297	
+en	adjective	*	Virtual	0.6297	
 en	adjective	*	Cyber	1	
-en	adjective	*	Quantum	1	
+en	adjective	*	Quantum	0.6297	
 en	adjective	*	Hyper	1	
 en	adjective	*	Ultra	1	
 en	adjective	*	Mega	1	
 en	adjective	*	Turbo	1	
 en	adjective	*	Nitro	1	
-en	creature	*	Falcons	1	
+en	creature	*	Falcons	0.6297	
 en	creature	*	Hawks	1	
 en	creature	*	Eagles	1	
 en	creature	*	Ravens	1	
 en	creature	*	Crows	1	
 en	creature	*	Owls	1	
-en	creature	*	Kestrels	1	
-en	creature	*	Harriers	1	
-en	creature	*	Condors	1	
-en	creature	*	Vultures	1	
-en	creature	*	Ospreys	1	
-en	creature	*	Buzzards	1	
+en	creature	*	Kestrels	0.4219	
+en	creature	*	Harriers	0.4219	
+en	creature	*	Condors	0.6297	
+en	creature	*	Vultures	0.4219	
+en	creature	*	Ospreys	0.6297	
+en	creature	*	Buzzards	0.4219	
 en	creature	*	Kites	1	
 en	creature	*	Herons	1	
 en	creature	*	Cranes	1	
-en	creature	*	Albatrosses	1	
-en	creature	*	Pelicans	1	
+en	creature	*	Albatrosses	0.1623	
+en	creature	*	Pelicans	0.4219	
 en	creature	*	Swifts	1	
 en	creature	*	Wolves	1	
 en	creature	*	Foxes	1	
-en	creature	*	Jackals	1	
-en	creature	*	Coyotes	1	
+en	creature	*	Jackals	0.6297	
+en	creature	*	Coyotes	0.6297	
 en	creature	*	Hyenas	1	
 en	creature	*	Lions	1	
 en	creature	*	Tigers	1	
-en	creature	*	Panthers	1	
-en	creature	*	Jaguars	1	
-en	creature	*	Leopards	1	
-en	creature	*	Cheetahs	1	
+en	creature	*	Panthers	0.4219	
+en	creature	*	Jaguars	0.6297	
+en	creature	*	Leopards	0.4219	
+en	creature	*	Cheetahs	0.4219	
 en	creature	*	Pumas	1	
-en	creature	*	Cougars	1	
+en	creature	*	Cougars	0.6297	
 en	creature	*	Lynxes	1	
-en	creature	*	Bobcats	1	
-en	creature	*	Ocelots	1	
+en	creature	*	Bobcats	0.6297	
+en	creature	*	Ocelots	0.6297	
 en	creature	*	Bears	1	
-en	creature	*	Grizzlies	1	
-en	creature	*	Wolverines	1	
-en	creature	*	Badgers	1	
-en	creature	*	Mongooses	1	
-en	creature	*	Weasels	1	
-en	creature	*	Ferrets	1	
+en	creature	*	Grizzlies	0.2963	
+en	creature	*	Wolverines	0.216	
+en	creature	*	Badgers	0.6297	
+en	creature	*	Mongooses	0.2963	
+en	creature	*	Weasels	0.6297	
+en	creature	*	Ferrets	0.6297	
 en	creature	*	Otters	1	
 en	creature	*	Bulls	1	
 en	creature	*	Bison	1	
-en	creature	*	Buffaloes	1	
+en	creature	*	Buffaloes	0.2963	
 en	creature	*	Rams	1	
-en	creature	*	Stallions	1	
-en	creature	*	Mustangs	1	
-en	creature	*	Broncos	1	
+en	creature	*	Stallions	0.2963	
+en	creature	*	Mustangs	0.4219	
+en	creature	*	Broncos	0.6297	
 en	creature	*	Rhinos	1	
-en	creature	*	Gorillas	1	
-en	creature	*	Baboons	1	
-en	creature	*	Mandrills	1	
+en	creature	*	Gorillas	0.4219	
+en	creature	*	Baboons	0.6297	
+en	creature	*	Mandrills	0.2963	
 en	creature	*	Sharks	1	
 en	creature	*	Orcas	1	
-en	creature	*	Barracudas	1	
-en	creature	*	Piranhas	1	
-en	creature	*	Stingrays	1	
-en	creature	*	Marlins	1	
-en	creature	*	Krakens	1	
+en	creature	*	Barracudas	0.216	
+en	creature	*	Piranhas	0.4219	
+en	creature	*	Stingrays	0.2963	
+en	creature	*	Marlins	0.6297	
+en	creature	*	Krakens	0.6297	
 en	creature	*	Squids	1	
-en	creature	*	Scorpions	1	
-en	creature	*	Hornets	1	
+en	creature	*	Scorpions	0.2963	
+en	creature	*	Hornets	0.6297	
 en	creature	*	Wasps	1	
-en	creature	*	Mantises	1	
-en	creature	*	Spiders	1	
-en	creature	*	Tarantulas	1	
+en	creature	*	Mantises	0.4219	
+en	creature	*	Spiders	0.6297	
+en	creature	*	Tarantulas	0.216	
 en	creature	*	Vipers	1	
 en	creature	*	Cobras	1	
-en	creature	*	Pythons	1	
+en	creature	*	Pythons	0.6297	
 en	creature	*	Mambas	1	
-en	creature	*	Rattlers	1	
+en	creature	*	Rattlers	0.4219	
 en	creature	*	Adders	1	
-en	creature	*	Basilisks	1	
-en	creature	*	Dragons	1	
-en	creature	*	Wyverns	1	
+en	creature	*	Basilisks	0.2963	
+en	creature	*	Dragons	0.6297	
+en	creature	*	Wyverns	0.6297	
 en	creature	*	Drakes	1	
-en	creature	*	Griffins	1	
+en	creature	*	Griffins	0.4219	
 en	creature	*	Hydras	1	
-en	creature	*	Chimeras	1	
-en	creature	*	Phoenixes	1	
-en	creature	*	Gargoyles	1	
+en	creature	*	Chimeras	0.4219	
+en	creature	*	Phoenixes	0.2963	
+en	creature	*	Gargoyles	0.2963	
 en	creature	*	Titans	1	
 en	creature	*	Giants	1	
 en	creature	*	Golems	1	
 en	creature	*	Trolls	1	
 en	creature	*	Ogres	1	
-en	creature	*	Goblins	1	
-en	creature	*	Specters	1	
-en	creature	*	Wraiths	1	
-en	creature	*	Phantoms	1	
+en	creature	*	Goblins	0.6297	
+en	creature	*	Specters	0.4219	
+en	creature	*	Wraiths	0.6297	
+en	creature	*	Phantoms	0.4219	
 en	creature	*	Ghosts	1	
 en	creature	*	Ghouls	1	
-en	creature	*	Banshees	1	
-en	creature	*	Reapers	1	
+en	creature	*	Banshees	0.4219	
+en	creature	*	Reapers	0.6297	
 en	creature	*	Demons	1	
 en	creature	*	Devils	1	
 en	creature	*	Fiends	1	
-en	creature	*	Hellhounds	1	
-en	creature	*	Valkyries	1	
-en	creature	*	Spartans	1	
-en	creature	*	Vikings	1	
-en	creature	*	Knights	1	
-en	creature	*	Samurai	1	
+en	creature	*	Hellhounds	0.216	
+en	creature	*	Valkyries	0.2963	
+en	creature	*	Spartans	0.4219	
+en	creature	*	Vikings	0.6297	
+en	creature	*	Knights	0.6297	
+en	creature	*	Samurai	0.6297	
 en	creature	*	Ronin	1	
 en	creature	*	Ninjas	1	
-en	creature	*	Shoguns	1	
-en	creature	*	Gladiators	1	
-en	creature	*	Centurions	1	
-en	creature	*	Legionnaires	1	
-en	creature	*	Warriors	1	
-en	creature	*	Raiders	1	
-en	creature	*	Hunters	1	
-en	creature	*	Rangers	1	
-en	creature	*	Wardens	1	
-en	creature	*	Sentinels	1	
-en	creature	*	Guardians	1	
-en	creature	*	Outlaws	1	
-en	creature	*	Renegades	1	
-en	creature	*	Mavericks	1	
+en	creature	*	Shoguns	0.6297	
+en	creature	*	Gladiators	0.216	
+en	creature	*	Centurions	0.216	
+en	creature	*	Legionnaires	0.125	
+en	creature	*	Warriors	0.4219	
+en	creature	*	Raiders	0.6297	
+en	creature	*	Hunters	0.6297	
+en	creature	*	Rangers	0.6297	
+en	creature	*	Wardens	0.6297	
+en	creature	*	Sentinels	0.2963	
+en	creature	*	Guardians	0.2963	
+en	creature	*	Outlaws	0.6297	
+en	creature	*	Renegades	0.2963	
+en	creature	*	Mavericks	0.2963	
 en	creature	*	Rebels	1	
 en	creature	*	Rogues	1	
-en	creature	*	Bandits	1	
-en	creature	*	Pirates	1	
-en	creature	*	Corsairs	1	
-en	creature	*	Mercenaries	1	
-en	creature	*	Assassins	1	
-en	creature	*	Snipers	1	
-en	creature	*	Gunslingers	1	
-en	creature	*	Wildcats	1	
-en	creature	*	Huskies	1	
-en	creature	*	Mastiffs	1	
-en	creature	*	Dobermans	1	
-en	creature	*	Bulldogs	1	
+en	creature	*	Bandits	0.6297	
+en	creature	*	Pirates	0.6297	
+en	creature	*	Corsairs	0.4219	
+en	creature	*	Mercenaries	0.1623	
+en	creature	*	Assassins	0.2963	
+en	creature	*	Snipers	0.6297	
+en	creature	*	Gunslingers	0.1623	
+en	creature	*	Wildcats	0.4219	
+en	creature	*	Huskies	0.6297	
+en	creature	*	Mastiffs	0.4219	
+en	creature	*	Dobermans	0.2963	
+en	creature	*	Bulldogs	0.4219	
 en	creature	*	Hounds	1	
-en	creature	*	Jackrabbits	1	
+en	creature	*	Jackrabbits	0.1623	
 en	creature	*	Hares	1	
-en	creature	*	Ravagers	1	
-en	creature	*	Stormbringers	0.5	
-en	creature	*	Nighthawks	1	
-en	creature	*	Thunderbirds	1	
-en	creature	*	Firebirds	1	
-en	creature	*	Ironclads	1	
-en	creature	*	Juggernauts	1	
-en	creature	*	Dreadnoughts	1	
-en	creature	*	Destroyers	1	
-en	creature	*	Vanguards	1	
-en	creature	*	Pioneers	1	
+en	creature	*	Ravagers	0.4219	
+en	creature	*	Stormbringers	0.0492	
+en	creature	*	Nighthawks	0.216	
+en	creature	*	Thunderbirds	0.125	
+en	creature	*	Firebirds	0.2963	
+en	creature	*	Ironclads	0.2963	
+en	creature	*	Juggernauts	0.1623	
+en	creature	*	Dreadnoughts	0.125	
+en	creature	*	Destroyers	0.216	
+en	creature	*	Vanguards	0.2963	
+en	creature	*	Pioneers	0.4219	
 en	creature	*	Nomads	1	
-en	creature	*	Drifters	1	
-en	creature	*	Wanderers	1	
-en	creature	*	Voyagers	1	
-en	creature	*	Pilgrims	1	
+en	creature	*	Drifters	0.4219	
+en	creature	*	Wanderers	0.2963	
+en	creature	*	Voyagers	0.4219	
+en	creature	*	Pilgrims	0.4219	
 en	creature	*	Kings	1	
 en	creature	*	Lords	1	
-en	creature	*	Monarchs	1	
-en	creature	*	Emperors	1	
+en	creature	*	Monarchs	0.4219	
+en	creature	*	Emperors	0.4219	
 en	creature	*	Barons	1	
 en	creature	*	Dukes	1	
 en	creature	*	Saints	1	
-en	creature	*	Sinners	1	
-en	creature	*	Heretics	1	
-en	creature	*	Prophets	1	
-en	creature	*	Oracles	1	
-en	creature	*	Wizards	1	
-en	creature	*	Warlocks	1	
-en	creature	*	Sorcerers	1	
-en	creature	*	Alchemists	1	
+en	creature	*	Sinners	0.6297	
+en	creature	*	Heretics	0.4219	
+en	creature	*	Prophets	0.4219	
+en	creature	*	Oracles	0.6297	
+en	creature	*	Wizards	0.6297	
+en	creature	*	Warlocks	0.4219	
+en	creature	*	Sorcerers	0.2963	
+en	creature	*	Alchemists	0.216	
 en	creature	*	Druids	1	
-en	creature	*	Shamans	1	
+en	creature	*	Shamans	0.6297	
 en	creature	*	Monks	1	
 en	cs_word	*	Clutch	1	
 en	cs_word	*	Entry	1	
@@ -398,193 +398,193 @@ en	cs_word	*	Kevlar	1
 en	group	*	Huns	1	
 en	group	*	Khans	1	
 en	group	*	Nomads	1	
-en	group	*	Outlaws	1	
-en	group	*	Drifters	1	
-en	group	*	Wardens	1	
-en	group	*	Watchmen	1	
+en	group	*	Outlaws	0.6297	
+en	group	*	Drifters	0.4219	
+en	group	*	Wardens	0.6297	
+en	group	*	Watchmen	0.4219	
 en	group	*	Ronin	1	
-en	group	*	Mercenaries	1	
-en	group	*	Rangers	1	
-en	group	*	Raiders	1	
-en	group	*	Marauders	1	
-en	group	*	Reapers	1	
+en	group	*	Mercenaries	0.1623	
+en	group	*	Rangers	0.6297	
+en	group	*	Raiders	0.6297	
+en	group	*	Marauders	0.2963	
+en	group	*	Reapers	0.6297	
 en	group	*	Wolves	1	
 en	group	*	Ravens	1	
 en	group	*	Hounds	1	
-en	group	*	Untouchables	1	
-en	group	*	Unknowns	1	
-en	group	*	Forsaken	1	
+en	group	*	Untouchables	0.125	
+en	group	*	Unknowns	0.4219	
+en	group	*	Forsaken	0.4219	
 en	group	*	Fallen	1	
 en	group	*	Chosen	1	
 en	group	*	Damned	1	
 en	group	*	Bold	1	
 en	group	*	Brave	1	
-en	group	*	Wild Ones	1	
-en	group	*	Lost Boys	0.5	
-en	group	*	Survivors	1	
-en	group	*	Veterans	1	
-en	group	*	Rookies	1	
+en	group	*	Wild Ones	0.2963	
+en	group	*	Lost Boys	0.1481	
+en	group	*	Survivors	0.2963	
+en	group	*	Veterans	0.4219	
+en	group	*	Rookies	0.6297	
 en	group	*	Rebels	1	
-en	group	*	Renegades	1	
-en	group	*	Pioneers	1	
-en	group	*	Founders	1	
+en	group	*	Renegades	0.2963	
+en	group	*	Pioneers	0.4219	
+en	group	*	Founders	0.4219	
 en	group	*	Elders	1	
-en	group	*	Legends	1	
+en	group	*	Legends	0.6297	
 en	group	*	Titans	1	
 en	group	*	Giants	1	
 en	group	*	Kings	1	
 en	group	*	Barons	1	
 en	group	*	Dukes	1	
 en	group	*	Saints	1	
-en	group	*	Sinners	1	
-en	group	*	Heretics	1	
-en	group	*	Faithless	1	
+en	group	*	Sinners	0.6297	
+en	group	*	Heretics	0.4219	
+en	group	*	Faithless	0.2963	
 en	group	*	Few	1	
 en	group	*	Many	1	
 en	group	*	Last	1	
 en	group	*	Others	1	
-en	group	*	Hunters	1	
-en	group	*	Strangers	1	
-en	group	*	Vagrants	1	
-en	group	*	Bandits	1	
-en	group	*	Pirates	1	
-en	group	*	Corsairs	1	
-en	group	*	Vikings	1	
-en	group	*	Spartans	1	
-en	group	*	Trojans	1	
-en	group	*	Highlanders	1	
-en	group	*	Northmen	1	
-en	group	*	Islanders	1	
-en	group	*	Mountaineers	1	
-en	group	*	Lowlanders	1	
+en	group	*	Hunters	0.6297	
+en	group	*	Strangers	0.2963	
+en	group	*	Vagrants	0.4219	
+en	group	*	Bandits	0.6297	
+en	group	*	Pirates	0.6297	
+en	group	*	Corsairs	0.4219	
+en	group	*	Vikings	0.6297	
+en	group	*	Spartans	0.4219	
+en	group	*	Trojans	0.6297	
+en	group	*	Highlanders	0.1623	
+en	group	*	Northmen	0.4219	
+en	group	*	Islanders	0.2963	
+en	group	*	Mountaineers	0.125	
+en	group	*	Lowlanders	0.216	
 en	group	*	Riders	1	
-en	group	*	Lancers	1	
-en	group	*	Hussars	1	
-en	group	*	Dragoons	1	
-en	group	*	Fusiliers	1	
-en	group	*	Grenadiers	1	
-en	group	*	Sappers	1	
-en	group	*	Snipers	1	
-en	group	*	Gunners	1	
-en	group	*	Specters	1	
-en	group	*	Phantoms	1	
-en	group	*	Shadows	1	
+en	group	*	Lancers	0.6297	
+en	group	*	Hussars	0.6297	
+en	group	*	Dragoons	0.4219	
+en	group	*	Fusiliers	0.2963	
+en	group	*	Grenadiers	0.216	
+en	group	*	Sappers	0.6297	
+en	group	*	Snipers	0.6297	
+en	group	*	Gunners	0.6297	
+en	group	*	Specters	0.4219	
+en	group	*	Phantoms	0.4219	
+en	group	*	Shadows	0.6297	
 en	group	*	Ghosts	1	
-en	group	*	Underdogs	1	
-en	group	*	Wanderers	1	
-en	group	*	Voyagers	1	
-en	group	*	Argonauts	1	
-en	group	*	Myrmidons	1	
+en	group	*	Underdogs	0.2963	
+en	group	*	Wanderers	0.2963	
+en	group	*	Voyagers	0.4219	
+en	group	*	Argonauts	0.2963	
+en	group	*	Myrmidons	0.2963	
 en	heritage_adj	americas	Andean	1	
-en	heritage_adj	americas	Amazonian	1	
+en	heritage_adj	americas	Amazonian	0.2963	
 en	heritage_adj	americas	Pampas	1	
-en	heritage_adj	americas	Patagonian	1	
-en	heritage_adj	americas	Caribbean	1	
-en	heritage_adj	americas	Atlantic	1	
-en	heritage_adj	americas	Pacific	1	
-en	heritage_adj	americas	Prairie	1	
+en	heritage_adj	americas	Patagonian	0.216	
+en	heritage_adj	americas	Caribbean	0.2963	
+en	heritage_adj	americas	Atlantic	0.4219	
+en	heritage_adj	americas	Pacific	0.6297	
+en	heritage_adj	americas	Prairie	0.6297	
 en	heritage_adj	americas	Sierra	1	
-en	heritage_adj	americas	Tropical	1	
+en	heritage_adj	americas	Tropical	0.4219	
 en	heritage_adj	americas	Gaucho	1	
-en	heritage_adj	americas	Cangaceiro	0.5	
+en	heritage_adj	americas	Cangaceiro	0.108	
 en	heritage_adj	americas	Aztec	0.5	
 en	heritage_adj	americas	Inca	0.5	
 en	heritage_adj	americas	Yankee	0.5	
-en	heritage_adj	americas	Frontier	1	
+en	heritage_adj	americas	Frontier	0.4219	
 en	heritage_adj	americas	Rocky	1	
-en	heritage_adj	americas	Appalachian	1	
+en	heritage_adj	americas	Appalachian	0.1623	
 en	heritage_adj	americas	Yukon	1	
-en	heritage_adj	americas	Laurentian	1	
-en	heritage_adj	americas	Austral	1	
+en	heritage_adj	americas	Laurentian	0.216	
+en	heritage_adj	americas	Austral	0.6297	
 en	heritage_adj	asia	Steppe	1	
-en	heritage_adj	asia	Himalayan	1	
+en	heritage_adj	asia	Himalayan	0.2963	
 en	heritage_adj	asia	Mekong	1	
 en	heritage_adj	asia	Gobi	1	
-en	heritage_adj	asia	Pacific	1	
-en	heritage_adj	asia	Oceanic	1	
-en	heritage_adj	asia	Austral	1	
-en	heritage_adj	asia	Siberian	1	
-en	heritage_adj	asia	Outback	1	
+en	heritage_adj	asia	Pacific	0.6297	
+en	heritage_adj	asia	Oceanic	0.6297	
+en	heritage_adj	asia	Austral	0.6297	
+en	heritage_adj	asia	Siberian	0.4219	
+en	heritage_adj	asia	Outback	0.6297	
 en	heritage_adj	asia	Coral	1	
 en	heritage_adj	asia	Jade	1	
 en	heritage_adj	asia	Silk	1	
 en	heritage_adj	asia	Dragon	1	
-en	heritage_adj	asia	Celestial	1	
-en	heritage_adj	asia	Samurai	1	
+en	heritage_adj	asia	Celestial	0.2963	
+en	heritage_adj	asia	Samurai	0.6297	
 en	heritage_adj	asia	Shogun	1	
 en	heritage_adj	asia	Kanto	1	
 en	heritage_adj	asia	Indus	1	
 en	heritage_adj	asia	Bengal	1	
 en	heritage_adj	asia	Ganges	1	
-en	heritage_adj	europe	Iberian	1	
+en	heritage_adj	europe	Iberian	0.6297	
 en	heritage_adj	europe	Celtic	1	
 en	heritage_adj	europe	Nordic	1	
 en	heritage_adj	europe	Baltic	1	
 en	heritage_adj	europe	Balkan	1	
-en	heritage_adj	europe	Carpathian	1	
+en	heritage_adj	europe	Carpathian	0.216	
 en	heritage_adj	europe	Alpine	1	
-en	heritage_adj	europe	Danubian	1	
-en	heritage_adj	europe	Adriatic	1	
-en	heritage_adj	europe	Hellenic	1	
-en	heritage_adj	europe	Thracian	1	
+en	heritage_adj	europe	Danubian	0.4219	
+en	heritage_adj	europe	Adriatic	0.4219	
+en	heritage_adj	europe	Hellenic	0.4219	
+en	heritage_adj	europe	Thracian	0.4219	
 en	heritage_adj	europe	Dacian	1	
 en	heritage_adj	europe	Gallic	1	
 en	heritage_adj	europe	Saxon	1	
-en	heritage_adj	europe	Varangian	1	
-en	heritage_adj	europe	Byzantine	1	
+en	heritage_adj	europe	Varangian	0.2963	
+en	heritage_adj	europe	Byzantine	0.2963	
 en	heritage_adj	europe	Boreal	1	
-en	heritage_adj	europe	Atlantic	1	
-en	heritage_adj	europe	Mediterranean	1	
-en	heritage_adj	europe	Anatolian	1	
-en	heritage_adj	europe	Levantine	1	
-en	heritage_adj	europe	Arabian	1	
-en	heritage_adj	europe	Pharaonic	1	
+en	heritage_adj	europe	Atlantic	0.4219	
+en	heritage_adj	europe	Mediterranean	0.0983	
+en	heritage_adj	europe	Anatolian	0.2963	
+en	heritage_adj	europe	Levantine	0.2963	
+en	heritage_adj	europe	Arabian	0.6297	
+en	heritage_adj	europe	Pharaonic	0.2963	
 en	heritage_adj	europe	Sahara	1	
-en	heritage_adj	europe	Ottoman	0.5	
-en	heritage_people	americas	Gauchos	1	
-en	heritage_people	americas	Cangaceiros	0.5	
-en	heritage_people	americas	Jaguar Warriors	1	
-en	heritage_people	americas	Eagle Warriors	1	
-en	heritage_people	americas	Llaneros	1	
-en	heritage_people	americas	Vaqueros	1	
-en	heritage_people	americas	Rangers	1	
-en	heritage_people	americas	Pioneers	1	
-en	heritage_people	americas	Frontiersmen	1	
-en	heritage_people	americas	Mounties	0.5	
+en	heritage_adj	europe	Ottoman	0.3149	
+en	heritage_people	americas	Gauchos	0.6297	
+en	heritage_people	americas	Cangaceiros	0.0811	
+en	heritage_people	americas	Jaguar Warriors	0.064	
+en	heritage_people	americas	Eagle Warriors	0.0787	
+en	heritage_people	americas	Llaneros	0.4219	
+en	heritage_people	americas	Vaqueros	0.4219	
+en	heritage_people	americas	Rangers	0.6297	
+en	heritage_people	americas	Pioneers	0.4219	
+en	heritage_people	americas	Frontiersmen	0.125	
+en	heritage_people	americas	Mounties	0.2109	
 en	heritage_people	asia	Huns	1	
 en	heritage_people	asia	Khans	1	
 en	heritage_people	asia	Horde	1	
-en	heritage_people	asia	Samurai	1	
+en	heritage_people	asia	Samurai	0.6297	
 en	heritage_people	asia	Ronin	1	
-en	heritage_people	asia	Shoguns	1	
+en	heritage_people	asia	Shoguns	0.6297	
 en	heritage_people	asia	Ninjas	1	
-en	heritage_people	asia	Mandarins	1	
-en	heritage_people	asia	Terracotta Warriors	1	
-en	heritage_people	asia	Steppe Riders	1	
-en	heritage_people	asia	Silk Raiders	1	
-en	heritage_people	asia	Dragon Guard	1	
-en	heritage_people	asia	Sea Nomads	1	
-en	heritage_people	europe	Vikings	1	
-en	heritage_people	europe	Spartans	1	
+en	heritage_people	asia	Mandarins	0.2963	
+en	heritage_people	asia	Terracotta Warriors	0.0315	
+en	heritage_people	asia	Steppe Riders	0.0983	
+en	heritage_people	asia	Silk Raiders	0.125	
+en	heritage_people	asia	Dragon Guard	0.125	
+en	heritage_people	asia	Sea Nomads	0.216	
+en	heritage_people	europe	Vikings	0.6297	
+en	heritage_people	europe	Spartans	0.4219	
 en	heritage_people	europe	Celts	1	
-en	heritage_people	europe	Normans	1	
+en	heritage_people	europe	Normans	0.6297	
 en	heritage_people	europe	Goths	1	
-en	heritage_people	europe	Visigoths	1	
-en	heritage_people	europe	Vandals	1	
+en	heritage_people	europe	Visigoths	0.2963	
+en	heritage_people	europe	Vandals	0.6297	
 en	heritage_people	europe	Gauls	1	
 en	heritage_people	europe	Saxons	1	
-en	heritage_people	europe	Varangians	1	
-en	heritage_people	europe	Hussars	1	
-en	heritage_people	europe	Thracians	1	
-en	heritage_people	europe	Dacians	1	
-en	heritage_people	europe	Illyrians	1	
-en	heritage_people	europe	Myrmidons	1	
-en	heritage_people	europe	Trojans	1	
-en	heritage_people	europe	Legionnaires	1	
-en	heritage_people	europe	Centurions	1	
-en	heritage_people	europe	Janissaries	0.5	
-en	heritage_people	europe	Highlanders	1	
-en	heritage_people	europe	Musketeers	1	
+en	heritage_people	europe	Varangians	0.216	
+en	heritage_people	europe	Hussars	0.6297	
+en	heritage_people	europe	Thracians	0.2963	
+en	heritage_people	europe	Dacians	0.6297	
+en	heritage_people	europe	Illyrians	0.2963	
+en	heritage_people	europe	Myrmidons	0.2963	
+en	heritage_people	europe	Trojans	0.6297	
+en	heritage_people	europe	Legionnaires	0.125	
+en	heritage_people	europe	Centurions	0.216	
+en	heritage_people	europe	Janissaries	0.0811	
+en	heritage_people	europe	Highlanders	0.1623	
+en	heritage_people	europe	Musketeers	0.216	
 en	joke_adj	*	Fluffy	1	
 en	joke_adj	*	Sleepy	1	
 en	joke_adj	*	Boring	1	
@@ -662,12 +662,12 @@ en	joke_adj	*	Shy	1
 en	joke_adj	*	Bold	1	
 en	joke_fixed	*	Chill Guys	1	
 en	joke_fixed	*	Basement Boys	1	
-en	joke_fixed	*	Rush B Forever	1	
+en	joke_fixed	*	Rush B Forever	0.2	
 en	joke_fixed	*	No Utility	1	
 en	joke_fixed	*	Eco Round	1	
-en	joke_fixed	*	Full Buy Gang	1	
+en	joke_fixed	*	Full Buy Gang	0.2	
 en	joke_fixed	*	Bad Decisions	1	
-en	joke_fixed	*	Last Minute Subs	1	
+en	joke_fixed	*	Last Minute Subs	0.2	
 en	joke_fixed	*	Lan Party	1	
 en	joke_fixed	*	Saturday Squad	1	
 en	joke_fixed	*	After Work	1	
@@ -679,23 +679,23 @@ en	joke_fixed	*	No Smokes	1
 en	joke_fixed	*	Wrong Site	1	
 en	joke_fixed	*	Late Rotation	1	
 en	joke_fixed	*	Save Round	1	
-en	joke_fixed	*	Force Buy Friday	1	
-en	joke_fixed	*	One Tap Wonders	1	
-en	joke_fixed	*	Spray and Pray	1	
-en	joke_fixed	*	Pray and Spray	1	
+en	joke_fixed	*	Force Buy Friday	0.2	
+en	joke_fixed	*	One Tap Wonders	0.2	
+en	joke_fixed	*	Spray and Pray	0.2	
+en	joke_fixed	*	Pray and Spray	0.2	
 en	joke_fixed	*	Default Settings	1	
 en	joke_fixed	*	Missing Sixth	1	
 en	joke_fixed	*	Five Stacks	1	
-en	joke_fixed	*	Four and a Sub	1	
-en	joke_fixed	*	Not Your Team	1	
+en	joke_fixed	*	Four and a Sub	0.2	
+en	joke_fixed	*	Not Your Team	0.2	
 en	joke_fixed	*	Random Name	1	
 en	joke_fixed	*	Name Pending	1	
 en	joke_fixed	*	TBD	1	
-en	joke_fixed	*	Team Name Here	1	
+en	joke_fixed	*	Team Name Here	0.2	
 en	joke_fixed	*	Placeholder	1	
 en	joke_fixed	*	Free Agents	1	
-en	joke_fixed	*	Lost in Mid	1	
-en	joke_fixed	*	Stuck in Smoke	1	
+en	joke_fixed	*	Lost in Mid	0.2	
+en	joke_fixed	*	Stuck in Smoke	0.2	
 en	joke_fixed	*	Wallbang Society	1	
 en	joke_fixed	*	Kevlar Club	1	
 en	joke_fixed	*	Bot Fraggers	1	
@@ -708,9 +708,9 @@ en	joke_fixed	*	Frame Drops	1
 en	joke_fixed	*	Alt Tab	1	
 en	joke_fixed	*	Ctrl Z	1	
 en	joke_fixed	*	Ready Up	1	
-en	joke_fixed	*	GG Go Next	1	
+en	joke_fixed	*	GG Go Next	0.2	
 en	joke_fixed	*	Next Round	1	
-en	joke_fixed	*	Half Buy Heroes	1	
+en	joke_fixed	*	Half Buy Heroes	0.2	
 en	joke_fixed	*	Pistol Kings	1	
 en	joke_fixed	*	Ninja Defusers	1	
 en	joke_fixed	*	Deagle Dads	1	
@@ -742,10 +742,10 @@ en	joke_fixed	*	No Comms	1
 en	joke_fixed	*	Bad Comms	1	
 en	joke_fixed	*	Comms Off	1	
 en	joke_fixed	*	Mic Muted	1	
-en	joke_fixed	*	Who Called That	1	
-en	joke_fixed	*	Trust Me Bro	1	
+en	joke_fixed	*	Who Called That	0.2	
+en	joke_fixed	*	Trust Me Bro	0.2	
 en	joke_fixed	*	Just Vibes	1	
-en	joke_fixed	*	Good Vibes Only	1	
+en	joke_fixed	*	Good Vibes Only	0.2	
 en	joke_fixed	*	Peak Mediocrity	1	
 en	joke_fixed	*	Almost Pros	1	
 en	joke_fixed	*	Nearly There	1	
@@ -838,26 +838,26 @@ en	noun	*	Legacy	1
 en	noun	*	Spirit	1	
 en	noun	*	Vision	1	
 en	noun	*	Empire	1	
-en	noun	*	Fortress	1	
+en	noun	*	Fortress	0.4219	
 en	noun	*	Legion	1	
-en	noun	*	Vanguard	1	
-en	noun	*	Dynasty	1	
-en	noun	*	Horizon	1	
-en	noun	*	Frontier	1	
+en	noun	*	Vanguard	0.4219	
+en	noun	*	Dynasty	0.6297	
+en	noun	*	Horizon	0.6297	
+en	noun	*	Frontier	0.4219	
 en	noun	*	Valor	1	
 en	noun	*	Glory	1	
 en	noun	*	Honor	1	
-en	noun	*	Triumph	1	
-en	noun	*	Resolve	1	
-en	noun	*	Instinct	1	
-en	noun	*	Momentum	1	
+en	noun	*	Triumph	0.6297	
+en	noun	*	Resolve	0.6297	
+en	noun	*	Instinct	0.4219	
+en	noun	*	Momentum	0.4219	
 en	noun	*	Pulse	1	
 en	noun	*	Rhythm	1	
-en	noun	*	Impulse	1	
-en	noun	*	Velocity	1	
-en	noun	*	Gravity	1	
-en	noun	*	Inertia	1	
-en	noun	*	Paradox	1	
+en	noun	*	Impulse	0.6297	
+en	noun	*	Velocity	0.4219	
+en	noun	*	Gravity	0.6297	
+en	noun	*	Inertia	0.6297	
+en	noun	*	Paradox	0.6297	
 en	noun	*	Enigma	1	
 en	noun	*	Cipher	1	
 en	noun	*	Matrix	1	
@@ -866,60 +866,60 @@ en	noun	*	Vertex	1
 en	noun	*	Apex	1	
 en	noun	*	Summit	1	
 en	noun	*	Zenith	1	
-en	noun	*	Pinnacle	1	
+en	noun	*	Pinnacle	0.4219	
 en	noun	*	Crown	1	
 en	noun	*	Throne	1	
-en	noun	*	Citadel	1	
-en	noun	*	Bastion	1	
-en	noun	*	Rampart	1	
-en	noun	*	Bulwark	1	
-en	noun	*	Outpost	1	
-en	noun	*	Garrison	1	
+en	noun	*	Citadel	0.6297	
+en	noun	*	Bastion	0.6297	
+en	noun	*	Rampart	0.6297	
+en	noun	*	Bulwark	0.6297	
+en	noun	*	Outpost	0.6297	
+en	noun	*	Garrison	0.4219	
 en	noun	*	Armada	1	
 en	noun	*	Fleet	1	
-en	noun	*	Brigade	1	
-en	noun	*	Battalion	1	
-en	noun	*	Regiment	1	
-en	noun	*	Platoon	1	
-en	noun	*	Squadron	1	
+en	noun	*	Brigade	0.6297	
+en	noun	*	Battalion	0.2963	
+en	noun	*	Regiment	0.4219	
+en	noun	*	Platoon	0.6297	
+en	noun	*	Squadron	0.4219	
 en	noun	*	Cohort	1	
-en	noun	*	Syndicate	1	
+en	noun	*	Syndicate	0.2963	
 en	noun	*	Cartel	1	
-en	noun	*	Collective	1	
+en	noun	*	Collective	0.216	
 en	noun	*	Union	1	
-en	noun	*	Alliance	1	
-en	noun	*	Covenant	1	
+en	noun	*	Alliance	0.4219	
+en	noun	*	Covenant	0.4219	
 en	noun	*	Pact	1	
 en	noun	*	Order	1	
 en	noun	*	Circle	1	
-en	noun	*	Council	1	
-en	noun	*	Assembly	1	
-en	noun	*	Faction	1	
+en	noun	*	Council	0.6297	
+en	noun	*	Assembly	0.4219	
+en	noun	*	Faction	0.6297	
 en	noun	*	Tribe	1	
-en	noun	*	Kingdom	1	
+en	noun	*	Kingdom	0.6297	
 en	noun	*	Realm	1	
-en	noun	*	Dominion	1	
-en	noun	*	Province	1	
-en	noun	*	Sanctum	1	
+en	noun	*	Dominion	0.4219	
+en	noun	*	Province	0.4219	
+en	noun	*	Sanctum	0.6297	
 en	noun	*	Haven	1	
 en	noun	*	Harbor	1	
 en	noun	*	Anchor	1	
-en	noun	*	Compass	1	
+en	noun	*	Compass	0.6297	
 en	noun	*	Beacon	1	
-en	noun	*	Lantern	1	
+en	noun	*	Lantern	0.6297	
 en	noun	*	Torch	1	
 en	noun	*	Flare	1	
 en	noun	*	Signal	1	
 en	noun	*	Echo	1	
-en	noun	*	Resonance	1	
-en	noun	*	Frequency	1	
+en	noun	*	Resonance	0.2963	
+en	noun	*	Frequency	0.2963	
 en	noun	*	Static	1	
-en	noun	*	Voltage	1	
-en	noun	*	Current	1	
-en	noun	*	Circuit	1	
-en	noun	*	Reactor	1	
+en	noun	*	Voltage	0.6297	
+en	noun	*	Current	0.6297	
+en	noun	*	Circuit	0.6297	
+en	noun	*	Reactor	0.6297	
 en	noun	*	Engine	1	
-en	noun	*	Turbine	1	
+en	noun	*	Turbine	0.6297	
 en	noun	*	Piston	1	
 en	noun	*	Forge	1	
 en	noun	*	Anvil	1	
@@ -935,274 +935,274 @@ en	noun	*	Quiver	1
 en	noun	*	Shield	1	
 en	noun	*	Aegis	1	
 en	noun	*	Helm	1	
-en	noun	*	Gauntlet	1	
+en	noun	*	Gauntlet	0.4219	
 en	noun	*	Armor	1	
 en	noun	*	Bullet	1	
-en	noun	*	Cartridge	1	
-en	noun	*	Trigger	1	
+en	noun	*	Cartridge	0.2963	
+en	noun	*	Trigger	0.6297	
 en	noun	*	Recoil	1	
-en	noun	*	Caliber	1	
+en	noun	*	Caliber	0.6297	
 en	noun	*	Barrel	1	
 en	noun	*	Scope	1	
-en	noun	*	Crosshair	1	
-en	noun	*	Grenade	1	
-en	noun	*	Shrapnel	1	
+en	noun	*	Crosshair	0.2963	
+en	noun	*	Grenade	0.6297	
+en	noun	*	Shrapnel	0.4219	
 en	noun	*	Rocket	1	
-en	noun	*	Missile	1	
-en	noun	*	Payload	1	
-en	noun	*	Warhead	1	
+en	noun	*	Missile	0.6297	
+en	noun	*	Payload	0.6297	
+en	noun	*	Warhead	0.6297	
 en	noun	*	Bunker	1	
 en	noun	*	Trench	1	
 en	noun	*	Siege	1	
 en	noun	*	Raid	1	
 en	noun	*	Ambush	1	
 en	noun	*	Blitz	1	
-en	noun	*	Onslaught	1	
-en	noun	*	Assault	1	
-en	noun	*	Offensive	1	
-en	noun	*	Vendetta	1	
-en	noun	*	Revenge	1	
-en	noun	*	Reckoning	1	
-en	noun	*	Verdict	1	
-en	noun	*	Judgment	1	
+en	noun	*	Onslaught	0.2963	
+en	noun	*	Assault	0.6297	
+en	noun	*	Offensive	0.2963	
+en	noun	*	Vendetta	0.4219	
+en	noun	*	Revenge	0.6297	
+en	noun	*	Reckoning	0.2963	
+en	noun	*	Verdict	0.6297	
+en	noun	*	Judgment	0.4219	
 en	noun	*	Oath	1	
 en	noun	*	Creed	1	
 en	noun	*	Code	1	
-en	noun	*	Doctrine	1	
+en	noun	*	Doctrine	0.4219	
 en	noun	*	Mantra	1	
 en	noun	*	Ritual	1	
 en	noun	*	Omen	1	
-en	noun	*	Prophecy	1	
+en	noun	*	Prophecy	0.4219	
 en	noun	*	Oracle	1	
 en	noun	*	Rune	1	
 en	noun	*	Sigil	1	
 en	noun	*	Totem	1	
 en	noun	*	Relic	1	
-en	noun	*	Artifact	1	
-en	noun	*	Talisman	1	
+en	noun	*	Artifact	0.4219	
+en	noun	*	Talisman	0.4219	
 en	noun	*	Amulet	1	
 en	noun	*	Crest	1	
 en	noun	*	Banner	1	
-en	noun	*	Standard	1	
+en	noun	*	Standard	0.4219	
 en	noun	*	Emblem	1	
-en	noun	*	Insignia	1	
+en	noun	*	Insignia	0.4219	
 en	noun	*	Ember	1	
-en	noun	*	Inferno	1	
+en	noun	*	Inferno	0.6297	
 en	noun	*	Blaze	1	
-en	noun	*	Wildfire	1	
-en	noun	*	Firestorm	1	
+en	noun	*	Wildfire	0.4219	
+en	noun	*	Firestorm	0.2963	
 en	noun	*	Cinder	1	
 en	noun	*	Spark	1	
 en	noun	*	Flame	1	
-en	noun	*	Furnace	1	
+en	noun	*	Furnace	0.6297	
 en	noun	*	Magma	1	
-en	noun	*	Volcano	1	
-en	noun	*	Eruption	1	
+en	noun	*	Volcano	0.6297	
+en	noun	*	Eruption	0.4219	
 en	noun	*	Quake	1	
 en	noun	*	Tremor	1	
-en	noun	*	Avalanche	1	
-en	noun	*	Glacier	1	
+en	noun	*	Avalanche	0.2963	
+en	noun	*	Glacier	0.6297	
 en	noun	*	Frost	1	
-en	noun	*	Blizzard	1	
-en	noun	*	Tempest	1	
+en	noun	*	Blizzard	0.4219	
+en	noun	*	Tempest	0.6297	
 en	noun	*	Storm	1	
-en	noun	*	Thunder	1	
-en	noun	*	Lightning	1	
-en	noun	*	Cyclone	1	
-en	noun	*	Typhoon	1	
-en	noun	*	Hurricane	1	
-en	noun	*	Monsoon	1	
-en	noun	*	Tsunami	1	
+en	noun	*	Thunder	0.6297	
+en	noun	*	Lightning	0.2963	
+en	noun	*	Cyclone	0.6297	
+en	noun	*	Typhoon	0.6297	
+en	noun	*	Hurricane	0.2963	
+en	noun	*	Monsoon	0.6297	
+en	noun	*	Tsunami	0.6297	
 en	noun	*	Tide	1	
-en	noun	*	Riptide	1	
-en	noun	*	Undertow	1	
-en	noun	*	Maelstrom	1	
+en	noun	*	Riptide	0.6297	
+en	noun	*	Undertow	0.4219	
+en	noun	*	Maelstrom	0.2963	
 en	noun	*	Vortex	1	
-en	noun	*	Whirlwind	1	
+en	noun	*	Whirlwind	0.2963	
 en	noun	*	Gale	1	
 en	noun	*	Zephyr	1	
-en	noun	*	Eclipse	1	
+en	noun	*	Eclipse	0.6297	
 en	noun	*	Nebula	1	
 en	noun	*	Quasar	1	
 en	noun	*	Pulsar	1	
 en	noun	*	Comet	1	
 en	noun	*	Meteor	1	
 en	noun	*	Nova	1	
-en	noun	*	Supernova	1	
+en	noun	*	Supernova	0.2963	
 en	noun	*	Orbit	1	
 en	noun	*	Galaxy	1	
 en	noun	*	Cosmos	1	
-en	noun	*	Singularity	1	
+en	noun	*	Singularity	0.1623	
 en	noun	*	Void	1	
 en	noun	*	Abyss	1	
 en	noun	*	Shadow	1	
 en	noun	*	Shade	1	
-en	noun	*	Phantom	1	
-en	noun	*	Specter	1	
+en	noun	*	Phantom	0.6297	
+en	noun	*	Specter	0.6297	
 en	noun	*	Wraith	1	
 en	noun	*	Ghost	1	
-en	noun	*	Spectre	1	
+en	noun	*	Spectre	0.6297	
 en	noun	*	Mirage	1	
-en	noun	*	Illusion	1	
-en	noun	*	Nightfall	1	
-en	noun	*	Midnight	1	
-en	noun	*	Twilight	1	
+en	noun	*	Illusion	0.4219	
+en	noun	*	Nightfall	0.2963	
+en	noun	*	Midnight	0.4219	
+en	noun	*	Twilight	0.4219	
 en	noun	*	Dusk	1	
 en	noun	*	Dawn	1	
-en	noun	*	Daybreak	1	
-en	noun	*	Sunrise	1	
-en	noun	*	Solstice	1	
-en	noun	*	Equinox	1	
-en	noun	*	Obsidian	1	
+en	noun	*	Daybreak	0.4219	
+en	noun	*	Sunrise	0.6297	
+en	noun	*	Solstice	0.4219	
+en	noun	*	Equinox	0.6297	
+en	noun	*	Obsidian	0.4219	
 en	noun	*	Onyx	1	
-en	noun	*	Granite	1	
+en	noun	*	Granite	0.6297	
 en	noun	*	Basalt	1	
 en	noun	*	Iron	1	
 en	noun	*	Steel	1	
-en	noun	*	Titanium	1	
+en	noun	*	Titanium	0.4219	
 en	noun	*	Cobalt	1	
 en	noun	*	Chrome	1	
 en	noun	*	Carbon	1	
-en	noun	*	Graphite	1	
-en	noun	*	Diamond	1	
-en	noun	*	Sapphire	1	
-en	noun	*	Emerald	1	
+en	noun	*	Graphite	0.4219	
+en	noun	*	Diamond	0.6297	
+en	noun	*	Sapphire	0.4219	
+en	noun	*	Emerald	0.6297	
 en	noun	*	Topaz	1	
 en	noun	*	Garnet	1	
 en	noun	*	Jade	1	
 en	noun	*	Amber	1	
 en	noun	*	Quartz	1	
-en	noun	*	Crystal	1	
+en	noun	*	Crystal	0.6297	
 en	noun	*	Prism	1	
-en	noun	*	Mercury	1	
-en	noun	*	Phoenix	1	
+en	noun	*	Mercury	0.6297	
+en	noun	*	Phoenix	0.6297	
 en	noun	*	Kraken	1	
-en	noun	*	Griffin	1	
+en	noun	*	Griffin	0.6297	
 en	noun	*	Hydra	1	
-en	noun	*	Chimera	1	
-en	noun	*	Basilisk	1	
-en	noun	*	Leviathan	1	
-en	noun	*	Behemoth	1	
+en	noun	*	Chimera	0.6297	
+en	noun	*	Basilisk	0.4219	
+en	noun	*	Leviathan	0.2963	
+en	noun	*	Behemoth	0.4219	
 en	noun	*	Titan	1	
-en	noun	*	Colossus	1	
+en	noun	*	Colossus	0.4219	
 en	noun	*	Golem	1	
-en	noun	*	Gargoyle	1	
+en	noun	*	Gargoyle	0.4219	
 en	noun	*	Sphinx	1	
-en	noun	*	Minotaur	1	
-en	noun	*	Cyclops	1	
+en	noun	*	Minotaur	0.4219	
+en	noun	*	Cyclops	0.6297	
 en	noun	*	Wyvern	1	
 en	noun	*	Dragon	1	
 en	noun	*	Drake	1	
-en	noun	*	Valkyrie	1	
-en	noun	*	Banshee	1	
-en	noun	*	Ragnarok	1	
-en	noun	*	Valhalla	1	
+en	noun	*	Valkyrie	0.4219	
+en	noun	*	Banshee	0.6297	
+en	noun	*	Ragnarok	0.4219	
+en	noun	*	Valhalla	0.4219	
 en	noun	*	Asgard	1	
-en	noun	*	Odyssey	1	
+en	noun	*	Odyssey	0.6297	
 en	noun	*	Exodus	1	
-en	noun	*	Genesis	1	
-en	noun	*	Revelation	1	
-en	noun	*	Ascension	1	
-en	noun	*	Uprising	1	
-en	noun	*	Rebellion	1	
-en	noun	*	Revolution	1	
-en	noun	*	Insurgence	1	
-en	noun	*	Resistance	1	
-en	noun	*	Defiance	1	
+en	noun	*	Genesis	0.6297	
+en	noun	*	Revelation	0.216	
+en	noun	*	Ascension	0.2963	
+en	noun	*	Uprising	0.4219	
+en	noun	*	Rebellion	0.2963	
+en	noun	*	Revolution	0.216	
+en	noun	*	Insurgence	0.216	
+en	noun	*	Resistance	0.216	
+en	noun	*	Defiance	0.4219	
 en	noun	*	Mutiny	1	
-en	noun	*	Anarchy	1	
+en	noun	*	Anarchy	0.6297	
 en	noun	*	Chaos	1	
 en	noun	*	Havoc	1	
 en	noun	*	Mayhem	1	
-en	noun	*	Carnage	1	
+en	noun	*	Carnage	0.6297	
 en	noun	*	Fury	1	
 en	noun	*	Rage	1	
 en	noun	*	Wrath	1	
 en	noun	*	Frenzy	1	
-en	noun	*	Madness	1	
-en	noun	*	Hysteria	1	
-en	noun	*	Euphoria	1	
-en	noun	*	Ecstasy	1	
-en	noun	*	Serenity	1	
-en	noun	*	Harmony	1	
+en	noun	*	Madness	0.6297	
+en	noun	*	Hysteria	0.4219	
+en	noun	*	Euphoria	0.4219	
+en	noun	*	Ecstasy	0.6297	
+en	noun	*	Serenity	0.4219	
+en	noun	*	Harmony	0.6297	
 en	noun	*	Unity	1	
-en	noun	*	Infinity	1	
-en	noun	*	Eternity	1	
-en	noun	*	Destiny	1	
-en	noun	*	Fortune	1	
+en	noun	*	Infinity	0.4219	
+en	noun	*	Eternity	0.4219	
+en	noun	*	Destiny	0.6297	
+en	noun	*	Fortune	0.6297	
 en	noun	*	Fate	1	
 en	noun	*	Karma	1	
-en	noun	*	Element	1	
-en	noun	*	Catalyst	1	
+en	noun	*	Element	0.6297	
+en	noun	*	Catalyst	0.4219	
 en	noun	*	Fusion	1	
-en	noun	*	Ignition	1	
-en	noun	*	Combustion	1	
-en	noun	*	Detonation	1	
+en	noun	*	Ignition	0.4219	
+en	noun	*	Combustion	0.216	
+en	noun	*	Detonation	0.216	
 en	noun	*	Impact	1	
-en	noun	*	Shockwave	1	
-en	noun	*	Aftershock	1	
-en	noun	*	Overdrive	1	
-en	noun	*	Overload	1	
-en	noun	*	Override	1	
-en	noun	*	Protocol	1	
-en	noun	*	Algorithm	1	
-en	noun	*	Mainframe	1	
-en	noun	*	Network	1	
-en	noun	*	Kingpin	1	
-en	noun	*	Monarch	1	
-en	noun	*	Sovereign	1	
+en	noun	*	Shockwave	0.2963	
+en	noun	*	Aftershock	0.216	
+en	noun	*	Overdrive	0.2963	
+en	noun	*	Overload	0.4219	
+en	noun	*	Override	0.4219	
+en	noun	*	Protocol	0.4219	
+en	noun	*	Algorithm	0.2963	
+en	noun	*	Mainframe	0.2963	
+en	noun	*	Network	0.6297	
+en	noun	*	Kingpin	0.6297	
+en	noun	*	Monarch	0.6297	
+en	noun	*	Sovereign	0.2963	
 en	noun	*	Regent	1	
-en	noun	*	Emperor	1	
-en	noun	*	Warlord	1	
-en	noun	*	Overlord	1	
-en	noun	*	Champion	1	
-en	noun	*	Conqueror	1	
-en	noun	*	Gladiator	1	
-en	noun	*	Centurion	1	
-en	noun	*	Sentinel	1	
-en	noun	*	Guardian	1	
+en	noun	*	Emperor	0.6297	
+en	noun	*	Warlord	0.6297	
+en	noun	*	Overlord	0.4219	
+en	noun	*	Champion	0.4219	
+en	noun	*	Conqueror	0.2963	
+en	noun	*	Gladiator	0.2963	
+en	noun	*	Centurion	0.2963	
+en	noun	*	Sentinel	0.4219	
+en	noun	*	Guardian	0.4219	
 en	noun	*	Warden	1	
-en	noun	*	Paladin	1	
+en	noun	*	Paladin	0.6297	
 en	noun	*	Ranger	1	
 en	noun	*	Hunter	1	
-en	noun	*	Stalker	1	
-en	noun	*	Predator	1	
+en	noun	*	Stalker	0.6297	
+en	noun	*	Predator	0.4219	
 en	noun	*	Raider	1	
-en	noun	*	Marauder	1	
-en	noun	*	Corsair	1	
-en	noun	*	Buccaneer	1	
-en	noun	*	Privateer	1	
+en	noun	*	Marauder	0.4219	
+en	noun	*	Corsair	0.6297	
+en	noun	*	Buccaneer	0.2963	
+en	noun	*	Privateer	0.2963	
 en	noun	*	Outlaw	1	
-en	noun	*	Renegade	1	
+en	noun	*	Renegade	0.4219	
 en	noun	*	Rogue	1	
-en	noun	*	Maverick	1	
+en	noun	*	Maverick	0.4219	
 en	noun	*	Nomad	1	
-en	noun	*	Drifter	1	
-en	noun	*	Wanderer	1	
-en	noun	*	Pilgrim	1	
-en	noun	*	Voyager	1	
-en	noun	*	Pioneer	1	
-en	noun	*	Explorer	1	
-en	noun	*	Navigator	1	
-en	noun	*	Pathfinder	1	
-en	noun	*	Trailblazer	1	
-en	noun	*	Vagabond	1	
+en	noun	*	Drifter	0.6297	
+en	noun	*	Wanderer	0.4219	
+en	noun	*	Pilgrim	0.6297	
+en	noun	*	Voyager	0.6297	
+en	noun	*	Pioneer	0.6297	
+en	noun	*	Explorer	0.4219	
+en	noun	*	Navigator	0.2963	
+en	noun	*	Pathfinder	0.216	
+en	noun	*	Trailblazer	0.1623	
+en	noun	*	Vagabond	0.4219	
 en	phrase_fixed	*	Into the Fray	1	
-en	phrase_fixed	*	Beyond Limits	1	
+en	phrase_fixed	*	Beyond Limits	5	
 en	phrase_fixed	*	Change the Game	1	
 en	phrase_fixed	*	Justice for Tomorrow	1	
 en	phrase_fixed	*	Against All Odds	1	
 en	phrase_fixed	*	Edge of Glory	1	
-en	phrase_fixed	*	Rise Above	1	
-en	phrase_fixed	*	Never Settle	1	
-en	phrase_fixed	*	No Mercy	1	
-en	phrase_fixed	*	No Surrender	1	
-en	phrase_fixed	*	Last Stand	1	
-en	phrase_fixed	*	Final Hour	1	
-en	phrase_fixed	*	Second Wind	1	
+en	phrase_fixed	*	Rise Above	5	
+en	phrase_fixed	*	Never Settle	5	
+en	phrase_fixed	*	No Mercy	5	
+en	phrase_fixed	*	No Surrender	5	
+en	phrase_fixed	*	Last Stand	5	
+en	phrase_fixed	*	Final Hour	5	
+en	phrase_fixed	*	Second Wind	5	
 en	phrase_fixed	*	Fight or Flight	1	
-en	phrase_fixed	*	Born Ready	1	
-en	phrase_fixed	*	Built Different	1	
+en	phrase_fixed	*	Born Ready	5	
+en	phrase_fixed	*	Built Different	5	
 en	phrase_fixed	*	Hold the Line	1	
 en	phrase_fixed	*	Out of Time	1	
 en	phrase_fixed	*	Point of No Return	1	
@@ -1223,9 +1223,9 @@ en	phrase_fixed	*	Echoes of War	1
 en	phrase_fixed	*	Dawn of Legends	1	
 en	phrase_fixed	*	Call to Arms	1	
 en	phrase_fixed	*	Ready or Not	1	
-en	phrase_fixed	*	All In	1	
+en	phrase_fixed	*	All In	5	
 en	phrase_fixed	*	Now or Never	1	
-en	phrase_fixed	*	Fortune Favors	1	
+en	phrase_fixed	*	Fortune Favors	5	
 en	phrase_fixed	*	Beyond the Horizon	1	
 en	phrase_fixed	*	Under the Radar	1	
 en	phrase_fixed	*	Behind Enemy Lines	1	
@@ -1316,15 +1316,15 @@ es	joke_fixed	*	Los Vecinos	1
 es	joke_fixed	*	Los Cansados	1	
 es	joke_fixed	*	Los Pibes	1	
 es	joke_fixed	*	Los Muchachos	1	
-es	joke_fixed	*	Club del Mate	1	
-es	joke_fixed	*	Los del Fondo	1	
+es	joke_fixed	*	Club del Mate	0.2	
+es	joke_fixed	*	Los del Fondo	0.2	
 es	joke_fixed	*	Sin Balas	1	
 es	joke_fixed	*	Los Jubilados	1	
 es	joke_fixed	*	Los Tacos	1	
 es	joke_fixed	*	Los Panas	1	
 es	joke_fixed	*	Los Compas	1	
-es	joke_fixed	*	La Banda del Rush	1	
-es	joke_fixed	*	Los Sin Utilidad	1	
+es	joke_fixed	*	La Banda del Rush	0.2	
+es	joke_fixed	*	Los Sin Utilidad	0.2	
 es	joke_fixed	*	Los Dormidos	1	
 es	local	*	Garra	1	
 es	local	*	Tormenta	1	
@@ -1566,7 +1566,7 @@ la	latin_noun	*	Rex	1	m
 la	latin_noun	*	Regnum	1	n
 la	latin_noun	*	Cohors	1	f
 la	latin_noun	*	Turma	1	f
-pl	joke_fixed	*	Chłopaki z Piwnicy	1	
+pl	joke_fixed	*	Chłopaki z Piwnicy	0.2	
 pl	joke_fixed	*	Wujkowie	1	
 pl	joke_fixed	*	Leniwe Koty	1	
 pl	joke_fixed	*	Pierogi Gang	1	
@@ -1574,7 +1574,7 @@ pl	joke_fixed	*	Złote Kartofle	1
 pl	joke_fixed	*	Sąsiedzi	1	
 pl	joke_fixed	*	Bez Granatów	1	
 pl	joke_fixed	*	Drużyna Kiełbasy	1	
-pl	joke_fixed	*	Ekipa z Bloku	1	
+pl	joke_fixed	*	Ekipa z Bloku	0.2	
 pl	joke_fixed	*	Kumple	1	
 pl	joke_fixed	*	Szwagrowie	1	
 pl	joke_fixed	*	Emeryci	1	
@@ -1626,22 +1626,22 @@ pl	local	*	Wilcza Wataha	1
 pl	local	*	Biały Orzeł	1	
 pl	local	*	Czarny Smok	1	
 pl	local	*	Stalowe Wilki	1	
-pt	joke_fixed	*	Tropa do Pastel	1	
-pt	joke_fixed	*	Bonde do Rush	1	
-pt	joke_fixed	*	Turma do Churrasco	1	
-pt	joke_fixed	*	Os Sem Bala	1	
-pt	joke_fixed	*	Galera do Eco	1	
-pt	joke_fixed	*	Firma do Pagode	1	
-pt	joke_fixed	*	Tropa da Madrugada	1	
+pt	joke_fixed	*	Tropa do Pastel	0.2	
+pt	joke_fixed	*	Bonde do Rush	0.2	
+pt	joke_fixed	*	Turma do Churrasco	0.2	
+pt	joke_fixed	*	Os Sem Bala	0.2	
+pt	joke_fixed	*	Galera do Eco	0.2	
+pt	joke_fixed	*	Firma do Pagode	0.2	
+pt	joke_fixed	*	Tropa da Madrugada	0.2	
 pt	joke_fixed	*	Os Patinhos	1	
 pt	joke_fixed	*	Família Pastel	1	
-pt	joke_fixed	*	Bonde da Smoke	1	
-pt	joke_fixed	*	Turma do Café	1	
+pt	joke_fixed	*	Bonde da Smoke	0.2	
+pt	joke_fixed	*	Turma do Café	0.2	
 pt	joke_fixed	*	Os Boleiros	1	
 pt	joke_fixed	*	Desempregados FC	1	
-pt	joke_fixed	*	Tropa do Açaí	1	
+pt	joke_fixed	*	Tropa do Açaí	0.2	
 pt	joke_fixed	*	Os Cansados	1	
-pt	joke_fixed	*	Bonde dos Carecas	1	
+pt	joke_fixed	*	Bonde dos Carecas	0.2	
 pt	local	*	Garra	1	
 pt	local	*	Raça	1	
 pt	local	*	Tropa	1	
@@ -1813,3 +1813,413 @@ zh	local	*	Lieyan	1
 zh	local	*	Xingchen	1	
 zh	local	*	Yunlong	1	
 zh	local	*	Haifeng	1	
+en	academy_own	*	Javelins	1	
+en	academy_own	*	Prodigy	1	
+en	academy_own	*	Youngbloods	1	
+en	academy_own	*	Cubs	1	
+en	academy_own	*	Pups	1	
+en	academy_own	*	Fledglings	1	
+en	academy_own	*	Rookies	1	
+en	academy_own	*	Hatchlings	1	
+en	academy_own	*	Sparks	1	
+en	academy_own	*	Embers	1	
+en	academy_own	*	Seedlings	1	
+en	academy_own	*	Sprouts	1	
+en	academy_own	*	Juniors	1	
+en	academy_own	*	Cadets	1	
+en	academy_own	*	Squires	1	
+en	academy_own	*	Apprentices	1	
+en	academy_own	*	Recruits	1	
+en	academy_own	*	Prodigies	1	
+en	academy_own	*	Talents	1	
+en	academy_own	*	Rising	1	
+en	academy_own	*	Next Gen	1	
+en	academy_own	*	Newbloods	1	
+en	academy_own	*	Whelps	1	
+en	academy_own	*	Kits	1	
+en	academy_own	*	Foals	1	
+en	female_own	*	Valkyries	1	
+en	female_own	*	Athena	1	
+en	female_own	*	Shimmer	1	
+en	female_own	*	Amazons	1	
+en	female_own	*	Sirens	1	
+en	female_own	*	Furies	1	
+en	female_own	*	Aurora	1	
+en	female_own	*	Artemis	1	
+en	female_own	*	Lionesses	1	
+en	female_own	*	Huntresses	1	
+en	female_own	*	Queens	1	
+en	female_own	*	Duchesses	1	
+en	female_own	*	Empresses	1	
+en	female_own	*	Nova	1	
+en	female_own	*	Selene	1	
+en	female_own	*	Freya	1	
+en	female_own	*	Minerva	1	
+en	female_own	*	Banshees	1	
+en	female_own	*	Harpies	1	
+en	female_own	*	Nymphs	1	
+en	female_own	*	Graces	1	
+en	female_own	*	Muses	1	
+en	female_own	*	Seraphs	1	
+en	female_own	*	Radiance	1	
+en	female_own	*	Starlight	1	
+en	noun	*	Aura	1	
+en	noun	*	Envy	1	
+en	noun	*	Hype	1	
+en	noun	*	Lore	1	
+en	noun	*	Rave	1	
+en	noun	*	Wave	1	
+en	noun	*	Mana	1	
+en	noun	*	Arch	1	
+en	noun	*	Dash	1	
+en	noun	*	Core	1	
+en	noun	*	Crux	1	
+en	noun	*	Fang	1	
+en	noun	*	Flux	1	
+en	noun	*	Glow	1	
+en	noun	*	Grit	1	
+en	noun	*	Halo	1	
+en	noun	*	Haze	1	
+en	noun	*	Iris	1	
+en	noun	*	Jinx	1	
+en	noun	*	Mist	1	
+en	noun	*	Myth	1	
+en	noun	*	Peak	1	
+en	noun	*	Pike	1	
+en	noun	*	Pyre	1	
+en	noun	*	Rift	1	
+en	noun	*	Rook	1	
+en	noun	*	Sage	1	
+en	noun	*	Scar	1	
+en	noun	*	Silk	1	
+en	noun	*	Soul	1	
+en	noun	*	Spur	1	
+en	noun	*	Vale	1	
+en	noun	*	Veil	1	
+en	noun	*	Volt	1	
+en	noun	*	Wisp	1	
+en	noun	*	Zeal	1	
+en	noun	*	Zen	1	
+en	noun	*	Ash	1	
+en	noun	*	Ark	1	
+en	noun	*	Axe	1	
+en	noun	*	Ace	1	
+en	noun	*	Orb	1	
+en	noun	*	Ore	1	
+en	noun	*	Ray	1	
+en	noun	*	Sol	1	
+en	noun	*	Ion	1	
+en	noun	*	Arc	1	
+en	noun	*	Aim	1	
+en	noun	*	Vibe	1	
+en	noun	*	Hex	1	
+en	noun	*	Kin	1	
+en	noun	*	Lux	1	
+en	noun	*	Nox	1	
+en	noun	*	Oak	1	
+en	noun	*	Rush	1	
+en	noun	*	Grim	1	
+en	noun	*	Bane	1	
+en	noun	*	Claw	1	
+en	noun	*	Fuse	1	
+en	noun	*	Gust	1	
+en	noun	*	Husk	1	
+en	noun	*	Jolt	1	
+en	noun	*	Keel	1	
+en	noun	*	Mace	1	
+en	noun	*	Nest	1	
+en	noun	*	Quill	1	
+en	noun	*	Reef	1	
+en	noun	*	Rend	1	
+en	noun	*	Ruin	1	
+en	noun	*	Sear	1	
+en	noun	*	Shard	1	
+en	noun	*	Skye	1	
+en	noun	*	Slate	1	
+en	noun	*	Spire	1	
+en	noun	*	Surge	1	
+en	noun	*	Vanta	1	
+en	noun	*	Vigil	1	
+en	noun	*	Ward	1	
+en	noun	*	Zest	1	
+en	adjective_short	*	Rare	1	
+en	adjective_short	*	Inner	1	
+en	adjective_short	*	Iron	1	
+en	adjective_short	*	Steel	1	
+en	adjective_short	*	Black	1	
+en	adjective_short	*	Red	1	
+en	adjective_short	*	Blue	1	
+en	adjective_short	*	White	1	
+en	adjective_short	*	Azure	1	
+en	adjective_short	*	Amber	1	
+en	adjective_short	*	Ivory	1	
+en	adjective_short	*	Onyx	1	
+en	adjective_short	*	Rusty	0.5	
+en	adjective_short	*	Solar	1	
+en	adjective_short	*	Lunar	1	
+en	adjective_short	*	Wild	1	
+en	adjective_short	*	Feral	1	
+en	adjective_short	*	Lost	1	
+en	adjective_short	*	Risen	1	
+en	adjective_short	*	Elder	1	
+en	adjective_short	*	Young	1	
+en	adjective_short	*	New	1	
+en	adjective_short	*	Last	1	
+en	adjective_short	*	First	1	
+en	adjective_short	*	Final	1	
+en	adjective_short	*	Prime	1	
+en	adjective_short	*	Royal	1	
+en	adjective_short	*	Noble	1	
+en	adjective_short	*	Grand	1	
+en	adjective_short	*	Total	1	
+en	adjective_short	*	Pure	1	
+en	adjective_short	*	True	1	
+en	adjective_short	*	Rogue	1	
+en	adjective_short	*	Dark	1	
+en	adjective_short	*	Toxic	1	
+en	adjective_short	*	Polar	1	
+en	adjective_short	*	Storm	1	
+en	adjective_short	*	Ghost	1	
+en	adjective_short	*	Night	1	
+en	adjective_short	*	Swift	1	
+en	adjective_short	*	Rapid	1	
+en	adjective_short	*	Quick	1	
+en	adjective_short	*	Heavy	1	
+en	adjective_short	*	Bold	1	
+en	adjective_short	*	Brave	1	
+en	adjective_short	*	Loyal	1	
+en	adjective_short	*	Proud	1	
+en	adjective_short	*	Lucky	1	
+en	adjective_short	*	Wired	1	
+en	adjective_short	*	Sharp	1	
+en	adjective_short	*	Keen	1	
+en	adjective_short	*	Cold	1	
+en	adjective_short	*	Hot	1	
+en	adjective_short	*	Deep	1	
+en	adjective_short	*	High	1	
+en	adjective_short	*	Low	1	
+en	adjective_short	*	Raw	1	
+en	adjective_short	*	Vital	1	
+en	adjective_short	*	Neon	1	
+en	adjective_short	*	Cyber	1	
+en	adjective_short	*	Hyper	1	
+en	adjective_short	*	Ultra	1	
+en	adjective_short	*	Mega	1	
+en	adjective_short	*	Turbo	1	
+en	adjective_short	*	Nitro	1	
+en	creature_short	*	Hawks	1	
+en	creature_short	*	Eagles	1	
+en	creature_short	*	Ravens	1	
+en	creature_short	*	Crows	1	
+en	creature_short	*	Owls	1	
+en	creature_short	*	Kites	1	
+en	creature_short	*	Herons	1	
+en	creature_short	*	Cranes	1	
+en	creature_short	*	Swifts	1	
+en	creature_short	*	Wolves	1	
+en	creature_short	*	Foxes	1	
+en	creature_short	*	Hyenas	1	
+en	creature_short	*	Lions	1	
+en	creature_short	*	Tigers	1	
+en	creature_short	*	Pumas	1	
+en	creature_short	*	Lynxes	1	
+en	creature_short	*	Bears	1	
+en	creature_short	*	Otters	1	
+en	creature_short	*	Bulls	1	
+en	creature_short	*	Bison	1	
+en	creature_short	*	Rams	1	
+en	creature_short	*	Rhinos	1	
+en	creature_short	*	Sharks	1	
+en	creature_short	*	Orcas	1	
+en	creature_short	*	Squids	1	
+en	creature_short	*	Wasps	1	
+en	creature_short	*	Vipers	1	
+en	creature_short	*	Cobras	1	
+en	creature_short	*	Mambas	1	
+en	creature_short	*	Adders	1	
+en	creature_short	*	Drakes	1	
+en	creature_short	*	Hydras	1	
+en	creature_short	*	Titans	1	
+en	creature_short	*	Giants	1	
+en	creature_short	*	Golems	1	
+en	creature_short	*	Trolls	1	
+en	creature_short	*	Ogres	1	
+en	creature_short	*	Ghosts	1	
+en	creature_short	*	Ghouls	1	
+en	creature_short	*	Demons	1	
+en	creature_short	*	Devils	1	
+en	creature_short	*	Fiends	1	
+en	creature_short	*	Ronin	1	
+en	creature_short	*	Ninjas	1	
+en	creature_short	*	Rebels	1	
+en	creature_short	*	Rogues	1	
+en	creature_short	*	Hounds	1	
+en	creature_short	*	Hares	1	
+en	creature_short	*	Nomads	1	
+en	creature_short	*	Kings	1	
+en	creature_short	*	Lords	1	
+en	creature_short	*	Barons	1	
+en	creature_short	*	Dukes	1	
+en	creature_short	*	Saints	1	
+en	creature_short	*	Druids	1	
+en	creature_short	*	Monks	1	
+en	noun_short	*	Valor	1	
+en	noun_short	*	Glory	1	
+en	noun_short	*	Honor	1	
+en	noun_short	*	Pulse	1	
+en	noun_short	*	Apex	1	
+en	noun_short	*	Crown	1	
+en	noun_short	*	Fleet	1	
+en	noun_short	*	Union	1	
+en	noun_short	*	Pact	1	
+en	noun_short	*	Order	1	
+en	noun_short	*	Tribe	1	
+en	noun_short	*	Realm	1	
+en	noun_short	*	Haven	1	
+en	noun_short	*	Torch	1	
+en	noun_short	*	Flare	1	
+en	noun_short	*	Echo	1	
+en	noun_short	*	Forge	1	
+en	noun_short	*	Anvil	1	
+en	noun_short	*	Blade	1	
+en	noun_short	*	Edge	1	
+en	noun_short	*	Sabre	1	
+en	noun_short	*	Spear	1	
+en	noun_short	*	Lance	1	
+en	noun_short	*	Arrow	1	
+en	noun_short	*	Bolt	1	
+en	noun_short	*	Aegis	1	
+en	noun_short	*	Helm	1	
+en	noun_short	*	Armor	1	
+en	noun_short	*	Scope	1	
+en	noun_short	*	Siege	1	
+en	noun_short	*	Raid	1	
+en	noun_short	*	Blitz	1	
+en	noun_short	*	Oath	1	
+en	noun_short	*	Creed	1	
+en	noun_short	*	Code	1	
+en	noun_short	*	Omen	1	
+en	noun_short	*	Rune	1	
+en	noun_short	*	Sigil	1	
+en	noun_short	*	Totem	1	
+en	noun_short	*	Relic	1	
+en	noun_short	*	Crest	1	
+en	noun_short	*	Ember	1	
+en	noun_short	*	Blaze	1	
+en	noun_short	*	Spark	1	
+en	noun_short	*	Flame	1	
+en	noun_short	*	Magma	1	
+en	noun_short	*	Quake	1	
+en	noun_short	*	Frost	1	
+en	noun_short	*	Storm	1	
+en	noun_short	*	Tide	1	
+en	noun_short	*	Gale	1	
+en	noun_short	*	Comet	1	
+en	noun_short	*	Nova	1	
+en	noun_short	*	Orbit	1	
+en	noun_short	*	Void	1	
+en	noun_short	*	Abyss	1	
+en	noun_short	*	Shade	1	
+en	noun_short	*	Ghost	1	
+en	noun_short	*	Dusk	1	
+en	noun_short	*	Dawn	1	
+en	noun_short	*	Onyx	1	
+en	noun_short	*	Iron	1	
+en	noun_short	*	Steel	1	
+en	noun_short	*	Topaz	1	
+en	noun_short	*	Jade	1	
+en	noun_short	*	Amber	1	
+en	noun_short	*	Prism	1	
+en	noun_short	*	Hydra	1	
+en	noun_short	*	Titan	1	
+en	noun_short	*	Golem	1	
+en	noun_short	*	Drake	1	
+en	noun_short	*	Chaos	1	
+en	noun_short	*	Havoc	1	
+en	noun_short	*	Fury	1	
+en	noun_short	*	Rage	1	
+en	noun_short	*	Wrath	1	
+en	noun_short	*	Unity	1	
+en	noun_short	*	Fate	1	
+en	noun_short	*	Karma	1	
+en	noun_short	*	Rogue	1	
+en	noun_short	*	Nomad	1	
+en	noun_short	*	Aura	1	
+en	noun_short	*	Envy	1	
+en	noun_short	*	Hype	1	
+en	noun_short	*	Lore	1	
+en	noun_short	*	Rave	1	
+en	noun_short	*	Wave	1	
+en	noun_short	*	Mana	1	
+en	noun_short	*	Arch	1	
+en	noun_short	*	Dash	1	
+en	noun_short	*	Core	1	
+en	noun_short	*	Crux	1	
+en	noun_short	*	Fang	1	
+en	noun_short	*	Flux	1	
+en	noun_short	*	Glow	1	
+en	noun_short	*	Grit	1	
+en	noun_short	*	Halo	1	
+en	noun_short	*	Haze	1	
+en	noun_short	*	Iris	1	
+en	noun_short	*	Jinx	1	
+en	noun_short	*	Mist	1	
+en	noun_short	*	Myth	1	
+en	noun_short	*	Peak	1	
+en	noun_short	*	Pike	1	
+en	noun_short	*	Pyre	1	
+en	noun_short	*	Rift	1	
+en	noun_short	*	Rook	1	
+en	noun_short	*	Sage	1	
+en	noun_short	*	Scar	1	
+en	noun_short	*	Silk	1	
+en	noun_short	*	Soul	1	
+en	noun_short	*	Spur	1	
+en	noun_short	*	Vale	1	
+en	noun_short	*	Veil	1	
+en	noun_short	*	Volt	1	
+en	noun_short	*	Wisp	1	
+en	noun_short	*	Zeal	1	
+en	noun_short	*	Zen	1	
+en	noun_short	*	Ash	1	
+en	noun_short	*	Ark	1	
+en	noun_short	*	Axe	1	
+en	noun_short	*	Ace	1	
+en	noun_short	*	Orb	1	
+en	noun_short	*	Ore	1	
+en	noun_short	*	Ray	1	
+en	noun_short	*	Sol	1	
+en	noun_short	*	Ion	1	
+en	noun_short	*	Arc	1	
+en	noun_short	*	Aim	1	
+en	noun_short	*	Vibe	1	
+en	noun_short	*	Hex	1	
+en	noun_short	*	Kin	1	
+en	noun_short	*	Lux	1	
+en	noun_short	*	Nox	1	
+en	noun_short	*	Oak	1	
+en	noun_short	*	Rush	1	
+en	noun_short	*	Grim	1	
+en	noun_short	*	Bane	1	
+en	noun_short	*	Claw	1	
+en	noun_short	*	Fuse	1	
+en	noun_short	*	Gust	1	
+en	noun_short	*	Husk	1	
+en	noun_short	*	Jolt	1	
+en	noun_short	*	Keel	1	
+en	noun_short	*	Mace	1	
+en	noun_short	*	Nest	1	
+en	noun_short	*	Quill	1	
+en	noun_short	*	Reef	1	
+en	noun_short	*	Rend	1	
+en	noun_short	*	Ruin	1	
+en	noun_short	*	Sear	1	
+en	noun_short	*	Shard	1	
+en	noun_short	*	Skye	1	
+en	noun_short	*	Slate	1	
+en	noun_short	*	Spire	1	
+en	noun_short	*	Surge	1	
+en	noun_short	*	Vanta	1	
+en	noun_short	*	Vigil	1	
+en	noun_short	*	Ward	1	
+en	noun_short	*	Zest	1	

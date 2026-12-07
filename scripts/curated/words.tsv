@@ -683,12 +683,12 @@ en	joke_adj	*	Shy	1		curated, read for offence
 en	joke_adj	*	Bold	1		curated, read for offence
 en	joke_fixed	*	Chill Guys	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Basement Boys	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Rush B Forever	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Rush B Forever	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	No Utility	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Eco Round	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Full Buy Gang	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Full Buy Gang	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Bad Decisions	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Last Minute Subs	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Last Minute Subs	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Lan Party	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Saturday Squad	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	After Work	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
@@ -700,23 +700,23 @@ en	joke_fixed	*	No Smokes	1		curated, read for offence; in-jokes of Counter-Stri
 en	joke_fixed	*	Wrong Site	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Late Rotation	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Save Round	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Force Buy Friday	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	One Tap Wonders	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Spray and Pray	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Pray and Spray	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Force Buy Friday	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	One Tap Wonders	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Spray and Pray	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Pray and Spray	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Default Settings	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Missing Sixth	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Five Stacks	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Four and a Sub	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Not Your Team	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Four and a Sub	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Not Your Team	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Random Name	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Name Pending	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	TBD	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Team Name Here	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Team Name Here	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Placeholder	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Free Agents	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Lost in Mid	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Stuck in Smoke	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Lost in Mid	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Stuck in Smoke	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Wallbang Society	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Kevlar Club	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Bot Fraggers	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
@@ -729,9 +729,9 @@ en	joke_fixed	*	Frame Drops	1		curated, read for offence; in-jokes of Counter-St
 en	joke_fixed	*	Alt Tab	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Ctrl Z	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Ready Up	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	GG Go Next	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	GG Go Next	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Next Round	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Half Buy Heroes	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Half Buy Heroes	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Pistol Kings	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Ninja Defusers	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Deagle Dads	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
@@ -763,10 +763,10 @@ en	joke_fixed	*	No Comms	1		curated, read for offence; in-jokes of Counter-Strik
 en	joke_fixed	*	Bad Comms	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Comms Off	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Mic Muted	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Who Called That	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Trust Me Bro	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Who Called That	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Trust Me Bro	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Just Vibes	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
-en	joke_fixed	*	Good Vibes Only	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
+en	joke_fixed	*	Good Vibes Only	0.2		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Peak Mediocrity	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Almost Pros	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
 en	joke_fixed	*	Nearly There	1		curated, read for offence; in-jokes of Counter-Strike and friends' teams
@@ -1211,21 +1211,21 @@ en	noun	*	Pathfinder	1		curated; myth, nature, space and gems words read from ni
 en	noun	*	Trailblazer	1		curated; myth, nature, space and gems words read from nickname-generator
 en	noun	*	Vagabond	1		curated; myth, nature, space and gems words read from nickname-generator
 en	phrase_fixed	*	Into the Fray	1		curated
-en	phrase_fixed	*	Beyond Limits	1		curated
+en	phrase_fixed	*	Beyond Limits	5		curated
 en	phrase_fixed	*	Change the Game	1		curated
 en	phrase_fixed	*	Justice for Tomorrow	1		curated
 en	phrase_fixed	*	Against All Odds	1		curated
 en	phrase_fixed	*	Edge of Glory	1		curated
-en	phrase_fixed	*	Rise Above	1		curated
-en	phrase_fixed	*	Never Settle	1		curated
-en	phrase_fixed	*	No Mercy	1		curated
-en	phrase_fixed	*	No Surrender	1		curated
-en	phrase_fixed	*	Last Stand	1		curated
-en	phrase_fixed	*	Final Hour	1		curated
-en	phrase_fixed	*	Second Wind	1		curated
+en	phrase_fixed	*	Rise Above	5		curated
+en	phrase_fixed	*	Never Settle	5		curated
+en	phrase_fixed	*	No Mercy	5		curated
+en	phrase_fixed	*	No Surrender	5		curated
+en	phrase_fixed	*	Last Stand	5		curated
+en	phrase_fixed	*	Final Hour	5		curated
+en	phrase_fixed	*	Second Wind	5		curated
 en	phrase_fixed	*	Fight or Flight	1		curated
-en	phrase_fixed	*	Born Ready	1		curated
-en	phrase_fixed	*	Built Different	1		curated
+en	phrase_fixed	*	Born Ready	5		curated
+en	phrase_fixed	*	Built Different	5		curated
 en	phrase_fixed	*	Hold the Line	1		curated
 en	phrase_fixed	*	Out of Time	1		curated
 en	phrase_fixed	*	Point of No Return	1		curated
@@ -1246,9 +1246,9 @@ en	phrase_fixed	*	Echoes of War	1		curated
 en	phrase_fixed	*	Dawn of Legends	1		curated
 en	phrase_fixed	*	Call to Arms	1		curated
 en	phrase_fixed	*	Ready or Not	1		curated
-en	phrase_fixed	*	All In	1		curated
+en	phrase_fixed	*	All In	5		curated
 en	phrase_fixed	*	Now or Never	1		curated
-en	phrase_fixed	*	Fortune Favors	1		curated
+en	phrase_fixed	*	Fortune Favors	5		curated
 en	phrase_fixed	*	Beyond the Horizon	1		curated
 en	phrase_fixed	*	Under the Radar	1		curated
 en	phrase_fixed	*	Behind Enemy Lines	1		curated
@@ -1340,15 +1340,15 @@ es	joke_fixed	*	Los Vecinos	1		curated, read for offence
 es	joke_fixed	*	Los Cansados	1		curated, read for offence
 es	joke_fixed	*	Los Pibes	1		curated, read for offence
 es	joke_fixed	*	Los Muchachos	1		curated, read for offence
-es	joke_fixed	*	Club del Mate	1		curated, read for offence
-es	joke_fixed	*	Los del Fondo	1		curated, read for offence
+es	joke_fixed	*	Club del Mate	0.2		curated, read for offence
+es	joke_fixed	*	Los del Fondo	0.2		curated, read for offence
 es	joke_fixed	*	Sin Balas	1		curated, read for offence
 es	joke_fixed	*	Los Jubilados	1		curated, read for offence
 es	joke_fixed	*	Los Tacos	1		curated, read for offence
 es	joke_fixed	*	Los Panas	1		curated, read for offence
 es	joke_fixed	*	Los Compas	1		curated, read for offence
-es	joke_fixed	*	La Banda del Rush	1		curated, read for offence
-es	joke_fixed	*	Los Sin Utilidad	1		curated, read for offence
+es	joke_fixed	*	La Banda del Rush	0.2		curated, read for offence
+es	joke_fixed	*	Los Sin Utilidad	0.2		curated, read for offence
 es	joke_fixed	*	Los Dormidos	1		curated, read for offence
 es	local	*	Garra	1		curated: Spanish words that read as a team
 es	local	*	Tormenta	1		curated: Spanish words that read as a team
@@ -1592,7 +1592,7 @@ la	latin_noun	*	Rex	1	m	curated; the weight column holds the noun's gender (m, f
 la	latin_noun	*	Regnum	1	n	curated; the weight column holds the noun's gender (m, f, n), not a weight
 la	latin_noun	*	Cohors	1	f	curated; the weight column holds the noun's gender (m, f, n), not a weight
 la	latin_noun	*	Turma	1	f	curated; the weight column holds the noun's gender (m, f, n), not a weight
-pl	joke_fixed	*	Chłopaki z Piwnicy	1		curated, read for offence
+pl	joke_fixed	*	Chłopaki z Piwnicy	0.2		curated, read for offence
 pl	joke_fixed	*	Wujkowie	1		curated, read for offence
 pl	joke_fixed	*	Leniwe Koty	1		curated, read for offence
 pl	joke_fixed	*	Pierogi Gang	1		curated, read for offence
@@ -1600,7 +1600,7 @@ pl	joke_fixed	*	Złote Kartofle	1		curated, read for offence
 pl	joke_fixed	*	Sąsiedzi	1		curated, read for offence
 pl	joke_fixed	*	Bez Granatów	1		curated, read for offence
 pl	joke_fixed	*	Drużyna Kiełbasy	1		curated, read for offence
-pl	joke_fixed	*	Ekipa z Bloku	1		curated, read for offence
+pl	joke_fixed	*	Ekipa z Bloku	0.2		curated, read for offence
 pl	joke_fixed	*	Kumple	1		curated, read for offence
 pl	joke_fixed	*	Szwagrowie	1		curated, read for offence
 pl	joke_fixed	*	Emeryci	1		curated, read for offence
@@ -1652,22 +1652,22 @@ pl	local	*	Wilcza Wataha	1		curated: Polish words that read as a team
 pl	local	*	Biały Orzeł	1		curated: Polish words that read as a team
 pl	local	*	Czarny Smok	1		curated: Polish words that read as a team
 pl	local	*	Stalowe Wilki	1		curated: Polish words that read as a team
-pt	joke_fixed	*	Tropa do Pastel	1		curated, read for offence
-pt	joke_fixed	*	Bonde do Rush	1		curated, read for offence
-pt	joke_fixed	*	Turma do Churrasco	1		curated, read for offence
-pt	joke_fixed	*	Os Sem Bala	1		curated, read for offence
-pt	joke_fixed	*	Galera do Eco	1		curated, read for offence
-pt	joke_fixed	*	Firma do Pagode	1		curated, read for offence
-pt	joke_fixed	*	Tropa da Madrugada	1		curated, read for offence
+pt	joke_fixed	*	Tropa do Pastel	0.2		curated, read for offence
+pt	joke_fixed	*	Bonde do Rush	0.2		curated, read for offence
+pt	joke_fixed	*	Turma do Churrasco	0.2		curated, read for offence
+pt	joke_fixed	*	Os Sem Bala	0.2		curated, read for offence
+pt	joke_fixed	*	Galera do Eco	0.2		curated, read for offence
+pt	joke_fixed	*	Firma do Pagode	0.2		curated, read for offence
+pt	joke_fixed	*	Tropa da Madrugada	0.2		curated, read for offence
 pt	joke_fixed	*	Os Patinhos	1		curated, read for offence
 pt	joke_fixed	*	Família Pastel	1		curated, read for offence
-pt	joke_fixed	*	Bonde da Smoke	1		curated, read for offence
-pt	joke_fixed	*	Turma do Café	1		curated, read for offence
+pt	joke_fixed	*	Bonde da Smoke	0.2		curated, read for offence
+pt	joke_fixed	*	Turma do Café	0.2		curated, read for offence
 pt	joke_fixed	*	Os Boleiros	1		curated, read for offence
 pt	joke_fixed	*	Desempregados FC	1		curated, read for offence
-pt	joke_fixed	*	Tropa do Açaí	1		curated, read for offence
+pt	joke_fixed	*	Tropa do Açaí	0.2		curated, read for offence
 pt	joke_fixed	*	Os Cansados	1		curated, read for offence
-pt	joke_fixed	*	Bonde dos Carecas	1		curated, read for offence
+pt	joke_fixed	*	Bonde dos Carecas	0.2		curated, read for offence
 pt	local	*	Garra	1		curated: Portuguese words that read as a team
 pt	local	*	Raça	1		curated: Portuguese words that read as a team
 pt	local	*	Tropa	1		curated: Portuguese words that read as a team
@@ -1840,3 +1840,132 @@ zh	local	*	Lieyan	1		curated: Chinese words in pinyin without tones, written as 
 zh	local	*	Xingchen	1		curated: Chinese words in pinyin without tones, written as one word as Chinese teams do (TYLOO, JiJieHao, FengDa)
 zh	local	*	Yunlong	1		curated: Chinese words in pinyin without tones, written as one word as Chinese teams do (TYLOO, JiJieHao, FengDa)
 zh	local	*	Haifeng	1		curated: Chinese words in pinyin without tones, written as one word as Chinese teams do (TYLOO, JiJieHao, FengDa)
+en	academy_own	*	Javelins	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Prodigy	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Youngbloods	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Cubs	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Pups	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Fledglings	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Rookies	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Hatchlings	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Sparks	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Embers	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Seedlings	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Sprouts	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Juniors	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Cadets	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Squires	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Apprentices	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Recruits	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Prodigies	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Talents	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Rising	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Next Gen	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Newbloods	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Whelps	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Kits	1		curated: a division's own name (design 5.6)
+en	academy_own	*	Foals	1		curated: a division's own name (design 5.6)
+en	female_own	*	Valkyries	1		curated: a division's own name (design 5.6)
+en	female_own	*	Athena	1		curated: a division's own name (design 5.6)
+en	female_own	*	Shimmer	1		curated: a division's own name (design 5.6)
+en	female_own	*	Amazons	1		curated: a division's own name (design 5.6)
+en	female_own	*	Sirens	1		curated: a division's own name (design 5.6)
+en	female_own	*	Furies	1		curated: a division's own name (design 5.6)
+en	female_own	*	Aurora	1		curated: a division's own name (design 5.6)
+en	female_own	*	Artemis	1		curated: a division's own name (design 5.6)
+en	female_own	*	Lionesses	1		curated: a division's own name (design 5.6)
+en	female_own	*	Huntresses	1		curated: a division's own name (design 5.6)
+en	female_own	*	Queens	1		curated: a division's own name (design 5.6)
+en	female_own	*	Duchesses	1		curated: a division's own name (design 5.6)
+en	female_own	*	Empresses	1		curated: a division's own name (design 5.6)
+en	female_own	*	Nova	1		curated: a division's own name (design 5.6)
+en	female_own	*	Selene	1		curated: a division's own name (design 5.6)
+en	female_own	*	Freya	1		curated: a division's own name (design 5.6)
+en	female_own	*	Minerva	1		curated: a division's own name (design 5.6)
+en	female_own	*	Banshees	1		curated: a division's own name (design 5.6)
+en	female_own	*	Harpies	1		curated: a division's own name (design 5.6)
+en	female_own	*	Nymphs	1		curated: a division's own name (design 5.6)
+en	female_own	*	Graces	1		curated: a division's own name (design 5.6)
+en	female_own	*	Muses	1		curated: a division's own name (design 5.6)
+en	female_own	*	Seraphs	1		curated: a division's own name (design 5.6)
+en	female_own	*	Radiance	1		curated: a division's own name (design 5.6)
+en	female_own	*	Starlight	1		curated: a division's own name (design 5.6)
+en	noun	*	Aura	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Envy	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Hype	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Lore	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Rave	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Wave	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Mana	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Arch	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Dash	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Core	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Crux	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Fang	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Flux	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Glow	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Grit	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Halo	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Haze	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Iris	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Jinx	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Mist	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Myth	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Peak	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Pike	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Pyre	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Rift	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Rook	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Sage	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Scar	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Silk	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Soul	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Spur	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Vale	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Veil	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Volt	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Wisp	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Zeal	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Zen	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ash	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ark	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Axe	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ace	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Orb	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ore	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ray	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Sol	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ion	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Arc	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Aim	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Vibe	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Hex	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Kin	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Lux	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Nox	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Oak	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Rush	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Grim	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Bane	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Claw	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Fuse	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Gust	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Husk	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Jolt	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Keel	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Mace	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Nest	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Quill	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Reef	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Rend	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ruin	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Sear	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Shard	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Skye	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Slate	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Spire	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Surge	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Vanta	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Vigil	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Ward	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)
+en	noun	*	Zest	1		curated: short nouns, as real teams' words are (Omen, Envy, Aura, Echo)

@@ -119,8 +119,8 @@ en	tail	iq	1
 en	tail	aq	0.6
 en	tail	yr	0.6
 en	tail	is	1
-en	tail	o	0.8
-en	tail	a	0.8
+en	tail	o	1.5
+en	tail	a	2
 en	tail	ar	1
 en	tail	en	0.8
 en	tail	ax	1
@@ -145,9 +145,9 @@ en	tail	eon	0.6
 en	tail	aris	0.6
 en	tail	eus	0.5
 en	tail	oris	0.4
-en	tail	q	0.3
-en	tail	x	0.5
-en	tail	z	0.3
+en	tail	q	0.6
+en	tail	x	1
+en	tail	z	0.5
 en	tail	vision	0.3
 en	tail	tek	0.3
 en	tail	lis	0.5
