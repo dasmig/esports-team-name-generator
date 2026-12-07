@@ -8,28 +8,31 @@ int main()
     auto& gen = dasmig::estg::instance();
     if (!gen.has_data())
     {
-        std::cerr << "Could not load the esports_team data.\n";
+        std::cerr << "Could not load the esports team data.\n";
         return 1;
     }
-    std::cout << "Loaded " << gen.count() << " entries.\n\n";
 
-    std::cout << "Random:\n";
+    std::cout << "Random teams:\n";
     for (int i = 0; i < 5; ++i)
     {
-        std::cout << "  " << gen.get_esports_team(dasmig::esports_team_request{}) << '\n';
+        const auto t = gen.get_team();
+        std::cout << "  [" << t.tag << "] " << t.full_name << '\n';
     }
 
-    std::cout << "\nSeed 42, twice:\n";
-    const auto a = gen.get_esports_team(dasmig::esports_team_request{}, std::uint64_t{42});
-    const auto b = gen.get_esports_team(dasmig::esports_team_request{}, std::uint64_t{42});
-    std::cout << "  " << a.to_json() << '\n'
-              << "  " << b.to_json() << '\n';
+    std::cout << "\nA Brazilian elite team, seed 42:\n  " << [&] {
+        dasmig::esports_team_request r;
+        r.country = "BR";
+        r.tier = dasmig::team_tier::elite;
+        return gen.get_team(r, std::uint64_t{42}).to_json();
+    }() << '\n';
 
-    std::cout << "\nWith a layer that adds an entry:\n";
-    gen.extend_from_string("key\tlabel\tweight\nzulu\tZulu\t10\n", "example.tsv");
-    for (int i = 0; i < 5; ++i)
+    std::cout << "\nA league of 8 with academies:\n";
+    for (const auto& t : gen.get_league({.count = 8, .academies = 0.25}, 7))
     {
-        std::cout << "  " << gen.get_esports_team(dasmig::esports_team_request{}) << '\n';
+        std::cout << "  " << to_string(t.tier) << "  [" << t.tag << "] " << t.full_name << '\n';
     }
+
+    std::cout << "\nIs \"Natus Vincere\" real? " << (gen.is_real("Natus Vincere") ? "yes" : "no")
+              << "; a tag for \"Iron Wolves\": " << gen.get_tag("Iron Wolves", 2) << '\n';
     return 0;
 }

@@ -1,0 +1,10 @@
+# Curated: scripts/curated/forms.tsv (see its first line for the sources)
+form	weight	shapes
+{}	0.65	*
+{} Gaming	0.13	word,compound,coined,alphanumeric,heritage,local
+Team {}	0.1	word,compound,coined,alphanumeric,heritage,local
+{} Esports	0.08	word,compound,coined,alphanumeric,heritage,local
+{} Team	0.03	coined,alphanumeric,local
+{} Clan	0.01	word,compound,coined,alphanumeric
+{} Club	0.005	word,coined,alphanumeric
+{}.gg	0.005	word,coined,alphanumeric

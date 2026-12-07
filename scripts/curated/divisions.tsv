@@ -1,0 +1,19 @@
+# Division suffixes (design section 5.6), from the corpus's 43 academy, 36 female and 34 former names (Milestone 1, measured). own: a word of its own, drawn from words.tsv's creature kind ('Javelins', 'Valkyries'). tag_mark: what the parent's tag gains.
+division	suffix	tag_mark	weight
+academy	Academy	A	21
+academy	Junior	J	1
+academy	NXT	N	1
+academy	Talent	T	1
+academy	Youngsters	Y	1
+academy	Prospects	P	1
+academy	Up Next	U	1
+academy	Young	Y	1
+academy	Gen	G	1
+academy	Reload	R	1
+academy	Force	F	1
+academy	{own}	A	12
+female	fe	fe	26
+female	W	W	3
+female	Impact	I	3
+female	{own}	F	4
+former	ex-	ex-	34

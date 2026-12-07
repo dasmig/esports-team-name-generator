@@ -1,0 +1,89 @@
+# Name templates per shape and language (design section 5.3), curated 2026-12-06. {kind} is a word of that kind in words.tsv (in the template's language, or English for the en kinds); {coined} a coined word (coined.tsv); {place} a place of the team's country (places.tsv); {L} an upper-case letter, {l} a lower-case one, {d} a digit and {n} a number (digits.tsv). Words joined with no space ({noun}{noun}) keep their capitals (FlyQuest). An acronym's template is its expansion: the short name is the initials, the expansion the full name. full, where given, is the full name's template (a club's long form); language * is any language without its own club forms.
+shape	language	scope	template	full	weight
+word	en	*	{noun}		0.6
+word	en	*	{creature}		0.4
+compound	en	*	{adjective_short} {noun_short}		0.25
+compound	en	*	{adjective_short} {creature_short}		0.25
+compound	en	*	{noun_short}{noun_short}		0.3
+compound	en	*	{noun_short} {creature_short}		0.15
+compound	en	*	{cs_word} {creature_short}		0.1
+coined	en	*	{coined}		1
+acronym	en	*	{adjective} {noun}		0.1
+acronym	en	*	{adjective} {creature} {acronym_tail}		0.35
+acronym	en	*	{heritage_adj} {creature} {acronym_tail}		0.25
+acronym	en	*	{noun} {creature} {acronym_tail}		0.15
+alphanumeric	en	*	{L}{d}		0.25
+alphanumeric	en	*	{d}{l}		0.08
+alphanumeric	en	*	{L}{d}{d}		0.12
+alphanumeric	en	*	{L}{d}{L}		0.05
+alphanumeric	en	*	{d}{noun}		0.12
+alphanumeric	en	*	{n} {creature}		0.12
+alphanumeric	en	*	{noun}{d}		0.12
+alphanumeric	en	*	{n}		0.08
+alphanumeric	en	*	{d}{coined}		0.06
+latin	la	*	{latin_motto}		0.35
+latin	la	*	{latin_noun} {latin_adj}		0.25
+the_group	en	*	The {group}		0.6
+the_group	en	*	The {creature}		0.4
+heritage	en	*	{heritage_adj} {noun}		0.25
+heritage	en	*	{heritage_people}		0.6
+heritage	en	*	{heritage_adj} {creature}		0.15
+local	pt	*	{local}		1
+local	es	*	{local}		1
+local	ja	*	{local}		1
+local	ru	*	{local}		1
+local	pl	*	{local}		1
+local	zh	*	{local}		1
+sponsor	en	*	{sponsor_head}{sponsor_tail}		0.6
+sponsor	en	*	{sponsor_head}{sponsor_domain}		0.2
+sponsor	en	*	{d}{sponsor_tail}		0.2
+club	pt	*	EC {place}	Esporte Clube {place}	0.3
+club	pt	*	{place} EC	{place} Esporte Clube	0.15
+club	pt	*	Atlético {place}	Clube Atlético {place}	0.2
+club	pt	*	{place} FC	{place} Futebol Clube	0.2
+club	pt	*	SC {place}	Sport Club {place}	0.15
+club	es	*	Atlético {place}	Club Atlético {place}	0.25
+club	es	*	Deportivo {place}	Club Deportivo {place}	0.25
+club	es	*	Racing {place}	Racing Club {place}	0.1
+club	es	*	{place} CF	{place} Club de Fútbol	0.2
+club	es	*	Real {place}	Real Club {place}	0.2
+club	ru	*	FK {place}	Futbolny Klub {place}	0.4
+club	ru	*	Dinamo {place}		0.3
+club	ru	*	{place} Sport		0.3
+club	pl	*	KS {place}	Klub Sportowy {place}	0.4
+club	pl	*	{place} Sport		0.3
+club	pl	*	Stal {place}		0.3
+club	en	*	{place} FC	{place} Football Club	0.35
+club	en	*	{place} United		0.2
+club	en	*	{place} City		0.15
+club	en	*	{place} Athletic		0.1
+club	en	*	Sporting {place}		0.2
+club	*	*	FC {place}		0.4
+club	*	*	SK {place}		0.2
+club	*	*	{place} FC		0.4
+phrase	en	*	{phrase_fixed}		0.9
+phrase	en	*	Into the {phrase_noun}		0.04
+phrase	en	*	Beyond the {phrase_noun}		0.03
+phrase	en	*	Sons of {noun}		0.02
+phrase	en	*	Children of the {phrase_noun}		0.01
+joke	en	*	{joke_fixed}		0.2
+joke	en	*	{joke_adj} {joke_noun}		0.1
+joke	en	*	Bad News {joke_noun}		0.03
+joke	en	*	{cs_word} {joke_noun}		0.03
+joke	pt	*	{joke_fixed}		1
+joke	es	*	{joke_fixed}		1
+joke	pl	*	{joke_fixed}		1
+joke	ru	*	{joke_fixed}		1
+joke	ja	*	{joke_fixed}		1
+joke	zh	*	{joke_fixed}		1
+latin	la	*	{latin_noun}		0.4
+joke	en	*	{joke_adj}		0.15
+joke	en	*	{joke_noun}		0.2
+joke	en	*	{joke_adj}{joke_noun}		0.2
+joke	en	*	{cs_word}{joke_noun}		0.09
+club	pt	*	{place}	Esporte Clube {place}	3
+club	es	*	{place}	Club Deportivo {place}	3
+club	ru	*	{place}	Futbolny Klub {place}	3
+club	pl	*	{place}	Klub Sportowy {place}	3
+club	en	*	{place}	{place} Football Club	3
+club	*	*	{place}	FC {place}	3
