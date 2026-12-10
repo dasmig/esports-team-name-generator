@@ -898,6 +898,11 @@ class esports_team
     /// word (coined, letters and digits, sponsors, clubs, jokes). A division
     /// has its main team's.
     std::optional<std::string> symbol;
+    /// Whether the short name is made only of letters and digits, as its
+    /// template drew it: an acronym ("SFG") or letter and digit slots alone
+    /// ("L7", "9z", "K44"); false for a name with a word in it ("9Wolves").
+    /// A division has its main team's.
+    bool letters{false};
     esports_team_evidence evidence;             ///< Where each part comes from.
 
     /// @brief The seed this team was generated from.
@@ -944,6 +949,7 @@ class esports_team
         {
             w.value(nullptr);
         }
+        w.field("letters", letters);
         w.key("evidence")
             .begin_object()
             .field("shape", evidence.shape)
@@ -958,7 +964,8 @@ class esports_team
 
     /// @brief This team as a JSON document.
     /// @return Compact JSON: short_name, full_name, tag, shape, region,
-    ///         language, tier, division, parent, symbol, evidence, signature.
+    ///         language, tier, division, parent, symbol, letters, evidence,
+    ///         signature.
     [[nodiscard]] std::string to_json() const
     {
         core::json_writer w;
@@ -1956,6 +1963,7 @@ class estg
         std::string full_name;
         std::string language;
         std::string symbol;
+        bool letters{false};
         bool full_from_template{false};
     };
 
@@ -2165,6 +2173,7 @@ class estg
         draft out;
         // A joke name has no emblem, so no symbol, though a CS word in it has one.
         if (s != team_shape::joke) out.symbol = std::move(symbol);
+        out.letters = s == team_shape::acronym || letters_only_(tmpl.parts);
         out.language = (tmpl.language == "*" || (s == team_shape::club && lang == "*")) ? spoken : words_lang;
         if (s == team_shape::acronym)
         {
@@ -2195,6 +2204,19 @@ class estg
             }
         }
         return out;
+    }
+
+    // A template of letter and digit slots alone ("{L}{d}", "{n}"), with no
+    // word and no literal text but letters and digits.
+    static bool letters_only_(const std::vector<esportsteamgen_detail::part>& parts)
+    {
+        if (parts.empty()) return false;
+        return std::ranges::all_of(parts, [](const esportsteamgen_detail::part& p)
+        {
+            if (p.slot) return p.text == "L" || p.text == "l" || p.text == "d" || p.text == "n";
+            return std::ranges::all_of(p.text, [](char c)
+                                       { return (c >= '0' && c <= '9') || (c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'); });
+        });
     }
 
     static std::string apply_casing_(std::string_view name, team_shape shape, std::size_t casing, core::rng& r)
@@ -2407,6 +2429,7 @@ class estg
             t.tier = request.tier;
             t.division = team_division::main;
             if (!name->symbol.empty()) t.symbol = std::move(name->symbol);
+            t.letters = name->letters;
             t.evidence = {.shape = request.shape ? "request" : _model.shape_evidence[region][static_cast<std::size_t>(shape)],
                           .words = "curated",
                           .full_name = name->full_from_template ? "curated" : "measured",
