@@ -83,7 +83,7 @@ Every field of `esports_team_request` is optional:
 | `shape` | drawn by region and tier | forces one of the 13 shapes |
 | `sponsors`, `clubs` | `true` | `false` leaves the sponsor or club shape out |
 | `jokes` | joke names at the tier's measured share (3% elite to 30% amateur) | `false` leaves them out |
-| `parent`, `division` | a main team | a division (below) |
+| `parent`, `parent_tag`, `division` | a main team | a division (below) |
 | `max_length` | 20 code points | the longest short name, at least 3 |
 | `tag_length` | drawn by the lengths of the Majors' codes (2, 3 or 4 letters), longer when the shorter tags are taken | 2 to 5 |
 | `taken` | nothing | names and tags already in your world, refused like real ones |
@@ -150,6 +150,14 @@ auto fe = gen.get_team(a);               // "Kestrel fe" [KESfe], "Kestrel W" [K
 
 a.division = dasmig::team_division::former;
 auto ex = gen.get_team(a);               // "ex-Kestrel" [ex-KES]
+```
+
+A game that already tagged the parent gives that tag, and the division's tag is built on it rather than on one drawn from the parent's name. The name is drawn as without it:
+
+```cpp
+a.division = dasmig::team_division::academy;
+a.parent_tag = "KST";                    // 2 to 5 letters and digits, only with a parent
+auto ka = gen.get_team(a);               // "Kestrel Academy" [KSTA], "Kestrel NXT" [KSTN], "Cubs" [KSTA]
 ```
 
 The suffixes have the standings' shares: an academy is "Academy" about half the time, else "Junior", "NXT", "Talent", "Young" and the like, or a name of its own; a women's team is "fe" most of the time, else "W", "Impact" or a name of its own; a former roster is always "ex-". The division's tag is the parent's tag with the division's mark, the parent's part cut to keep it within 5 characters ("SHAMANS fe" [SHAfe]); a former roster's "ex-" comes on top. A division with a name of its own keeps the parent's tag. A `parent` must not be a real team's name.
@@ -285,5 +293,5 @@ gen.for_each_team(request, {.count = 1'000'000, .threads = 0}, 42, lines);
 |-----------|------|
 | `std::runtime_error` | Any generation call before data is loaded; 32 attempts all refused (a narrow request with many `taken` names), naming the request; a unique batch out of attempts |
 | `dasmig::core::unknown_country_error` (a `std::invalid_argument`) | `country` is not a code in `countries.tsv` |
-| `std::invalid_argument` | `max_length` under 3; `tag_length` outside 2 to 5; a `parent` with `division::main`, without letters, or that is a real name; an unknown `language` or one without words for a forced shape; a forced shape that the request also leaves out (`shape = sponsor` with `sponsors = false`); every shape left out; a league request with a division, `academies` outside 0 to 1, shares that are negative or sum to 0, or a `count` the request's space cannot fill; `get_tag` with a length outside 2 to 5 or a name without letters or digits; a layer that leaves the tables inconsistent |
+| `std::invalid_argument` | `max_length` under 3; `tag_length` outside 2 to 5; a `parent` with `division::main`, without letters, or that is a real name; an unknown `language` or one without words for a forced shape; a forced shape that the request also leaves out (`shape = sponsor` with `sponsors = false`); every shape left out; a league request with a division, `academies` outside 0 to 1, shares that are negative or sum to 0, or a `count` the request's space cannot fill; a `parent_tag` without a `parent`, or not 2 to 5 letters and digits; `get_tag` with a length outside 2 to 5 or a name without letters or digits; a layer that leaves the tables inconsistent |
 | `dasmig::core::tsv_error` | A malformed table or layer (message gives file, line and column); the data is unchanged |

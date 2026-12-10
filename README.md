@@ -25,7 +25,7 @@ Fictional esports team names, tags and leagues in the shapes of real Counter-Str
 
 - **Leagues**. `get_league()` fills a ranking of any size with no two names or tags alike, tiers in one ranking's proportions, regions by the standings' shares, and optional academies.
 
-- **Divisions**. Academies ("Kestrel Academy"), women's rosters ("Kestrel fe") and former rosters ("ex-Kestrel") of a drawn team or one of yours.
+- **Divisions**. Academies ("Kestrel Academy"), women's rosters ("Kestrel fe") and former rosters ("ex-Kestrel") of a drawn team or one of yours, tagged from its tag.
 
 - **Regions and Languages**. Valve's three regions; local words in Portuguese, Spanish, Japanese, Russian, Polish and Chinese; club names with real towns of the countries that play in the region, in their own club words.
 
