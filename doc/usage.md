@@ -118,6 +118,7 @@ t.language;   // "en"
 t.tier;       // team_tier::challenger
 t.division;   // team_division::main
 t.parent;     // the main team's short name, for a division
+t.symbol;     // "wind": the emblem symbol of the word drawn, if it has one (below)
 t.evidence;   // where each part comes from (below)
 std::string s = t; // the full name; operator<< streams it too
 ```
@@ -125,6 +126,8 @@ std::string s = t; // the full name; operator<< streams it too
 Casing is part of the style and is drawn: as written, all capitals ("VOLTARIS"), all lower case ("friends") or internal capitals ("VexX"), by shape and tier as the standings have them. The tag keeps the name's letters in capitals.
 
 `evidence` says where each part comes from: `shape` is `"measured"` (the standings' shares) or `"request"` when forced; `words` is `"curated"`; `full_name` is `"measured"` (the Majors' organisations) or `"curated"` (a template's own full name, as an acronym's expansion); `tag` is `"curated"` (rules whose shares were measured on the Majors' codes).
+
+`symbol` is the emblem symbol of the word the name was drawn from, a key of `symbols.tsv` ("wolf" for "Iron Wolves", "Lobos" or "Ookami"), so a game can give the team an emblem that matches its name without reading the name. A name of several words takes its head's symbol, the last word that has one ("Storm Hawks" is `hawk`, "Iron Forge" `hammer`); an acronym takes its expansion's ("SFG", Storm Falcons Gaming, is `falcon`). Names with no such word have none: abstract nouns ("Legacy"), coined words, letters and digits, sponsors and clubs, and every joke name, which has no emblem. A division has its main team's. `symbol_family("wolf")` gives the symbol's family (`"canine"`), for a game that falls back to it. The symbol is read from the draw, never drawn, so it changes no name.
 
 `to_string(team_region)`, `to_string(team_tier)`, `to_string(team_shape)` and `to_string(team_division)` give the lower-case names used in JSON; `parse_team_region`, `parse_team_tier`, `parse_team_shape` and `parse_team_division` read them back.
 
@@ -191,7 +194,7 @@ Use `is_real` for a name a player types, and `get_tag` to tag it. A list is neve
 
 ## Extending Data
 
-The shipped data is a base layer. Each of the thirteen tables can be layered to add, change or remove rows without editing the shipped files; rows are keyed by the table's key columns ([Data and Method](data.md#tables)).
+The shipped data is a base layer. Each of the fourteen tables can be layered to add, change or remove rows without editing the shipped files; rows are keyed by the table's key columns ([Data and Method](data.md#tables)).
 
 ```cpp
 using dasmig::esports_team_table;
@@ -213,7 +216,7 @@ gen.extend("mods/");
 gen.extend("mods/words.tsv", dasmig::core::layer_mode::add); // add mode refuses keys already loaded
 ```
 
-- Every value in a layer is checked before anything changes. A bad layer throws `dasmig::core::tsv_error` with the file, line and column, and the data stays as it was. A layer that leaves the tables inconsistent (a template using a word kind with no words, a region and tier with no shape) throws `std::invalid_argument` and is not applied.
+- Every value in a layer is checked before anything changes. A bad layer throws `dasmig::core::tsv_error` with the file, line and column, and the data stays as it was. A layer that leaves the tables inconsistent (a template using a word kind with no words, a region and tier with no shape, a word standing for a symbol not in `symbols.tsv`) throws `std::invalid_argument` and is not applied.
 - `layers(table)` lists what is loaded for a table: source, mode, rows added, replaced and removed, and warnings such as unknown columns.
 - A layer of `real.tsv` adds hashes to refuse; `taken` in the request is the simpler way for names of your own world.
 - `load(...)` replaces the base and drops every layer.

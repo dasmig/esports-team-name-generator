@@ -239,8 +239,10 @@ def copy_curated():
                     f"English nouns, creatures, adjectives, groups and heritage words over {SHORT} characters weighted by "
                     f"({SHORT} / length)^3, as real names are short; noun_short, adjective_short and creature_short: the words "
                     f"of up to {SHORT_COPIES['noun']}, {SHORT_COPIES['adjective']} and {SHORT_COPIES['creature']} characters, "
-                    "for compounds",
-                    ["language", "kind", "scope", "word", "weight", "flags"], words)
+                    "for compounds; symbol: the emblem symbol of symbols.tsv the word stands for, empty for none",
+                    ["language", "kind", "scope", "word", "weight", "flags", "symbol"], words)
+    write_all_tiers("symbols.tsv", "Curated: scripts/curated/symbols.tsv, the emblem symbols a word may stand for and "
+                    "their families", ["symbol", "family"], read_tsv(CURATED / "symbols.tsv"))
     for name, cols in (("coined.tsv", ["language", "part", "text", "weight"]),
                        ("templates.tsv", ["shape", "language", "scope", "template", "full", "weight"]),
                        ("forms.tsv", ["form", "weight", "shapes"]),

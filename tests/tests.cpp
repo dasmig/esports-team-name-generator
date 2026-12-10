@@ -17,13 +17,13 @@ using dasmig::team_shape;
 using dasmig::team_tier;
 
 // Known answers (rule 2), recorded on clang 22 and checked on gcc and MSVC.
-#define KAT_DATA_HASH 0x3b351db6e76eab86ULL
-#define KAT_1 R"({"short_name":"Kodira","full_name":"Kodira Esports","tag":"KD","shape":"coined","region":"europe","language":"en","tier":"challenger","division":"main","parent":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000001","data":"3b351db6e76eab86"}})"
-#define KAT_3 R"({"short_name":"COMANDO","full_name":"COMANDO","tag":"COM","shape":"local","region":"americas","language":"pt","tier":"elite","division":"main","parent":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000003","data":"3b351db6e76eab86"}})"
-#define KAT_5 R"({"short_name":"Seedlings","full_name":"Seedlings","tag":"TERA","shape":"word","region":"europe","language":"en","tier":"challenger","division":"academy","parent":"TERION","evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000005","data":"3b351db6e76eab86"}})"
-#define KAT_10000 0x886b2ad82ae5696fULL
-#define KAT_LEAGUE 0x8b260b9d371b6b19ULL
-#define KAT_BATCH 0xb189be5a2b6701b2ULL
+#define KAT_DATA_HASH 0x1a03b0585f500096ULL
+#define KAT_1 R"({"short_name":"Kodira","full_name":"Kodira Esports","tag":"KD","shape":"coined","region":"europe","language":"en","tier":"challenger","division":"main","parent":null,"symbol":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000001","data":"1a03b0585f500096"}})"
+#define KAT_3 R"({"short_name":"COMANDO","full_name":"COMANDO","tag":"COM","shape":"local","region":"americas","language":"pt","tier":"elite","division":"main","parent":null,"symbol":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000003","data":"1a03b0585f500096"}})"
+#define KAT_5 R"({"short_name":"Seedlings","full_name":"Seedlings","tag":"TERA","shape":"word","region":"europe","language":"en","tier":"challenger","division":"academy","parent":"TERION","symbol":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000005","data":"1a03b0585f500096"}})"
+#define KAT_10000 0xae758406cebba054ULL
+#define KAT_LEAGUE 0xa8501f1075d2a525ULL
+#define KAT_BATCH 0x83f6166da4c583dfULL
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -737,6 +737,106 @@ TEST_CASE("extend adds and removes words", "[extend]")
     REQUIRE(gen.load(dasmig::dataset::lite));
     REQUIRE(gen.data_hash() == base_hash);
     REQUIRE(gen.get_team({}, 7).to_json() == before.to_json());
+}
+
+// ---------------------------------------------------------------------------
+// Emblem symbols
+// ---------------------------------------------------------------------------
+
+TEST_CASE("a name reports the symbol of its head word", "[symbol]")
+{
+    auto gen = make_loaded_generator();
+    using T = dasmig::esports_team_table;
+    REQUIRE(gen.symbol_family("wolf") == "canine");
+    REQUIRE(gen.symbol_family("lightning") == "nature");
+    REQUIRE_FALSE(gen.symbol_family("unicorn"));
+
+    gen.extend_from_string(T::words,
+                           "language\tkind\tscope\tword\tweight\tsymbol\n"
+                           "en\tsky_of_test\t*\tStormtest\t1\tstorm\n"
+                           "en\tbird_of_test\t*\tHawktest\t1\thawk\n"
+                           "en\tplain_of_test\t*\tPlaintest\t1\t\n",
+                           "symbols.tsv");
+    const std::vector<std::string> tests{"{sky_of_test} {bird_of_test}", "{bird_of_test} {sky_of_test}",
+                                         "{sky_of_test} {plain_of_test}", "{plain_of_test}"};
+    const auto symbol_of = [&](std::string_view tmpl)
+    {
+        std::string layer = "shape\tlanguage\tscope\ttemplate\tweight\nword\ten\t*\t{noun}\t0\n"
+                            "word\ten\t*\t{creature}\t0\n";
+        for (const auto& t : tests) layer += std::format("word\ten\t*\t{}\t{}\n", t, t == tmpl ? 1 : 0);
+        gen.extend_from_string(T::templates, layer, "only.tsv");
+        esports_team_request r;
+        r.shape = team_shape::word;
+        return gen.get_team(r, 11).symbol;
+    };
+    // The last word with a symbol, else an earlier one; none when no word has one.
+    REQUIRE(symbol_of("{sky_of_test} {bird_of_test}") == "hawk");
+    REQUIRE(symbol_of("{bird_of_test} {sky_of_test}") == "storm");
+    REQUIRE(symbol_of("{sky_of_test} {plain_of_test}") == "storm");
+    REQUIRE_FALSE(symbol_of("{plain_of_test}"));
+    REQUIRE(gen.get_team({.shape = team_shape::word}, 11).to_json().find(R"("symbol":null)") != std::string::npos);
+}
+
+TEST_CASE("symbols in the shipped data", "[symbol]")
+{
+    auto gen = make_loaded_generator();
+    std::size_t with = 0;
+    for (std::uint64_t s = 0; s < 4000; ++s)
+    {
+        esports_team_request r;
+        r.tier = static_cast<team_tier>(s % 4);
+        const auto t = gen.get_team(r, s);
+        if (!t.symbol) continue;
+        ++with;
+        REQUIRE(gen.symbol_family(*t.symbol));
+        REQUIRE(t.to_json().find(std::format(R"("symbol":"{}")", *t.symbol)) != std::string::npos);
+    }
+    // A first count gave about a third of names a symbol (csgo-manager's emblems design 2.3).
+    REQUIRE(with > 800);
+    REQUIRE(with < 2000);
+
+    // Jokes (whose CS words have symbols), coined words, sponsors and clubs have none.
+    for (const auto shape : {team_shape::joke, team_shape::coined, team_shape::sponsor, team_shape::club})
+    {
+        esports_team_request r;
+        r.shape = shape;
+        for (std::uint64_t s = 0; s < 300; ++s) REQUIRE_FALSE(gen.get_team(r, s).symbol);
+    }
+    // A division has its main team's symbol.
+    const auto league = gen.get_league({.count = 64, .academies = 0.5}, 2026);
+    std::map<std::string, std::optional<std::string>> main_symbol;
+    for (const auto& t : league)
+    {
+        if (t.division == team_division::main) main_symbol[t.short_name] = t.symbol;
+    }
+    std::size_t divisions = 0;
+    for (const auto& t : league)
+    {
+        if (t.division == team_division::main) continue;
+        ++divisions;
+        REQUIRE(main_symbol.at(*t.parent) == t.symbol);
+    }
+    REQUIRE(divisions > 0);
+}
+
+TEST_CASE("a symbol must be known and well formed", "[symbol][errors]")
+{
+    auto gen = make_loaded_generator();
+    const auto hash = gen.data_hash();
+    using T = dasmig::esports_team_table;
+    REQUIRE_THROWS_AS(
+        gen.extend_from_string(T::words, "language\tkind\tscope\tword\tweight\tsymbol\nen\tnoun\t*\tX\t1\tWolf\n", "a"),
+        dasmig::core::tsv_error);
+    REQUIRE_THROWS_AS(
+        gen.extend_from_string(T::words, "language\tkind\tscope\tword\tweight\tsymbol\nen\tnoun\t*\tX\t1\tunicorn\n", "b"),
+        std::invalid_argument);
+    REQUIRE_THROWS_AS(gen.extend_from_string(T::symbols, "symbol\tfamily\nunicorn\t\n", "c"), dasmig::core::tsv_error);
+    REQUIRE(gen.data_hash() == hash);
+
+    // A new symbol, then a word that stands for it.
+    gen.extend_from_string(T::symbols, "symbol\tfamily\nunicorn\tmyth\n", "d");
+    REQUIRE(gen.symbol_family("unicorn") == "myth");
+    gen.extend_from_string(T::words, "language\tkind\tscope\tword\tweight\tsymbol\nen\tnoun\t*\tX\t1\tunicorn\n", "e");
 }
 
 TEST_CASE("a bad layer is rejected and leaves the data unchanged", "[extend][errors]")
