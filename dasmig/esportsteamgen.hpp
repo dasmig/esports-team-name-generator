@@ -858,6 +858,10 @@ struct esports_team_request
     /// A team's short name: the result is a division of it. Must not be a
     /// real team's name.
     std::optional<std::string> parent{};
+    /// The tag `parent` already has, which its division's tag is built from:
+    /// "KST" gives "KSTA" or "KSTfe". Unset, a tag is drawn from `parent`'s
+    /// name. Only with `parent`; 2 to 5 letters and digits.
+    std::optional<std::string> parent_tag{};
     /// academy, female or former draws a division of `parent`, or of a main
     /// team drawn first (the one `get_team` gives for the same seed).
     team_division division{team_division::main};
@@ -1892,6 +1896,22 @@ class estg
                                             "' is a real team's name, or one letter from one");
             }
         }
+        if (request.parent_tag)
+        {
+            if (!request.parent)
+            {
+                throw std::invalid_argument("esports_team_request: a parent_tag needs a parent");
+            }
+            const auto& tag = *request.parent_tag;
+            const bool alphanumeric = std::ranges::all_of(tag, [](char c) {
+                return (c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9');
+            });
+            if (tag.size() < 2 || tag.size() > 5 || !alphanumeric)
+            {
+                throw std::invalid_argument("esports_team_request: parent_tag '" + tag +
+                                            "' must be 2 to 5 letters and digits");
+            }
+        }
         if (request.shape)
         {
             const auto s = *request.shape;
@@ -2479,12 +2499,19 @@ class estg
             for (std::size_t i = 0; i < 3; ++i) w.add(i, _model.region_weight[i]);
             region = w.pick(rr);
         }
-        auto rt = call.split("parent_tag");
-        auto tag = draw_tag_(parent, team_shape::word, request.tag_length, rt, ctx.taken, nullptr);
         esports_team t;
         t.short_name = parent;
         t.full_name = parent;
-        t.tag = tag ? *tag : get_tag(parent, request.tag_length.value_or(3));
+        if (request.parent_tag)
+        {
+            t.tag = *request.parent_tag;
+        }
+        else
+        {
+            auto rt = call.split("parent_tag");
+            auto tag = draw_tag_(parent, team_shape::word, request.tag_length, rt, ctx.taken, nullptr);
+            t.tag = tag ? *tag : get_tag(parent, request.tag_length.value_or(3));
+        }
         t.shape = team_shape::word;
         t.region = static_cast<team_region>(region);
         t.language = "en";

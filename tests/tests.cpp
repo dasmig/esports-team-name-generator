@@ -501,6 +501,32 @@ TEST_CASE("divisions of a given parent", "[division]")
     REQUIRE_THROWS_AS(gen.get_team(r, 1), std::invalid_argument); // a real parent
 }
 
+TEST_CASE("a division builds on the parent's tag it is given", "[division]")
+{
+    const auto& gen = shared_generator();
+    esports_team_request r;
+    r.parent = "Kestrel";
+    r.division = team_division::former;
+    r.parent_tag = "KSL";
+    REQUIRE(gen.get_team(r, 1).tag == "ex-KSL");
+    for (const auto division : {team_division::academy, team_division::female})
+    {
+        r.division = division;
+        bool whole = false;
+        for (std::uint64_t s = 0; s < 50; ++s)
+        {
+            r.parent_tag = "KSL";
+            const auto given = gen.get_team(r, s);
+            REQUIRE(given.tag.starts_with("K"));
+            whole = whole || given.tag.starts_with("KSL");
+            // The name is drawn as without it: only the tag is built on it.
+            r.parent_tag.reset();
+            REQUIRE(gen.get_team(r, s).short_name == given.short_name);
+        }
+        REQUIRE(whole);
+    }
+}
+
 // ---------------------------------------------------------------------------
 // Errors (design section 9)
 // ---------------------------------------------------------------------------
@@ -520,6 +546,15 @@ TEST_CASE("invalid requests", "[errors]")
     bad([](esports_team_request& r) { r.tag_length = std::uint8_t{6}; });
     bad([](esports_team_request& r) { r.max_length = 2; });
     bad([](esports_team_request& r) { r.parent = "Kestrel"; }); // a parent needs a division
+    bad([](esports_team_request& r) { r.parent_tag = "KST"; });  // a parent_tag needs a parent
+    for (const auto* tag : {"K", "KESTRE", "K-S", ""})
+    {
+        bad([tag](esports_team_request& r) {
+            r.parent = "Kestrel";
+            r.division = team_division::academy;
+            r.parent_tag = tag;
+        });
+    }
     bad([](esports_team_request& r) { r.shape = team_shape::sponsor; r.sponsors = false; });
     bad([](esports_team_request& r) { r.shape = team_shape::club; r.clubs = false; });
     bad([](esports_team_request& r) { r.shape = team_shape::joke; r.jokes = false; });
