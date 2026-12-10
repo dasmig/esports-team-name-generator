@@ -1,6 +1,7 @@
 #include "catch_amalgamated.hpp"
 #include "../dasmig/esportsteamgen.hpp"
 
+#include <algorithm>
 #include <cctype>
 #include <filesystem>
 #include <format>
@@ -18,12 +19,12 @@ using dasmig::team_tier;
 
 // Known answers (rule 2), recorded on clang 22 and checked on gcc and MSVC.
 #define KAT_DATA_HASH 0x1a03b0585f500096ULL
-#define KAT_1 R"({"short_name":"Kodira","full_name":"Kodira Esports","tag":"KD","shape":"coined","region":"europe","language":"en","tier":"challenger","division":"main","parent":null,"symbol":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000001","data":"1a03b0585f500096"}})"
-#define KAT_3 R"({"short_name":"COMANDO","full_name":"COMANDO","tag":"COM","shape":"local","region":"americas","language":"pt","tier":"elite","division":"main","parent":null,"symbol":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000003","data":"1a03b0585f500096"}})"
-#define KAT_5 R"({"short_name":"Seedlings","full_name":"Seedlings","tag":"TERA","shape":"word","region":"europe","language":"en","tier":"challenger","division":"academy","parent":"TERION","symbol":null,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000005","data":"1a03b0585f500096"}})"
-#define KAT_10000 0xae758406cebba054ULL
-#define KAT_LEAGUE 0xa8501f1075d2a525ULL
-#define KAT_BATCH 0x83f6166da4c583dfULL
+#define KAT_1 R"({"short_name":"Kodira","full_name":"Kodira Esports","tag":"KD","shape":"coined","region":"europe","language":"en","tier":"challenger","division":"main","parent":null,"symbol":null,"letters":false,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000001","data":"1a03b0585f500096"}})"
+#define KAT_3 R"({"short_name":"COMANDO","full_name":"COMANDO","tag":"COM","shape":"local","region":"americas","language":"pt","tier":"elite","division":"main","parent":null,"symbol":null,"letters":false,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000003","data":"1a03b0585f500096"}})"
+#define KAT_5 R"({"short_name":"Seedlings","full_name":"Seedlings","tag":"TERA","shape":"word","region":"europe","language":"en","tier":"challenger","division":"academy","parent":"TERION","symbol":null,"letters":false,"evidence":{"shape":"measured","words":"curated","full_name":"measured","tag":"curated"},"signature":{"seed":"0000000000000005","data":"1a03b0585f500096"}})"
+#define KAT_10000 0x1a61bcb32fe52dfaULL
+#define KAT_LEAGUE 0xdfcbbdc5fc343d28ULL
+#define KAT_BATCH 0xfaa0b93932948c36ULL
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -817,6 +818,80 @@ TEST_CASE("symbols in the shipped data", "[symbol]")
         REQUIRE(main_symbol.at(*t.parent) == t.symbol);
     }
     REQUIRE(divisions > 0);
+}
+
+TEST_CASE("a name reports whether it is letters and digits alone", "[letters]")
+{
+    auto gen = make_loaded_generator();
+    using T = dasmig::esports_team_table;
+    const auto is_alnum = [](std::string_view text)
+    {
+        return std::ranges::all_of(text, [](char c)
+                                   { return (c >= '0' && c <= '9') || (c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'); });
+    };
+    // Every acronym is its initials.
+    for (std::uint64_t s = 0; s < 300; ++s)
+    {
+        const auto t = gen.get_team({.shape = team_shape::acronym}, s);
+        REQUIRE(t.letters);
+        REQUIRE(is_alnum(t.short_name));
+        REQUIRE(t.to_json().find(R"("letters":true)") != std::string::npos);
+    }
+    // Letters and digits: "L7" and "9z" are, "9Wolves" and "7 Kings" are not.
+    std::size_t yes = 0;
+    std::size_t no = 0;
+    for (std::uint64_t s = 0; s < 600; ++s)
+    {
+        const auto t = gen.get_team({.shape = team_shape::alphanumeric}, s);
+        if (t.letters)
+        {
+            ++yes;
+            REQUIRE(is_alnum(t.short_name));
+        }
+        else
+        {
+            ++no;
+        }
+    }
+    REQUIRE(yes > 0);
+    REQUIRE(no > 0);
+    // No other shape is.
+    for (const auto shape : {team_shape::word, team_shape::compound, team_shape::coined, team_shape::joke,
+                             team_shape::sponsor, team_shape::club})
+    {
+        for (std::uint64_t s = 0; s < 100; ++s) REQUIRE_FALSE(gen.get_team({.shape = shape}, s).letters);
+    }
+    // From the template, never the name: "{L}{L}" is, "{L}-{d}" and "{d}{noun}" are not.
+    const auto letters_of = [&](std::string_view tmpl)
+    {
+        std::string layer = "shape\tlanguage\tscope\ttemplate\tweight\n";
+        for (const std::string_view t : {"{L}{d}", "{d}{l}", "{L}{d}{d}", "{L}{d}{L}", "{d}{noun}", "{n} {creature}",
+                                         "{noun}{d}", "{n}", "{d}{coined}", "{L}{L}", "{L}-{d}"})
+        {
+            layer += std::format("alphanumeric\ten\t*\t{}\t{}\n", t, t == tmpl ? 1 : 0);
+        }
+        gen.extend_from_string(T::templates, layer, "only.tsv");
+        return gen.get_team({.shape = team_shape::alphanumeric}, 7).letters;
+    };
+    REQUIRE(letters_of("{L}{L}"));
+    REQUIRE(letters_of("{n}"));
+    REQUIRE_FALSE(letters_of("{L}-{d}"));
+    REQUIRE_FALSE(letters_of("{d}{noun}"));
+}
+
+TEST_CASE("a division has its main team's letters", "[letters]")
+{
+    auto gen = make_loaded_generator();
+    const auto league = gen.get_league({.count = 64, .academies = 0.5}, 2026);
+    std::map<std::string, bool> main_letters;
+    for (const auto& t : league)
+    {
+        if (t.division == team_division::main) main_letters[t.short_name] = t.letters;
+    }
+    for (const auto& t : league)
+    {
+        if (t.division != team_division::main) REQUIRE(main_letters.at(*t.parent) == t.letters);
+    }
 }
 
 TEST_CASE("a symbol must be known and well formed", "[symbol][errors]")

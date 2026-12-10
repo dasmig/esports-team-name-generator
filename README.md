@@ -21,7 +21,7 @@ Fictional esports team names, tags and leagues in the shapes of real Counter-Str
 
 - **Never a Real Team**. Every name and tag is checked against about 2,100 real teams, aliases, sponsor brands and bookmakers, in any spelling ("FaZe", "faze", "Team F4ze") and one letter away, and 3,500 real sports clubs, and redrawn. `is_real()` checks a name a player types; `get_tag()` tags it. Only hashes are shipped, never the names.
 
-- **Emblem Symbols**. Each name reports the symbol its word stands for, in any language ("Iron Wolves", "Lobos" and "Ookami" are a `wolf`), one of 148 in 11 families, so a game can give a team an emblem that matches its name.
+- **Emblem Symbols**. Each name reports the symbol its word stands for, in any language ("Iron Wolves", "Lobos" and "Ookami" are a `wolf`), one of 148 in 11 families, so a game can give a team an emblem that matches its name; names of letters and digits alone ("SFG", "L7") are flagged, for a lettermark.
 
 - **Leagues**. `get_league()` fills a ranking of any size with no two names or tags alike, tiers in one ranking's proportions, regions by the standings' shares, and optional academies.
 

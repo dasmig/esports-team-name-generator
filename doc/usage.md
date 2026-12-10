@@ -119,6 +119,7 @@ t.tier;       // team_tier::challenger
 t.division;   // team_division::main
 t.parent;     // the main team's short name, for a division
 t.symbol;     // "wind": the emblem symbol of the word drawn, if it has one (below)
+t.letters;    // false: true for a name of letters and digits alone, "SFG" or "L7" (below)
 t.evidence;   // where each part comes from (below)
 std::string s = t; // the full name; operator<< streams it too
 ```
@@ -128,6 +129,8 @@ Casing is part of the style and is drawn: as written, all capitals ("VOLTARIS"),
 `evidence` says where each part comes from: `shape` is `"measured"` (the standings' shares) or `"request"` when forced; `words` is `"curated"`; `full_name` is `"measured"` (the Majors' organisations) or `"curated"` (a template's own full name, as an acronym's expansion); `tag` is `"curated"` (rules whose shares were measured on the Majors' codes).
 
 `symbol` is the emblem symbol of the word the name was drawn from, a key of `symbols.tsv` ("wolf" for "Iron Wolves", "Lobos" or "Ookami"), so a game can give the team an emblem that matches its name without reading the name. A name of several words takes its head's symbol, the last word that has one ("Storm Hawks" is `hawk`, "Iron Forge" `hammer`); an acronym takes its expansion's ("SFG", Storm Falcons Gaming, is `falcon`). Names with no such word have none: abstract nouns ("Legacy"), coined words, letters and digits, sponsors and clubs, and every joke name, which has no emblem. A division has its main team's. `symbol_family("wolf")` gives the symbol's family (`"canine"`), for a game that falls back to it. The symbol is read from the draw, never drawn, so it changes no name.
+
+`letters` is true when the short name is made only of letters and digits, as its template drew it: every acronym ("SFG"), and the letters-and-digits names drawn from letter and digit slots alone ("L7", "9z", "K44", "1337"). A name with a word in it is not, even with digits ("9Wolves", "7 Kings"), and no other shape is. It comes from the template, never from reading the name, so a game can give such a team a lettermark. A division has its main team's. Like the symbol, it changes no name.
 
 `to_string(team_region)`, `to_string(team_tier)`, `to_string(team_shape)` and `to_string(team_division)` give the lower-case names used in JSON; `parse_team_region`, `parse_team_tier`, `parse_team_shape` and `parse_team_division` read them back.
 
