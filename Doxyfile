@@ -2,7 +2,7 @@
 # Run: doxygen Doxyfile
 
 PROJECT_NAME           = "Esports Team Name Generator"
-PROJECT_NUMBER         = 1.0.0
+PROJECT_NUMBER         = 1.1.0
 PROJECT_BRIEF          = "Fictional esports team names, tags and leagues in the shapes of real Counter-Strike teams, never a real one for C++23"
 PROJECT_LOGO           =
 

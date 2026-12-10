@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Checks esports-team-name-generator's tables in both tiers (design section 8): every table
-and column; shares that sum to one; every template's word kinds present; known folds (the
-C++ runtime is tested on the same); every real corpus name refused. Then draws 20,000 names per
+and column; shares that sum to one; every template's word kinds present; every word's emblem
+symbol known, and none on joke, sponsor and division words; known folds (the C++ runtime is
+tested on the same); every real corpus name refused. Then draws 20,000 names per
 tier from the templates with Python's random (not the library's draws) to report how many are
 too long or real, so a template that cannot fit or always hits a real name is caught early.
 Exits non-zero on any failure.
@@ -24,7 +25,8 @@ COLUMNS = {
     "countries.tsv": ["country", "region", "language", "club_language", "players", "evidence"],
     "places.tsv": ["country", "place", "weight"],
     "tags.tsv": ["kind", "value", "weight"],
-    "words.tsv": ["language", "kind", "scope", "word", "weight", "flags"],
+    "words.tsv": ["language", "kind", "scope", "word", "weight", "flags", "symbol"],
+    "symbols.tsv": ["symbol", "family"],
     "coined.tsv": ["language", "part", "text", "weight"],
     "templates.tsv": ["shape", "language", "scope", "template", "full", "weight"],
     "forms.tsv": ["form", "weight", "shapes"],
@@ -89,6 +91,14 @@ def check_tables(c, t):
             c.fail("words.tsv", f"Latin noun {r['word']} without a gender")
         if r["kind"] == "latin_adj" and len(r["word"].split("|")) != 3:
             c.fail("words.tsv", f"Latin adjective {r['word']} without three forms")
+    symbols = {r["symbol"] for r in t["symbols.tsv"]}
+    if len(symbols) != len(t["symbols.tsv"]) or any(not r["family"] for r in t["symbols.tsv"]):
+        c.fail("symbols.tsv", "a symbol twice or without a family")
+    for r in t["words.tsv"]:
+        if r["symbol"] and r["symbol"] not in symbols:
+            c.fail("words.tsv", f"{r['word']}: unknown symbol {r['symbol']}")
+        if r["symbol"] and r["kind"].startswith(("joke", "sponsor", "female_own", "academy_own", "acronym_tail")):
+            c.fail("words.tsv", f"{r['word']}: a {r['kind']} word with a symbol")
     kinds = {(r["language"], r["kind"]) for r in t["words.tsv"]}
     shapes_with_template = set()
     for r in t["templates.tsv"]:

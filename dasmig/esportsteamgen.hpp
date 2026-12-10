@@ -98,7 +98,8 @@ enum class esports_team_table : std::uint8_t
     templates, ///< `templates.tsv`: the name templates of each shape.
     forms,     ///< `forms.tsv`: full-name forms.
     divisions, ///< `divisions.tsv`: division suffixes and tag marks.
-    real       ///< `real.tsv`: hashes of the real names and tags refused.
+    real,      ///< `real.tsv`: hashes of the real names and tags refused.
+    symbols    ///< `symbols.tsv`: the emblem symbols words stand for, and their families.
 };
 
 /// @cond INTERNAL
@@ -431,6 +432,7 @@ struct word
 {
     std::string text;
     std::string flags;
+    std::string symbol; // the emblem symbol it stands for, empty for none
 };
 
 struct word_list
@@ -498,6 +500,7 @@ struct model
     core::weighted_table<std::size_t> tag_lengths;
     std::unordered_set<std::string> tag_block; // folded tags never drawn
     std::map<std::string, word_list, std::less<>> words; // "language|kind|scope"
+    std::map<std::string, std::string, std::less<>> symbol_family; // symbol -> family
     core::weighted_table<std::string> heads;
     core::weighted_table<std::string> tails;
     std::array<template_list, 13> templates;
@@ -890,6 +893,11 @@ class esports_team
     team_tier tier{team_tier::challenger};      ///< The tier it was drawn for.
     team_division division{team_division::main}; ///< Main team or division.
     std::optional<std::string> parent;          ///< The main team's short name, for a division.
+    /// The emblem symbol of the word the name was drawn from ("wolf" for
+    /// "Iron Wolves"), a key of `symbols.tsv`; none for a name with no such
+    /// word (coined, letters and digits, sponsors, clubs, jokes). A division
+    /// has its main team's.
+    std::optional<std::string> symbol;
     esports_team_evidence evidence;             ///< Where each part comes from.
 
     /// @brief The seed this team was generated from.
@@ -927,6 +935,15 @@ class esports_team
         {
             w.value(nullptr);
         }
+        w.key("symbol");
+        if (symbol)
+        {
+            w.value(*symbol);
+        }
+        else
+        {
+            w.value(nullptr);
+        }
         w.key("evidence")
             .begin_object()
             .field("shape", evidence.shape)
@@ -941,7 +958,7 @@ class esports_team
 
     /// @brief This team as a JSON document.
     /// @return Compact JSON: short_name, full_name, tag, shape, region,
-    ///         language, tier, division, parent, evidence, signature.
+    ///         language, tier, division, parent, symbol, evidence, signature.
     [[nodiscard]] std::string to_json() const
     {
         core::json_writer w;
@@ -1310,6 +1327,16 @@ class estg
         return _tables.at(index_(which)).layers();
     }
 
+    /// @brief The family of an emblem symbol, from `symbols.tsv`.
+    /// @param symbol A symbol, as esports_team::symbol gives it ("wolf").
+    /// @return Its family ("canine"), or nothing for a symbol not in the data.
+    [[nodiscard]] std::optional<std::string> symbol_family(std::string_view symbol) const
+    {
+        const auto it = _model.symbol_family.find(symbol);
+        if (it == _model.symbol_family.end()) return std::nullopt;
+        return it->second;
+    }
+
     /// @brief Hash of the loaded data, recorded in each result's signature().
     /// @return A hash that changes when any table does; 0 when nothing is
     ///         loaded.
@@ -1333,11 +1360,11 @@ class estg
     // -- Tables -----------------------------------------------------------
 
     static constexpr std::string_view library_name_ = "esports-team-name-generator";
-    static constexpr std::size_t table_count_ = 13;
+    static constexpr std::size_t table_count_ = 14;
     static constexpr std::array<table, table_count_> all_tables_{
         table::shapes, table::casing, table::digits,  table::regions,   table::countries,
         table::places, table::tags,   table::words,   table::coined,    table::templates,
-        table::forms,  table::divisions, table::real};
+        table::forms,  table::divisions, table::real, table::symbols};
 
     using documents = std::array<std::optional<core::tsv_document>, table_count_>;
     using tables = std::array<core::layered_table, table_count_>;
@@ -1348,7 +1375,8 @@ class estg
     {
         constexpr std::array<std::string_view, table_count_> names{
             "shapes.tsv", "casing.tsv", "digits.tsv", "regions.tsv",   "countries.tsv", "places.tsv",   "tags.tsv",
-            "words.tsv",  "coined.tsv", "templates.tsv", "forms.tsv", "divisions.tsv", "real.tsv"};
+            "words.tsv",  "coined.tsv", "templates.tsv", "forms.tsv", "divisions.tsv", "real.tsv",
+            "symbols.tsv"};
         return names.at(index_(t));
     }
 
@@ -1373,7 +1401,9 @@ class estg
         case table::tags:
             return {.key = {"kind", "value"}, .required = {"weight"}, .optional = {}};
         case table::words:
-            return {.key = {"language", "kind", "scope", "word"}, .required = {"weight"}, .optional = {"flags", "note"}};
+            return {.key = {"language", "kind", "scope", "word"},
+                    .required = {"weight"},
+                    .optional = {"flags", "symbol", "note"}};
         case table::coined:
             return {.key = {"language", "part", "text"}, .required = {"weight"}, .optional = {}};
         case table::templates:
@@ -1384,6 +1414,8 @@ class estg
             return {.key = {"division", "suffix"}, .required = {"tag_mark", "weight"}, .optional = {}};
         case table::real:
             return {.key = {"kind", "hash"}, .required = {}, .optional = {}};
+        case table::symbols:
+            return {.key = {"symbol"}, .required = {"family"}, .optional = {}};
         }
         return {};
     }
@@ -1396,7 +1428,7 @@ class estg
                 core::layered_table{schema_(table::tags)},      core::layered_table{schema_(table::words)},
                 core::layered_table{schema_(table::coined)},    core::layered_table{schema_(table::templates)},
                 core::layered_table{schema_(table::forms)},     core::layered_table{schema_(table::divisions)},
-                core::layered_table{schema_(table::real)}};
+                core::layered_table{schema_(table::real)},      core::layered_table{schema_(table::symbols)}};
     }
 
     static documents read_directory_(const std::filesystem::path& dir)
@@ -1551,6 +1583,10 @@ class estg
             {
                 throw row.error("word", "a Latin adjective needs three forms: m|f|n");
             }
+            if (row.has("symbol") && !row["symbol"].empty() && !symbol_key_(row["symbol"]))
+            {
+                throw row.error("symbol", "must be empty or a key of a-z, 0-9 and _");
+            }
             (void)weight_(row, "weight");
             break;
         }
@@ -1600,7 +1636,18 @@ class estg
             }
             if (!parse_hash_(row["hash"])) throw row.error("hash", "must be 16 hex digits");
             break;
+        case table::symbols:
+            if (!symbol_key_(row["symbol"])) throw row.error("symbol", "must be a key of a-z, 0-9 and _");
+            if (!symbol_key_(row["family"])) throw row.error("family", "must be a key of a-z, 0-9 and _");
+            break;
         }
+    }
+
+    // An emblem symbol or family key: "wolf", "big_cat".
+    static bool symbol_key_(std::string_view key)
+    {
+        return !key.empty() && std::ranges::all_of(key, [](char c)
+                                                   { return (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '_'; });
     }
 
     // -- Model ------------------------------------------------------------
@@ -1704,11 +1751,22 @@ class estg
             m.tag_rule_weight[0] = 1.0;
         }
 
+        for (const auto& row : at(table::symbols).rows())
+        {
+            m.symbol_family.insert_or_assign(std::string{row["symbol"]}, std::string{row["family"]});
+        }
         for (const auto& row : at(table::words).rows())
         {
             auto& list = m.words[d::word_key(row["language"], row["kind"], row["scope"])];
+            std::string symbol = row.has("symbol") ? std::string{row["symbol"]} : std::string{};
+            if (!symbol.empty() && !m.symbol_family.contains(symbol))
+            {
+                throw std::invalid_argument(std::format("words.tsv: word '{}' stands for symbol '{}', not in symbols.tsv",
+                                                        row["word"], symbol));
+            }
             list.items.push_back({.text = std::string{row["word"]},
-                                  .flags = row.has("flags") ? std::string{row["flags"]} : std::string{}});
+                                  .flags = row.has("flags") ? std::string{row["flags"]} : std::string{},
+                                  .symbol = std::move(symbol)});
             list.weights.add(list.items.size() - 1, row.get<double>("weight"));
         }
         for (const auto& row : at(table::coined).rows())
@@ -1897,6 +1955,7 @@ class estg
         std::string short_name;
         std::string full_name;
         std::string language;
+        std::string symbol;
         bool full_from_template{false};
     };
 
@@ -1924,9 +1983,13 @@ class estg
         return head + tail;
     }
 
-    // Fills a template; returns nothing when a slot has no words.
+    // Fills a template; returns nothing when a slot has no words. `symbol`, when
+    // given, gets the emblem symbol of the last word that has one: the head of
+    // "Storm Hawks", else an earlier word's ("Iron Forge"). It reads the words
+    // drawn and draws nothing.
     std::optional<std::string> fill_(const std::vector<esportsteamgen_detail::part>& parts, std::string_view lang,
-                                     std::size_t region, std::string_view place, core::rng& r) const
+                                     std::size_t region, std::string_view place, core::rng& r,
+                                     std::string* symbol = nullptr) const
     {
         std::string out;
         std::vector<std::string> used;
@@ -1986,6 +2049,7 @@ class estg
                     if (std::ranges::find(used, esportsteamgen_detail::fold(w->text)) == used.end()) break;
                 }
                 used.push_back(esportsteamgen_detail::fold(w->text));
+                if (symbol != nullptr && !w->symbol.empty()) *symbol = w->symbol;
                 if (k == "latin_noun")
                 {
                     gender = w->flags == "f" ? 1 : w->flags == "n" ? 2 : 0;
@@ -2095,9 +2159,12 @@ class estg
         if (!pick) return std::nullopt;
         const auto& tmpl = list.items[*pick];
         const auto words_lang = tmpl.language == "*" ? std::string{"en"} : tmpl.language;
-        auto text = fill_(tmpl.parts, words_lang, region, place, r);
+        std::string symbol;
+        auto text = fill_(tmpl.parts, words_lang, region, place, r, &symbol);
         if (!text) return std::nullopt;
         draft out;
+        // A joke name has no emblem, so no symbol, though a CS word in it has one.
+        if (s != team_shape::joke) out.symbol = std::move(symbol);
         out.language = (tmpl.language == "*" || (s == team_shape::club && lang == "*")) ? spoken : words_lang;
         if (s == team_shape::acronym)
         {
@@ -2339,6 +2406,7 @@ class estg
             t.language = std::move(name->language);
             t.tier = request.tier;
             t.division = team_division::main;
+            if (!name->symbol.empty()) t.symbol = std::move(name->symbol);
             t.evidence = {.shape = request.shape ? "request" : _model.shape_evidence[region][static_cast<std::size_t>(shape)],
                           .words = "curated",
                           .full_name = name->full_from_template ? "curated" : "measured",
